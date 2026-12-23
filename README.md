@@ -4,6 +4,23 @@
 
 PawTwin turns a playful match into a small recurring sponsorship. A guardian can follow a pet’s photo diary, see what their pledge covers and request a visit. Visits and adoption inquiries are free and independent of sponsorship.
 
+## Follow a gift in two minutes
+
+[My impact](https://victoriaportnaya.github.io/pawtwin-rescue/#impact) · [Shelter dashboard](https://victoriaportnaya.github.io/pawtwin-rescue/#dashboard) · [Cost calculator](https://victoriaportnaya.github.io/pawtwin-rescue/#calculator) · [Ranking audit](https://victoriaportnaya.github.io/pawtwin-rescue/#exposure) · [Blind comparison](https://victoriaportnaya.github.io/pawtwin-rescue/#pilot)
+
+1. Meet Mochi and confirm a $10 Buddy pledge. The simulated ledger starts at zero. Select **Simulate this month’s payment**. While the fictional $5,000 Meadow Fund campaign is open, a first $10 payment with enough room in the pet’s budget gets a $10 match. Processing takes $0.60 and the reserve takes $0.20, leaving $19.20 for care. The sandbox has no card form, automatic charges or bank transfers.
+2. In **Shelter dashboard → Care receipts**, select Mochi and use the sample receipt. Review the extracted fields, submit it and approve it. Open his diary and care report. The $18 expense stays separate from planned spending. Paste fictional text or load a small text receipt. A human must review it. The app checks duplicate references and budget limits but cannot verify authenticity.
+3. Mark Mochi adopted in **Shelter desk → Share a homecoming**. Move his pledge to Sunny or end it. Open **My impact** to see the history. A transfer cannot trigger another payment in the same calendar month or a second partner match for that chain. A simulated reversal stays visible and releases the partner amount.
+4. The dashboard shows open goals after personal commitments, net demo receipts, expected renewals, transfers, volunteer time and first quiz results in the current browser. The calculator starts with 1,000 visitors and 5% sponsorship. At 25 Friends, 15 Buddies and 10 Guardians, the estimated monthly net is $431.25 before staffing and compliance. Six individual slots cover one hour. The demo offers a [Saturday group visit](https://victoriaportnaya.github.io/pawtwin-rescue/#groups) as well.
+
+## Who gets seen?
+
+Across all 729 equally weighted quiz and species combinations, 238 have a tie at the highest score. The notebook solves an integer assignment problem. It maximizes the mean fraction still needed by each winner while keeping first appearances per animal between 50 and 75. Previously the range was 25 to 110. The mean best score remains 78.01/100. Average unmet share among winners moves from 61.50% to 60.50%. Actual traffic can differ. The lookup only applies to the original roster and initial funding levels.
+
+## Test human preference
+
+Choose **Preview with a sample portrait** for a walkthrough without a research response. The optional adult study hides which photo won the visual ranking. Participants see it beside a randomly selected alternative in random order. They can choose neither. The optional JSON download includes a random response ID, sample or personal photo indicator, two choices, gift range and transfer intention. There are no names, photos or automatic submissions. The notebook analyzes voluntary exports under a private pawtwin-pilot folder, deduplicates IDs and reports uncertainty. These intentions do not measure real donations. No responses are bundled here.
+
 ## When a pet goes home
 
 [Read Bean’s story and try a transfer](https://victoriaportnaya.github.io/pawtwin-rescue/#homecoming). This walkthrough uses a fictional $10 Buddy pledge and leaves existing plans unchanged.
@@ -53,7 +70,7 @@ Choose **Find my twin → My lookalike → Try a sample selfie**. The home page 
 
 ## What drives the order
 
-First apply species and known household constraints. The full score is a weighted average over available sections. The five ordinal characteristics get 50%, image similarity 25%, selected preferences 15%, and IDF-weighted keyword coverage 10%. Unknown compatibility is flagged. Stronger similarity can only be displaced by a very close candidate. Photo-only results use the photo score alone. For quizzes and full matches the ordering adds three times the unfunded share of each monthly goal and shows the bonus separately.
+First apply species and known household constraints. The full score is a weighted average over available sections. The five ordinal characteristics get 50%, image similarity 25%, selected preferences 15%, and IDF-weighted keyword coverage 10%. Unknown compatibility is flagged. Stronger similarity can only be displaced by a very close candidate. Photo-only results use the photo score alone. For full matches and quizzes with changed funding or availability the ordering adds three times the unfunded share of each monthly goal and shows the bonus separately.
 
 In Full match, choose a priority trait to give it triple weight. With a photo, you can switch the personality/photo weights from 50/25 to 65/10 or 30/45. A visitor’s visual choices independently shift the weights of 16 signals for the duration of the match. For each chosen image and alternative, add 0.9 times their clipped difference in scaled distances (alternative minus chosen) to the log weights. Cap the cumulative change at ±1.4, then normalize. Choosing a pet never relaxes a home constraint. The percentages describe the scoring rule, not a probability of adoption.
 
@@ -73,19 +90,37 @@ The first-choice difference is +6.67 percentage points. The paired 95% bootstrap
 
 A second stress test used 480 Pawpularity images and a fixed gallery of 12 real pets. Across 320 human-flagged scenes, the first choice stayed the same under reflection and a brightness change for 174/320 before and 224/320 after. On the 44 automatically located possible face crops it stayed the same for 27 and 29 respectively. A human tag refers to the scene, and the detector can mistake pets for people. The remaining 160 images produced 93 and 116 unchanged first choices. This measures stability only. Personal preferences have no ground-truth labels here. The notebook proposes a blinded prospective study.
 
+## Compare offline methods
+
+[See all six methods in the app](https://victoriaportnaya.github.io/pawtwin-rescue/#evidence). Each method used the same single-pet holdout, pairing photo two with photo one in groups of twelve. All inputs were cropped to 64 × 64 before model preprocessing. This can put larger encoders at a disadvantage. Scores below concern repeated views of the same pet. There are no ground-truth person–pet preferences in these data.
+
+| Method | Ranked first | Top three | Mean reciprocal rank |
+| --- | ---: | ---: | ---: |
+| Centered 8 × 8 RGB | 112/600 | 229/600 | 0.3664 |
+| Color histogram | 196/600 | 335/600 | 0.4956 |
+| Previous eight features | 272/600 | 397/600 | 0.5984 |
+| PawTwin in the browser | 312/600 | 416/600 | 0.6448 |
+| MobileNetV3 Small | 376/600 | 496/600 | 0.7484 |
+| CLIP ViT-B/32 vision token | 360/600 | 463/600 | 0.7119 |
+
+MobileNet beat the browser model by 10.67 percentage points on top-one retrieval, with a paired 95% interval of +6.50 to +15.00 points. Its checkpoint is 10.3 MB. The CLIP preset is 605.9 MB and includes the text encoder. The browser model uses 16 learned weights and 16 scales. We retained this small, local, explainable score for the demo. We would compare choices from the neural methods in a consent-based study before changing the human–pet recommendation rule.
+
 ## Reproduce the results
 
-Unpack the source archive. Use Python 3.10+ with Pillow (WebP enabled) and NumPy, and Node 18+.
+Unpack the source archive. Use Python 3.10+ with Pillow (WebP enabled), NumPy and SciPy 1.9+ plus Node 20+.
 
 ```sh
-python3 -m pip install numpy Pillow
+python3 -m pip install numpy Pillow "scipy>=1.9"
 python3 assemble.py
 python3 evaluate.py
 node build.mjs
+node test_impact.cjs
 python3 test_data.py --fixture
 ```
 
 The last command exercises both historical ingestion paths on invented fixtures, the 729 quiz combinations, home constraints and the request and pledge flows. It compares 144 default and 144 personalized visual scores and 216 combined scores across Python and JavaScript. A browser may resample an uploaded crop slightly differently.
+
+The optional neural comparison on Kaggle reads the mounted timm tf-mobilenetv3-small-100 checkpoint and Keras clip_vit_base_patch32 preset with internet off. The two neural feature extractors are offline benchmarks only. They receive the same 64 px crops as the other methods. Skipped models have no reported score.
 
 The public notebook runs offline with fictional examples and the frozen coefficients. For the real photo audit, attach AI Fur Good in Kaggle with the original training JPEG directories. OpenCV is needed only for the optional human-crop diagnostic. The code writes aggregate model, retrieval and stability results to pawtwin-visual.json. To use both optional historical studies, attach AI Fur Good data on Kaggle and run the notebook. It discovers training CSVs under /kaggle/input, including ZIP members. For private local runs set PAWTWIN_INPUT and PAWTWIN_OUTPUT. The historical branch evaluates adoption class 4 by rescuer group and photo score by image ID. It exports pawtwin-study.json for private use with **Shelter desk → Listing lab**. Historical studies are separate from matching. The public demo includes the small learned model and aggregate evaluation. It contains no competition images, CSV rows or live PetFinder.my profiles. Build public releases without mounting restricted data.
 
