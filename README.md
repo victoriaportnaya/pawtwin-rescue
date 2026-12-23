@@ -19,7 +19,7 @@ Choose **Find my twin → My lookalike → Try a sample selfie**. A crop from th
 
 ## What drives the order
 
-First apply species and known household constraints. The full score is a weighted average over available sections. The five ordinal characteristics get 50%, image similarity 25%, selected preferences 15%, and IDF-weighted keyword coverage 10%. Unknown compatibility is flagged. Stronger similarity can only be displaced by a very close candidate. The ordering adds three times the unfunded share of each monthly goal and shows the bonus separately.
+First apply species and known household constraints. The full score is a weighted average over available sections. The five ordinal characteristics get 50%, image similarity 25%, selected preferences 15%, and IDF-weighted keyword coverage 10%. Unknown compatibility is flagged. Stronger similarity can only be displaced by a very close candidate. Photo-only results use the photo score alone. For quizzes and full matches the ordering adds three times the unfunded share of each monthly goal and shows the bonus separately.
 
 In Full match, choose a priority trait to give it triple weight. With a photo, you can switch the personality/photo weights from 50/25 to 65/10 or 30/45. A visitor’s visual choices independently shift the weights of 16 signals for the duration of the match. For each chosen image and alternative, add 0.9 times their clipped difference in scaled distances (alternative minus chosen) to the log weights. Cap the cumulative change at ±1.4, then normalize. Choosing a pet never relaxes a home constraint. The percentages describe the scoring rule, not a probability of adoption.
 

@@ -272,11 +272,16 @@ input[type=checkbox]{accent-color:#d6491a;width:20px;height:20px}
 .tuneRef{display:flex;justify-content:center;margin:12px auto 18px}
 .tuneRef img{width:98px;aspect-ratio:1;border-radius:50%;box-shadow:0 0 0 4px white,0 0 0 6px #d4c3f7}
 .duel{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.duelPet{background:#ffefe2;padding:6px;border-radius:21px;font-weight:690;transition:transform .16s ease}
+.duelPet{display:block;width:100%;min-width:0;overflow:hidden;text-align:center;background:#ffefe2;padding:6px;border-radius:21px;font-weight:690;transition:transform .16s ease}
 .duelPet:last-child{background:#eee6ff}.duelPet:hover{transform:translateY(-3px)}
 .duelPet span{display:block;padding:10px 4px 6px}
-.duelPet img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px}
+.duelPet img{display:block;width:100%;max-width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px}
 @media(max-width:420px){.sheet .signals{padding:12px 9px;gap:7px}.sheet .signals span{font-size:.78rem;min-height:2.45em;line-height:1.15}.sheet .balance button{font-size:.84rem}.sheet .choiceDone{font-size:.88rem}}
+
+.sheet .twin + .tag{font-variant-numeric:tabular-nums}
+.sheet .center + .signals{margin-top:15px}
+.sheet .choiceDone{flex-wrap:wrap}
+.sheet .tunedNote{font-size:.9rem;color:#5d476e;line-height:1.4;margin:8px 0 12px;text-align:center}
 </style><a class="skip" href="#content">Skip to content</a>
 <header>
  <div class="wrap nav">
@@ -575,7 +580,10 @@ const TwinModel=(()=>{
   return {id:p.id,score,bits,matched,wanted,pref,parts:q.photo?.parts,...checks};
  }
  function rank(rows){
-  return rows.map(r=>({...r,priority:r.score+3*(1-r.raised/r.goal)}))
+  return rows.map(r=>{
+   const visualOnly=r.bits?.length===1&&r.bits[0][0]==='Photo';
+   return {...r,visualOnly,priority:r.score+(visualOnly?0:3*(1-r.raised/r.goal))}
+  })
    .sort((a,b)=>b.priority-a.priority||b.score-a.score||a.id-b.id);
  }
  function quote(p,amount){
@@ -1032,7 +1040,7 @@ function tune(step=0,pending=[]){
  const duo=[candidates[step],candidates[candidates.length-1-step]];
  if(Math.random()<.5)duo.reverse();
  pairing={duo,step,rounds,pending};
- show('<div class="eyebrow">Your eye · '+(step+1)+' of '+rounds+'</div>'+heading('Which looks more like you?'.replace('you?',mode==='photo'?'your pet?':'you?'))+
+ show('<div class="eyebrow">Your eye · '+(step+1)+' of '+rounds+'</div>'+heading(mode==='photo'?'Which looks more like your pet?':mode==='combined'?'Which looks closer to your photo?':'Which looks more like you?')+
  '<p>Choose by eye. Your picks adjust how much color, texture and light matter across the whole shortlist.</p>'+
  '<div class="tuneRef"><img src="'+crop(chosenFile.img,chosenFile.box,200).toDataURL('image/jpeg',.9)+'" alt="Your chosen crop"></div>'+
  '<div class="duel">'+duo.map((r,i)=>action('pickTwin','<img src="'+art(PETS[r.id])+'" alt=""><span>'+PETS[r.id].name+'</span>','duelPet',i)).join('')+'</div>'+
@@ -1049,7 +1057,7 @@ function tuningPanel(r){
  const n=chosenFile.picks.length;
  const control=answers.length===5?'<fieldset class="balance"><legend>What should lead?</legend><div>'+['Balanced','Personality','Photo'].map((v,i)=>'<button data-do="focusMatch" data-id="'+i+'" aria-pressed="'+((prefs.focus||0)===i)+'">'+v+'</button>').join('')+'</div></fieldset>':'';
  return showSignals(r)+control+(results.length>1?n?
- '<div class="choiceDone"><span>'+icon('check')+' Tuned with '+n+(n===1?' pick':' picks')+'</span>'+action('resetTaste','Reset picks','text')+'</div>':
+ '<div class="choiceDone"><span>'+icon('check')+' Tuned with '+n+(n===1?' pick':' picks')+'</span>'+action('resetTaste','Reset picks','text')+'</div><p class="tunedNote">Photo score for '+PETS[r.id].name+' · '+TwinModel.visual(chosenFile.vec,photoCache[r.id]).score+' → '+r.bits.find(x=>x[0]==='Photo')[1]+' after your picks</p>':
  action('tune',icon('spark')+'Tune my match','tuneBtn full'):'');
 }
 
@@ -1075,7 +1083,10 @@ function matchSummary(r){
  if(traitNames[prefs.star]&&answers[prefs.star]===p.x[prefs.star])return 'You both like '+shared[prefs.star][p.x[prefs.star]]+'. That’s your top priority.';
  if(same.length)return 'You both like '+same.slice(0,2).join(' and ')+'.';
  if(r.matched.length)return 'You share an interest in '+r.matched.join(' and ')+'.';
- if(r.parts)return 'Your closest visual match with '+p.name+' is in '+photoSignals(r).sort((a,b)=>b[1]-a[1])[0][0].toLowerCase()+'.';
+ if(r.parts){
+  const feature=photoSignals(r).sort((a,b)=>b[1]-a[1])[0][0];
+  return 'You and '+p.name+' share the most similarity in '+feature.toLowerCase()+'.'
+ }
  return p.bio;
 }
 const scoreBar=(title,n,detail='')=>'<div class="breakdown"><div class="row"><b>'+title+'</b><b>'+Math.round(n)+'/100</b></div><div class="track"><b style="width:'+Math.round(n)+'%"></b></div>'+ (detail?'<span class="small">'+detail+'</span>':'')+'</div>';
@@ -1095,7 +1106,7 @@ function describeMatch(r){
  (r.parts?'<p><b>Camera check</b><br>'+chosenFile.lightNote+'</p><details><summary>All 16 photo signals</summary><p class="small">The photo score combines these signals as a weighted geometric mean. The weights below include your visual picks.</p>'+r.parts.map((v,i)=>scoreBar(visualLabels[i],100*Math.exp(-.44*v),(100*currentWeights()[i]).toFixed(2)+'% weight')).join('')+'</details>':'')+
  (r.pref.length?'<p>'+r.pref.map(k=>(prefs[k]===p[k]?'✓ ':'Different · ')+safe(prefs[k])+' → '+p[k]).join('<br>')+'</p>':'')+
  (r.wanted.length?'<p>Shared keywords · '+(r.matched.map(safe).join(', ')||'None')+'<br><span class="small">Recognized · '+r.wanted.map(safe).join(', ')+'</span></p>':prefs.words?'<p>No keywords recognized. We left them out of scoring.</p>':'')+
- '<p>'+p.name+' still needs $'+(p.goal-r.raised)+' this month. The '+Math.round(gap)+'% funding gap adds '+(r.priority-r.score).toFixed(2)+' ranking points. Your similarity stays at '+r.score+'/100.</p>'+
+ (r.visualOnly?'<p>Your photo score alone determines this order. Sponsorship needs appear separately.</p>':'<p>'+p.name+' still needs $'+(p.goal-r.raised)+' this month. The '+Math.round(gap)+'% funding gap adds '+(r.priority-r.score).toFixed(2)+' ranking points. Your similarity stays at '+r.score+'/100.</p>')+
  (r.unknown.length?'<p>Ask the shelter about '+r.unknown.join(' and ')+'.</p>':'')+
  action('method','How matching works','text')+'</div>'
 }
@@ -1153,9 +1164,9 @@ function altMatch(r){
  return action('result','<img src="'+art(p)+'" alt=""><span>'+p.name+'<small>'+p.tag+'</small></span><span>'+r.score+'/100</span>','alt',p.id)
 }
 function contrast(){
- show(heading('Compare your matches')+'<p>Rank includes a small boost for unmet care. Select any pet for a full explanation.</p>'+results.map(r=>{
+ show(heading('Compare your matches')+'<p>'+(results[0].visualOnly?'Pets are ordered by photo similarity alone.':'Rank includes a small boost for unmet care.')+' Select any pet for a full explanation.</p>'+results.map(r=>{
   const p=PETS[r.id];
-  return '<div class="compareCard">'+altMatch(r)+'<div class="small">'+r.bits.map(x=>x[0]+' '+Math.round(x[1])).join(' · ')+'<br>'+p.minutes+' min of activity · Up to '+p.alone+' h alone<br>$'+(p.goal-r.raised)+' still needed · +'+(r.priority-r.score).toFixed(2)+' rank points</div>'+(r.unknown.length?'<b class="small">Confirm compatibility with the shelter</b>':'')+'</div>'
+  return '<div class="compareCard">'+altMatch(r)+'<div class="small">'+r.bits.map(x=>x[0]+' '+Math.round(x[1])).join(' · ')+'<br>'+p.minutes+' min of activity · Up to '+p.alone+' h alone<br>$'+(p.goal-r.raised)+' still needed'+(r.visualOnly?'':' · +'+(r.priority-r.score).toFixed(2)+' rank points')+'</div>'+(r.unknown.length?'<b class="small">Confirm compatibility with the shelter</b>':'')+'</div>'
  }).join('')+excludedList(),()=>result(selectedMatch))
 }
 function method(){
@@ -1167,7 +1178,7 @@ function method(){
  '<p>Each step of difference on a trait costs half its points. You can give one trait triple weight. Pet size, age group, sex and city count equally among your selections. Rare exact keywords in profiles, diaries and care notes count more. We ignore unfamiliar words.</p>'+
  '<h3>3. Find a visual twin</h3><p>A 64 × 64 crop describes color, texture, and light in 16 ways. We learned the weights using two photos per animal from 600 real PetFinder.my profiles. The model accounts for mirror images. Your photo stays in this browser. We make no guesses about your character from a face.</p>'+
  '<p>Choose <b>Tune my match</b> to compare up to three pairs without seeing their scores. Each pick gives more weight to the visual cues that bring your chosen pet closer to your photo. We recompute every candidate. Reset your picks or close the match to clear them.</p>'+
- '<h3>4. Break close ties</h3><p>Rank = similarity + 3 × fraction still unfunded. For a pet missing half its budget, that adds 1.5 ranking points. Your pledge never gives you priority for adoption.</p>'+
+ '<h3>4. Break close ties</h3><p>Photo-only results use visual similarity alone. For quizzes and full matches, rank = similarity + 3 × fraction still unfunded. For a pet missing half its budget, that adds 1.5 ranking points. Your pledge never gives you priority for adoption.</p>'+
  '<h3>How did it perform?</h3><div class="bench"><div><b>45% → 52%</b>First choice</div><div><b>66% → 69%</b>Top three</div></div><p>On 600 other single-pet listings from different rescuers, we looked for a second photo of the same pet among 12 animals of one species. The previous model put 272 first. This version put 312 first. A shared background can help.</p>'+
  '<p>On 320 Pawpularity photos tagged as including a human, the same visual winner stayed first after mirroring and adjusting light in 70% of cases, up from 54%. This measures camera stability. Neither test tells us who a person would choose or whether an adoption will work out.</p>'+
  action('files','View notebook and data','secondary full')+action('start','Find my twin','primary full'),results?.length&&from!=null?()=>result(from):info)
