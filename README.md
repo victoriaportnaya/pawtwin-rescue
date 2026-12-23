@@ -4,6 +4,10 @@
 
 PawTwin turns a playful match into a small recurring sponsorship. A guardian can follow a pet’s photo diary, see what their pledge covers and request a visit. Visits and adoption inquiries are free and independent of sponsorship.
 
+## Try a selfie in under a minute
+
+Choose **Find my twin → My lookalike → Try a sample selfie**. A crop from the illustrated homepage works without a camera. Select **Find my twin**, open **Why this match?** to see how the ranking reacts to a change in lighting, then select **Tune my match**. Compare up to three pairs, skip ties, and reset your picks at any time. With a real upload, close the match to release the image. No remote image API, facial identity matching or personality inference is involved.
+
 ## Try a complete journey
 
 1. Choose **Find my twin → Full match**. Try the five answers for Mochi. Pick a slow morning, greet everyone, take a quick peek, choose hugs and speak up when it counts.
@@ -17,7 +21,23 @@ PawTwin turns a playful match into a small recurring sponsorship. A guardian can
 
 First apply species and known household constraints. The full score is a weighted average over available sections. The five ordinal characteristics get 50%, image similarity 25%, selected preferences 15%, and IDF-weighted keyword coverage 10%. Unknown compatibility is flagged. Stronger similarity can only be displaced by a very close candidate. The ordering adds three times the unfunded share of each monthly goal and shows the bonus separately.
 
-The photo metric uses eight nonnegative weights fitted by pairwise logistic ranking on two views per synthetic animal. For each test, both views of the query animal are held out from training. The gallery has one reference per animal. First-place hits rose from 5 to 9 of 12 manually framed queries. Top-three hits rose from 10 to 11. Default framing gave 4 and 7 first-place hits. These are development results with synthetic animals. There is no validation of human lookalikes, pet placement, sponsor willingness or donation conversion.
+In Full match, choose a priority trait to give it triple weight. With a photo, you can switch the personality/photo weights from 50/25 to 65/10 or 30/45. A visitor’s visual choices independently shift the weights of 16 signals for the duration of the match. For each chosen image and alternative, add 0.9 times their clipped difference in scaled distances (alternative minus chosen) to the log weights. Cap the cumulative change at ±1.4, then normalize. Choosing a pet never relaxes a home constraint. The percentages describe the scoring rule, not a probability of adoption.
+
+## Real photo audit
+
+We used PetFinder.my Adoption Prediction training images supplied through AI Fur Good. One single-animal profile per rescuer, two distinct views per listing, 600 profiles for fitting and 600 held out. A query competes against 12 reference photos of the same species. This tests retrieval across views. It cannot validate person–pet resemblance or prospective outcomes.
+
+| Retrieval among 12 | Previous 8 signals | New 16 signals |
+|---|---:|---:|
+| First choice | 272/600 (45.3%) | 312/600 (52.0%) |
+| Top three | 397/600 (66.2%) | 416/600 (69.3%) |
+| Dogs first | 138/300 | 152/300 |
+| Cats first | 134/300 | 160/300 |
+| Mean reciprocal rank | 0.598 | 0.645 |
+
+The first-choice difference is +6.67 percentage points. The paired 95% bootstrap interval is +3.33 to +10.17 points, resampling whole galleries. Similar scenery can make retrieval easier. Photos from different rescuer IDs may share backgrounds. The app also uses a funding tie-breaker which is excluded from this benchmark.
+
+A second stress test used 480 Pawpularity images and a fixed gallery of 12 real pets. Across 320 human-flagged scenes, the first choice stayed the same under reflection and a brightness change for 174/320 before and 224/320 after. On the 44 automatically located possible face crops it stayed the same for 27 and 29 respectively. A human tag refers to the scene, and the detector can mistake pets for people. The remaining 160 images produced 93 and 116 unchanged first choices. This measures stability only. Personal preferences have no ground-truth labels here. The notebook proposes a blinded prospective study.
 
 ## Reproduce the results
 
@@ -31,9 +51,9 @@ node build.mjs
 python3 test_data.py --fixture
 ```
 
-The last command exercises both historical ingestion paths on invented fixtures, the 729 quiz combinations, home constraints and the request and pledge flows. It compares 144 Python and JavaScript photo scores on identical pixel arrays. A browser may resample an uploaded crop slightly differently.
+The last command exercises both historical ingestion paths on invented fixtures, the 729 quiz combinations, home constraints and the request and pledge flows. It compares 144 default and 144 personalized visual scores and 216 combined scores across Python and JavaScript. A browser may resample an uploaded crop slightly differently.
 
-The public notebook has no external data dependency. To use both optional historical studies, attach AI Fur Good data on Kaggle and run the notebook. It discovers training CSVs under /kaggle/input, including ZIP members. For private local runs set PAWTWIN_INPUT and PAWTWIN_OUTPUT. The historical branch evaluates adoption class 4 by rescuer group and photo score by image ID. It exports pawtwin-study.json for private use with **Shelter desk → Listing lab**. Historical studies are separate from matching. No competition records or live PetFinder.my listings are bundled. Build public releases without mounting restricted data.
+The public notebook runs offline with fictional examples and the frozen coefficients. For the real photo audit, attach AI Fur Good in Kaggle with the original training JPEG directories. OpenCV is needed only for the optional human-crop diagnostic. The code writes aggregate model, retrieval and stability results to pawtwin-visual.json. To use both optional historical studies, attach AI Fur Good data on Kaggle and run the notebook. It discovers training CSVs under /kaggle/input, including ZIP members. For private local runs set PAWTWIN_INPUT and PAWTWIN_OUTPUT. The historical branch evaluates adoption class 4 by rescuer group and photo score by image ID. It exports pawtwin-study.json for private use with **Shelter desk → Listing lab**. Historical studies are separate from matching. The public demo includes the small learned model and aggregate evaluation. It contains no competition images, CSV rows or live PetFinder.my profiles. Build public releases without mounting restricted data.
 
 ## Limits and next experiment
 
