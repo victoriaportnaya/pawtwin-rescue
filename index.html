@@ -432,11 +432,115 @@ dialog::backdrop{background:#10183063;backdrop-filter:blur(8px)}
  .intro h1{font-size:16vw}.switcher{left:5%;gap:6px}.demoReadout{right:-1%;bottom:0}
  .switcher button{width:29px;height:29px}.scoreline{font-size:.69rem}.pairHeart{border-width:3px}
 }
+.planNav{color:#424955;font-size:.95rem;font-weight:555;letter-spacing:-.018em;line-height:1.48;padding:10px 0;white-space:nowrap}
+.planNav:hover{color:var(--accent)}
+#PawTwinSite .tiers{display:grid;gap:9px;margin:17px 0}
+.tiers>button,.tiers>div{display:flex;align-items:flex-start;width:100%;gap:12px;background:white;border:1px solid var(--line);padding:14px;border-radius:17px;text-align:left;position:relative}
+.tiers>button:hover{background:#f6f8ff}
+.tiers>button[aria-pressed=true]{outline:2px solid #5160ed;outline-offset:-2px;background:#f1f5ff;border-color:transparent}
+.levelPic{flex:none;display:grid;place-items:center;border-radius:13px;width:40px;height:40px;background:#e3f7eb;color:#186b52}
+.tiers>:nth-child(2) .levelPic{background:#e6e7ff;color:#4242be}
+.tiers>:nth-child(3) .levelPic{background:#e8f8be;color:#37592b}
+.levelCopy{flex:1;line-height:1.22}
+.levelCopy b{font-size:1.05rem;font-weight:700;letter-spacing:-.03em}
+.levelCopy small,.levelPrice small,.pledgeIntro small,.sheet .customRow small{display:block;font-weight:450;font-size:.875rem;color:var(--sub);line-height:1.35;margin-top:4px;letter-spacing:-.012em}
+.levelPrice{flex:none;line-height:1;font-size:1.27rem;font-weight:745;letter-spacing:-.05em;text-align:right}
+.levelPrice small{font-size:.77rem}
+.pledgeIntro{display:flex;gap:12px;align-items:center;margin:14px 0}
+.pledgeIntro img{width:48px;height:48px;flex:none;object-fit:cover;border-radius:14px}
+.pledgeIntro b{letter-spacing:-.03em;font-size:1.03rem}
+.pledgeIntro small{margin-top:1px}
+.pledgeIntro button{margin-left:auto}
+.sheet .customRow,.giftSummary{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.sheet .customRow label:not(.drop){margin:0}
+.customRow input{max-width:105px;text-align:center;font-weight:640}
+.giftSummary{margin:15px 0 0;font-size:.89rem;color:var(--sub)}
+.giftSummary b{color:#3346c0}
+.sheet #quote .track{margin-top:8px}
+.planHead{flex-wrap:wrap}
+.journalTabs,.monthBar,.quickLinks{display:flex;align-items:stretch;gap:4px;background:#f1f4f7;padding:4px;border-radius:16px;margin:14px 0 20px}
+.journalTabs button,.monthBar button,.quickLinks button{flex:1;min-width:0;gap:6px;border-radius:12px;font-size:.91rem;font-weight:600;line-height:1.2;padding:11px 3px;letter-spacing:-.02em;color:#465364}
+.journalTabs button:hover,.monthBar button:hover,.quickLinks button:hover{color:var(--accent);background:#fff9}
+.journalTabs .icon,.quickLinks .icon{width:18px;height:18px}
+.journalTabs [aria-pressed=true]{color:white;background:var(--ink)}
+.journalTabs [aria-pressed=true]:hover{color:white;background:#252d3d}
+.journalTabs button:nth-child(2){flex:1.3}
+.monthBar{background:none;border:1px solid var(--line);margin-top:0;gap:4px}
+.monthBar button{padding:9px 3px}
+.monthBar [aria-pressed=true],.monthBar [aria-pressed=true]:hover{background:#e9edff;color:#3040c2}
+.ledger,.history,.weekly,.upgradeLine,.roomControls,.checkIn{margin:16px 0;border:1px solid var(--line);border-radius:19px;padding:16px;font-size:.94rem}
+.ledger .row{padding:10px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums;gap:5px 9px}
+.ledger .row:first-child{padding-top:0}.ledger .row:last-child{border:0;padding-bottom:0}
+.ledger strong{font-weight:570;white-space:nowrap}.ledger b{font-weight:680}
+.past .eyebrow,.weekly .eyebrow{margin-bottom:5px}
+.past h3,.weekly h3,.checkIn h3{margin:6px 0}
+.history,.weekly,.roomControls{background:linear-gradient(135deg,#ecf1ff,#eef9f5);border:0}
+.history>div{display:grid;grid-template-columns:36px 1fr 28px;align-items:center;gap:8px;margin-top:10px;font-size:.88rem}
+.history>div b{text-align:right}
+.historyBar{height:8px;border-radius:5px;background:#fff;overflow:hidden}
+.historyBar i{background:#495bea;height:100%;display:block;border-radius:inherit}
+.weekly>div:not(.eyebrow){display:flex;gap:12px;align-items:baseline;padding-top:12px}
+.weekly>div b{flex:none;color:#3543b2;font-size:.84rem}
+.upgradeLine{background:#f8f9fc}
+.upgradeLine p,.freeMeet p,.roomControls .small,.checkIn .small{margin:6px 0}
+.freeMeet{margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+.checkIn{text-align:center;background:linear-gradient(155deg,#e7f1ff,#f2fbed 92%);border:none;padding:19px}
+.callArt{width:114px;position:relative;margin:0 auto 16px}
+.callArt img{width:114px;height:114px;object-fit:cover;border:4px solid white;box-shadow:var(--shadow);border-radius:50%}
+.callArt span{position:absolute;bottom:0;right:0;display:grid;place-items:center;background:#dff98f;width:42px;height:42px;border:3px solid white;border-radius:50%}
+.checkIn .small{margin-top:12px}
+.roomControls .openRoom{display:flex;align-items:center;justify-content:center;gap:9px}
+.roomControls .pair button{padding:8px;min-height:45px;background:white}
+.roomStatus{overflow-wrap:anywhere}
+#summary:has(.mySupport){background:linear-gradient(125deg,#eff5ff 10%,#eef9f5);border-radius:24px;padding:24px;margin-bottom:28px}
+.mySupport>.row strong,.mySupport>.row .eyebrow{display:block}
+.mySupport>.row strong{font-size:2rem;font-weight:715;letter-spacing:-.055em;line-height:1.2}
+.mySupport>.row .eyebrow{margin:0 0 4px}
+.mySupport>.row strong small{font-size:1rem;font-weight:490;letter-spacing:-.02em}
+.mySupport>.row .secondary{background:white;min-height:44px}
+.supportItem{display:flex;align-items:center;justify-content:space-between;gap:12px 28px;margin-top:14px;padding:14px 17px;border-radius:18px;background:#fff;box-shadow:0 3px 12px #203d6506}
+.supportItem .pledgeIntro{flex:1;max-width:540px;min-width:0;margin:0}
+.quickLinks{margin:0;width:min(47%,416px);background:#eef2ff;border-radius:13px}
+.quickLinks button{color:#3441b5}
+#summary .mySupport .alt{max-width:100%;padding:12px}
+#summary .mySupport .alt:hover{background:#f9faff}
+@media(max-width:975px){
+ .supportItem{display:block}.supportItem .pledgeIntro{max-width:none}.quickLinks{margin-top:11px;width:100%}
+ nav{gap:22px}.planNav{font-size:.93rem}
+}
+@media(max-width:760px){nav{gap:14px}}
+@media(max-width:720px){
+ .planNav{padding:7px 0 9px;font-size:.88rem}nav{gap:5px}
+ #summary:has(.mySupport){padding:15px}
+ .supportItem{padding:12px}.mySupport>.row .secondary{font-size:.85rem;min-height:39px;padding:0 12px}
+ .mySupport>.row strong{font-size:1.65rem}.mySupport>.row strong small{font-size:.87rem}
+ .mySupport>.row{flex-wrap:wrap;gap:10px}
+ .mySupport>.row .eyebrow{font-size:.8rem}
+ .mySupport .pledgeIntro{gap:8px}.mySupport .pledgeIntro small{font-size:.78rem}
+ .mySupport .pledgeIntro button{font-size:.83rem}.mySupport .pledgeIntro img{width:41px;height:41px}
+ .quickLinks button{font-size:.83rem;padding:9px 0}
+ .pledgeIntro b{font-size:.96rem}
+}
+@media(max-width:500px){
+ .tiers>button,.tiers>div{gap:9px;padding:12px 10px}
+ .levelPic{width:34px;height:34px;border-radius:12px}.levelPic svg.icon{width:19px}
+ .levelCopy small{font-size:.82rem}.levelCopy b{font-size:1rem}.levelPrice{font-size:1.14rem}
+ .ledger,.weekly,.history,.upgradeLine,.roomControls,.checkIn{padding:13px;font-size:.91rem}
+ .journalTabs button,.monthBar button{font-size:.84rem;padding:10px 2px}
+ .journalTabs button{gap:4px}
+}
+@media(max-width:365px){
+ .planNav,nav a{font-size:.82rem}.mySupport .pledgeIntro img{display:none}
+ .levelPic,.journalTabs .icon,.quickLinks .icon{display:none}
+ .ledger .row,.giftSummary{font-size:.82rem}
+ .sheet .planHead .text{font-size:.83rem}.customRow input{max-width:83px}
+ .journalTabs button{font-size:.8rem}.journalTabs button:nth-child(2){flex:1.5}
+}
 </style><a class="skip" href="#content">Skip to content</a>
 <header>
  <div class="wrap nav">
   <a href="#discover" class="brand" aria-label="PawTwin home"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxOSAxNyIgZmlsbD0iIzM4NDVlYyIgc2hhcGUtcmVuZGVyaW5nPSJjcmlzcEVkZ2VzIj4KIDxwYXRoIGQ9Ik01IDBoM3YxaDF2NEg4djFINVY1SDRWMWgxem02IDBoM3YxaDF2NGgtMXYxaC0zVjVoLTFWMWgxek0xIDVoMnYxaDF2NEgxVjlIMFY2aDF6bTE1IDBoMnYxaDF2M2gtMXYxaC0zVjZoMXpNNyA3aDV2MWgydjJoMXYxaDJ2NGgtMXYxaC0xdjFoLTR2LTFIOHYxSDR2LTFIM3YtMUgydi00aDJ2LTFoMVY4aDJ6Ii8+CiA8cGF0aCBmaWxsPSJ3aGl0ZSIgZD0iTTcgMTBoMnYxaDF2LTFoMnYzaC0xdjFoLTF2MUg5di0xSDh2LTFIN3oiLz4KPC9zdmc+Cg==" alt="">PawTwin</a>
-  <nav><a href="#discover">Discover</a><a href="#pets">Explore pets</a><a href="#mine">My pets</a></nav>
+  <nav><a href="#discover">Discover</a><a href="#pets">Explore pets</a><button class="planNav" data-do="plans">Plans</button><a href="#mine">My pets</a></nav>
   <div class="tools"><a href="#saved" class="saved" aria-label="Saved pets"><i data-icon="heart"></i><span>Saved</span><b id="savedCount" hidden></b></a>
   <button class="avatar" data-do="account" aria-label="Open demo profile">
   <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="1" y="1" width="42" height="42" rx="21" fill="#daef98"/><g fill="#1a2231"><path d="M10 12h3v2h3v2h12v-2h3v-2h3v16h-2v2h-3v2H15v-2h-3v-2h-2z"/><path fill="#e6f8ac" d="M15 21h3v4h-3zm11 0h3v4h-3zm-6 5h4v2h-4z"/></g></svg>
@@ -787,6 +891,7 @@ async function copyFile(){
 'use strict';
 const $=s=>root.querySelector(s), $$=s=>[...root.querySelectorAll(s)];
 const icons={
+video:'<rect x="2.5" y="5" width="13" height="14" rx="3"/><path d="m15.5 10 6-4v12l-6-4Z"/>',
 heart:'<path d="M20.8 4.8a5.45 5.45 0 0 0-7.7 0L12 6l-1.1-1.2a5.45 5.45 0 0 0-7.7 7.7L12 21l8.8-8.5a5.45 5.45 0 0 0 0-7.7Z"/>',
 play:'<circle cx="12" cy="12" r="9.5"/><path d="m10.3 8.6 5.2 3.4-5.2 3.4z" fill="currentColor" stroke-width="1.2"/>',
 spark:'<path d="M10 3c-.6 5.9-2.7 8.1-8 9 5.3.9 7.4 3.1 8 9 .6-5.9 2.7-8.1 8-9-5.3-.9-7.4-3.1-8-9ZM19 1v6m-3-3h6m-3 13v4m-2-2h4"/>',
@@ -802,9 +907,9 @@ sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.
 function icon(name){return '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">'+icons[name]+'</svg>'}
 $$('[data-icon]').forEach(e=>e.innerHTML=icon(e.dataset.icon));
 const dialog=$('#modal'),panel=$('#panel'),statusEl=$('#status'),key='pawtwin-demo-v1';
-let db={saved:[],plans:{},posts:{},requests:{}},persist=true,filter='All pets',page='discover',lastFocus,timer,backFn,mode,kind,answers,chosenFile,results,photoCache,epoch=0;
+let db={saved:[],plans:{},posts:{},requests:{},usedCalls:{}},persist=true,filter='All pets',page='discover',lastFocus,timer,backFn,mode,kind,answers,chosenFile,results,photoCache,epoch=0;
 try{let data=JSON.parse(localStorage.getItem(key));if(data&&Array.isArray(data.saved)&&data.plans&&data.posts)db=data}catch{persist=false}
-db.requests??={};
+db.requests??={};db.usedCalls??={};
 function save(){try{localStorage.setItem(key,JSON.stringify(db))}catch{persist=false}}
 function notify(s){statusEl.textContent=s;statusEl.classList.add('show');clearTimeout(timer);timer=setTimeout(()=>statusEl.classList.remove('show'),2500)}
 function action(name,label,cls='',id=''){return '<button class="'+cls+'" data-do="'+name+'" data-id="'+id+'">'+label+'</button>'}
@@ -821,7 +926,7 @@ function meter(p){
 }
 function card(p){
  let sub=plan(p);
- const body='<span class="photo"><img style="'+photoStyle(p)+'" alt="'+p.name+', '+p.breed+'" src="'+art(p)+'">'+(sub?'<span class="flag">'+(sub.paused?'Paused':'$'+sub.amount+' / month')+'</span>':'')+'</span><span class="cardTitle">'+p.name+'</span><span class="detail">'+desc(p)+'</span><span class="cardTag">'+p.tag+' · '+p.size+'</span>'+meter(p);
+ const body='<span class="photo"><img style="'+photoStyle(p)+'" alt="'+p.name+', '+p.breed+'" src="'+art(p)+'">'+(sub?'<span class="flag">'+(sub.paused?'Paused':tierOf(p)+' · $'+sub.amount+'/mo')+'</span>':'')+'</span><span class="cardTitle">'+p.name+'</span><span class="detail">'+desc(p)+'</span><span class="cardTag">'+p.tag+' · '+p.size+'</span>'+meter(p);
  return '<article class="card">'+action(page==='mine'&&sub?'journal':'pet',body,'cardMain',p.id)+like(p)+'</article>';
 }
 function markCurrent(name){
@@ -838,11 +943,18 @@ function listing(){
  $('#listTitle').textContent=mine?'My pets':saved?'Saved pets':'Meet the pets';
  $('#filters').innerHTML=mine||saved?'':filters(filter,'filter');
  if(!mine&&!saved)list=list.filter(p=>matchFilter(p,filter));
- $('#summary').innerHTML=mine&&list.length?'<div class="summaryLine"><b>$'+list.reduce((s,p)=>s+raised(p)-p.raised,0)+' / month in demo pledges</b><span>Select a pet for updates or review a request below.</span></div>'+activityRows()+'':'';
+ $('#summary').innerHTML=mine&&list.length?mySupport(list):'';
  $('#grid').innerHTML=list.map(card).join('');
- if(!list.length)$('#summary').innerHTML='<div class="empty"><div class="bigIcon">'+icon(mine?'book':'heart')+'</div><h3>'+(mine?'Your first chapter awaits':'A home for your favorites')+'</h3><p>'+(mine?'Sponsor a pet, plan a visit or try an adoption application to see it here.':'Tap the heart on a pet to save them here.')+'</p>'+action('browse','Explore pets','primary')+'</div>';
+ if(!list.length)$('#summary').innerHTML='<div class="empty"><div class="bigIcon">'+icon(mine?'book':'heart')+'</div><h3>'+(mine?'Your first chapter awaits':'A home for your favorites')+'</h3><p>'+(mine?'Sponsor a pet, plan a visit or try an adoption application to see it here.':'Tap the heart on a pet to save them here.')+'</p>'+action('browse','Explore pets','primary')+(mine?action('plans','See monthly plans','text flat'):'')+'</div>';
 }
 function route(){
+ const special=location.hash.match(/^#(plans|report)(?:-([0-9]+))?$/);
+ if(special&&typeof arguments[0]!=='string'&&!inside){
+  page='discover';listing();
+  const p=PETS[+special[2]]||PETS[0];exampleReturn=()=>sponsorHome(p);
+  if(special[1]==='report')previewReport(p);else sponsorHome(p);
+  return
+ }
  const petId=location.hash.match(/^#pet-([0-9]+)$/);
  if(petId&&PETS[+petId[1]]&&!inside&&typeof arguments[0]!=='string'){page='discover';listing();profile(PETS[+petId[1]]);return}
  const hash=typeof arguments[0]==='string'?arguments[0]:location.hash.slice(1);page=['pets','mine','saved'].includes(hash)?hash:'discover';filter='All pets';if(dialog.open)dialog.close();listing();
@@ -931,7 +1043,7 @@ function renderStudy(){
 function learn(){
  show(heading('How it works')+'<div class="options">'+
  option('spark','How matching works','See the weights, examples and photo test results.','method')+
- option('heart','Sponsor a pet','Choose a monthly amount. Pause or change it under My pets.','browse')+
+ option('heart','Compare monthly plans','Preview care reports, weekly notes and video check-ins.','plans')+
  option('book','Follow their story','See the diary, budget, visits and adoption requests.','mine')+
  option('dog','Visit or adopt','Open a profile to arrange an introduction or check your home fit.','browse')+
  '</div><p class="small">Practice with fictional animals. There are no real charges or bookings.</p>'+action('start',icon('spark')+'Find my twin','primary full'))
@@ -940,7 +1052,7 @@ function about(){
  show(heading('Inside PawTwin')+'<p>Meet 12 fictional animals from three demo rescues in Malaysia. Photos are real and illustrate fictional profiles. The people and animals pictured are not participants in a rescue campaign. Sample budgets are in US dollars.</p>'+action('credits','Photo credits','text flat')+action('method','How matching works','secondary full')+
  '<h3>Where the money would go</h3><p>In a live pilot, a verified partner would receive each monthly pledge through a payment processor. A signed payment confirmation would update the pet’s budget. The partner would post receipts and care notes for review. In this demo, the progress bar records a local pledge only.</p>'+
  '<h3>Visits and adoption</h3><p>These are free, independent of support and simulated locally. A real shelter would handle introductions and review applications. No animal is reserved here.</p>'+
- '<h3>Your privacy</h3><p>Match photos stay in memory during matching. Your saved pets, pledges, diary posts and demo requests are stored only in this browser. Do not enter personal information. You can clear local data from your demo profile.</p>'+action('account','Demo profile','secondary full'))
+ '<h3>Your privacy</h3><p>Match photos stay in memory during matching. Your saved pets, pledges, diary posts and demo requests are stored only in this browser. External calls open Jitsi only when you choose to join. Meeting links and calendar files can be shared manually. Do not enter personal information. You can clear local data from your demo profile.</p>'+action('account','Demo profile','secondary full'))
 }
 
 function account(){
@@ -970,11 +1082,11 @@ function saveRequest(p,key,value){
  if(!Object.keys(db.requests[p.id]).length)delete db.requests[p.id];
  save();listing();
 }
-function daysAhead(now=new Date()){
+function daysAhead(now=new Date(),count=6){
  const out=[];
  const today=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kuala_Lumpur',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(now);
  const part=k=>+today.find(p=>p.type===k).value;
- for(let i=1;out.length<6;i++){
+ for(let i=1;out.length<count;i++){
   const d=new Date(Date.UTC(part('year'),part('month')-1,part('day')+i));
   if(d.getUTCDay()!==1)out.push([d.toISOString().slice(0,10),d.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric',timeZone:'UTC'})]);
  }
@@ -982,12 +1094,17 @@ function daysAhead(now=new Date()){
 }
 const visitTimes=['10:00','11:30','14:00','15:30'];
 const visitTypes=['Shelter visit','Video introduction'];
-function occupied(id,date,time){return PETS.some(p=>p.id!==id&&requests(p).visit?.date===date&&requests(p).visit?.time===time)}
+function occupied(id,date,time,key='visit'){
+ return PETS.some(p=>['visit','call'].some(k=>{
+  const r=requests(p)[k];
+  return (p.id!==id||k!==key)&&r?.date===date&&r?.time===time
+ }))
+}
 function visit(p,edit=false){
  const v=requests(p).visit;if(v&&!edit)return statusRequest(p,'visit');
  const days=daysAhead();
  show('<div class="eyebrow">Meet & greet · Demo</div>'+heading((edit?'Reschedule with ':'Visit ')+p.name)+byline(p)+
- '<p>'+p.shelter+' · '+p.city+', Malaysia<br>30 minutes, local shelter time (UTC+8).</p>'+
+ '<p>'+p.shelter+' · '+p.city+', Malaysia<br>30 minutes, local shelter time (UTC+8).</p><p class="small">A free video introduction includes a Jitsi link after demo confirmation. No sponsorship is required.</p>'+
  choices('visitType','How would you like to meet?',visitTypes,v?.type||visitTypes[0])+
  '<label for="visitDay">Pick a day</label><select class="input" id="visitDay">'+days.map(([iso,label])=>'<option value="'+iso+'" '+(iso===v?.date?'selected':'')+'>'+label+'</option>').join('')+'</select>'+
  '<fieldset><legend>Available times</legend><div class="pick slots" id="slots"></div></fieldset>'+
@@ -1045,10 +1162,14 @@ function statusRequest(p,key,staff=false){
  if(!v)return profile(p);
  const final=visitOnly?'Confirmed in demo':'Meet & greet invited';
  const ready=v.status===final;
+ if(ready&&visitOnly&&v.type===visitTypes[1]&&!v.room){
+  const room=newRoom();if(room){v.room=room;save()}
+ }
  show('<div class="eyebrow">'+(staff?'Volunteer view':'My pets')+' · Simulation</div>'+heading(visitOnly?'Visit with '+p.name:p.name+'’s application')+
  byline(p)+'<span class="tag green">'+safe(v.status)+'</span>'+
  (visitOnly?'<div class="box"><b>'+safe(v.type)+'</b><p>'+safe(v.date)+' · '+safe(v.time)+' (UTC+8)<br>'+p.shelter+' · '+p.city+'</p></div>':homeSummary(v)+(TwinModel.evaluate(p,v).unknown.length?'<div class="notice">Discuss introductions with '+TwinModel.evaluate(p,v).unknown.join(' and ')+'.</div>':''))+
  '<p>'+(visitOnly?(ready?'Practice visit confirmed. Ask about daily care, introductions and routines. No real booking exists.':'The demo shelter can review your request in Shelter desk.'):(ready?'The next step is a conversation. No animal has been reserved or adopted.':'A volunteer would review the care plan before inviting you to meet.'))+'</p>'+
+ (visitOnly&&ready?videoLinks(p,key,v):'')+
  (staff?(!ready?action(visitOnly?'approveVisit':'invite',visitOnly?'Confirm demo visit':'Invite to meet','primary full',p.id):'')+action('desk','Return to Shelter desk','secondary full'):
  (ready&&!visitOnly?action('visit','Plan a visit','primary full',p.id):'')+
  (!ready?action('desk','Try the volunteer view','secondary full'):'')+
@@ -1061,15 +1182,15 @@ function removeRequest(p,key){
  show(heading(visitOnly?'Cancel this visit?':'Withdraw your application?')+byline(p)+'<p>This removes the request from your demo. Your other activity will stay as it is.</p>'+action(visitOnly?'removeVisit':'removeApp','Yes, remove request','primary full',p.id)+action(visitOnly?'visit':'adopt','Keep request','secondary full',p.id),()=>statusRequest(p,key))
 }
 function queue(){
- return PETS.map(p=>['visit','adopt'].map(k=>{
+ return PETS.map(p=>['visit','adopt','call'].map(k=>{
   const v=requests(p)[k];if(!v)return '';
-  return action(k==='visit'?'reviewVisit':'reviewAdopt','<img src="'+art(p)+'" alt=""><span>'+p.name+' · '+(k==='visit'?'Visit':'Adoption')+'<small>'+safe(v.status)+'</small></span><span>Review</span>','alt',p.id)
+  return action(k==='visit'?'reviewVisit':k==='call'?'reviewCall':'reviewAdopt','<img src="'+art(p)+'" alt=""><span>'+p.name+' · '+(k==='visit'?'Visit':k==='call'?'Video check-in':'Adoption')+'<small>'+safe(v.status)+'</small></span><span>Review</span>','alt',p.id)
  }).join('')).join('')
 }
 function activityRows(){
- return PETS.map(p=>['visit','adopt'].map(k=>{
+ return PETS.map(p=>['visit','adopt','call'].map(k=>{
   const v=requests(p)[k];if(!v)return '';
-  return action(k,'<img src="'+art(p)+'" alt=""><span>'+p.name+' · '+(k==='visit'?'Visit':'Adoption')+'<small>'+safe(v.status)+(k==='visit'?' · '+safe(v.date):'')+'</small></span><span>View</span>','alt',p.id)
+  return action(k,'<img src="'+art(p)+'" alt=""><span>'+p.name+' · '+(k==='visit'?'Visit':k==='call'?'Video check-in':'Adoption')+'<small>'+safe(v.status)+(k!=='adopt'?' · '+safe(v.date):'')+'</small></span><span>View</span>','alt',p.id)
  }).join('')).join('')
 }
 
@@ -1413,44 +1534,292 @@ async function share(p){
  const str='My PawTwin is '+p.name+' the '+p.breed+'! We got a '+results.find(r=>r.id===p.id).score+'/100 match. Try PawTwin at https://victoriaportnaya.github.io/pawtwin-rescue/#pet-'+p.id;
  const c=$('#copied');try{await navigator.clipboard.writeText(str);c.textContent='Match copied.'}catch{c.textContent=str}
 }
-function pledge(p,edit=false){
- const limit=p.goal-p.raised,old=plan(p);
- show(heading(edit?'Edit monthly pledge':'Sponsor '+p.name)+byline(p)+
- '<div class="notice"><b>Simulation only.</b> No payment details are needed and no money will be charged.</div>'+
- '<h3>Monthly amount in USD</h3><div class="amounts">'+[3,5,10,20].filter(n=>n<=limit).map(n=>action('amount','$'+n,'',n)).join('')+'</div><label for="amount">Your pledge ($1–$'+limit+')</label><input class="input" id="amount" type="number" value="'+(old?.amount||Math.min(5,limit))+'" min="1" max="'+limit+'" step="1" inputmode="numeric"><div class="error" id="amountError" role="alert"></div><div id="quote" aria-live="polite"></div>'+action('confirm','Confirm demo pledge','primary full',p.id)+'<div class="demo">Change, pause or end anytime under My pets.</div>',()=>edit?journal(p):profile(p,results?()=>result(p.id):null));
- const input=$('#amount');input.oninput=()=>{
- const v=Number(input.value),ok=!!TwinModel.quote(p,v);$$('.amounts button').forEach(b=>b.classList.toggle('chosen',+b.dataset.id===v));
- $('#amountError').textContent=ok?'':'Enter a whole dollar amount from $1 to $'+limit+'.';
- $('[data-do="confirm"]').disabled=!ok;
- $('#quote').innerHTML=ok?'<div class="box"><b>'+p.name+'’s monthly goal</b>'+meter({...p,id:-1,raised:p.raised+v})+'<p class="small">Your $'+v+' would cover '+(100*v/p.goal).toFixed(1)+'% of this budget at '+p.shelter+'.</p></div>':'';
- $('[data-do="confirm"]').textContent=edit?'Save $'+(ok?v:'')+' monthly pledge':'Confirm demo pledge'+(ok?' · $'+v+'/mo':'')
+// Tier thresholds are applied to the committed amount, including old and custom pledges.
+const tiers=[
+ {name:'Friend',usd:5,icon:'heart',detail:'Photo diary and monthly care reports with a budget breakdown.'},
+ {name:'Buddy',usd:10,icon:'book',detail:'Everything in Friend, plus weekly notes, progress charts and printable reports.'},
+ {name:'Guardian',usd:20,icon:'video',detail:'Everything in Buddy, plus a 10-minute video check-in with a volunteer each month.'}
+];
+const level=amount=>amount>=20?2:amount>=10?1:0;
+const access=p=>!plan(p)||plan(p).paused?-1:level(plan(p).amount);
+const tierOf=p=>tiers[level(plan(p).amount)].name;
+const amountsFor=p=>p.goal-p.raised;
+const dollars=x=>'$'+x.toFixed(2),safe=t=>String(t).replace(/[&<>"']/g,x=>'&#'+x.charCodeAt(0)+';');
+const date=t=>new Date(t).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
+function compareTiers(p,amount,selectable){
+ return '<div class="tiers" aria-label="Monthly support levels">'+tiers.map((t,i)=>{
+  const on=level(amount)===i,enabled=t.usd<=amountsFor(p);
+  const item='<span class="levelPic">'+icon(t.icon)+'</span><span class="levelCopy"><b>'+t.name+'</b><small>'+t.detail+'</small></span><span class="levelPrice">$'+t.usd+'<small>/mo</small></span>';
+  return selectable?'<button data-do="amount" data-id="'+t.usd+'" aria-pressed="'+on+'" '+(enabled?'':'disabled')+'>'+item+'</button>':'<div>'+item+'</div>'
+ }).join('')+'</div>'
+}
+function sponsorHome(p=PETS.find(p=>plan(p))||PETS[0]){
+ show('<div class="eyebrow">Monthly sponsorship · USD</div>'+heading('Choose how to help')+
+ '<p>Every level supports the same care fund. Meet a pet or apply to adopt for free.</p>'+
+ '<label for="supportPet">Choose a pet</label><select id="supportPet" class="input">'+PETS.map(x=>'<option value="'+x.id+'" '+(p.id===x.id?'selected':'')+'>'+x.name+' · '+x.breed+(plan(x)?' · '+tierOf(x):'')+'</option>').join('')+'</select>'+
+ compareTiers(p,0,false)+
+ action('exampleReport',icon('book')+'Preview a care report','secondary full',p.id)+
+ action(plan(p)?'edit':'pledge',plan(p)?'Change '+p.name+'’s plan':'Sponsor '+p.name,'primary full',p.id)+
+ '<p class="small">Custom pledges start at $1. This demo simulates payments, reports and shelter approval. Video links open Jitsi in a separate tab.</p>')
+ $('#supportPet').onchange=()=>sponsorHome(PETS[+$('#supportPet').value])
+}
+function pledge(p,edit=false,suggested){
+ const limit=amountsFor(p),old=plan(p),initial=suggested??old?.amount??Math.min(5,limit);
+ show('<div class="eyebrow">'+p.shelter+' · Demo</div>'+heading(edit?'Change your plan':'Sponsor '+p.name)+
+ '<div class="pledgeIntro"><img src="'+art(p)+'" alt=""><span><b>$'+limit+' left for '+p.name+'</b><small>Monthly goal $'+p.goal+' · No real charges</small></span></div>'+
+ compareTiers(p,initial,true)+
+ '<div class="customRow"><label for="amount">Custom amount in USD<small>$1–$'+limit+' per month</small></label><input class="input" id="amount" type="number" value="'+initial+'" min="1" max="'+limit+'" step="1" inputmode="numeric"></div><div class="error" id="amountError" role="alert"></div>'+
+ '<div id="quote" aria-live="polite"></div>'+action('confirm','Confirm demo pledge','primary full',p.id)+
+ '<div class="demo">Pause or end anytime. No priority for adoption.</div>'+action('previewPledge','Preview a care report','text flat',p.id),
+ ()=>edit&&plan(p)?journal(p):profile(p,results?()=>result(p.id):null));
+ const input=$('#amount');
+ input.oninput=()=>{
+  const v=Number(input.value),ok=!!TwinModel.quote(p,v),paused=old?.paused;
+  $$('.tiers button').forEach((b,i)=>b.setAttribute('aria-pressed',String(ok&&level(v)===i)));
+  $('#amountError').textContent=ok?'':'Enter a whole dollar amount from $1 to $'+limit+'.';
+  $('[data-do="confirm"]').disabled=!ok;
+  $('#quote').innerHTML=ok?'<div class="giftSummary"><b>'+tiers[level(v)].name+' · $'+v+'/mo</b><span>'+ (paused?'Paused until you resume':(100*v/p.goal).toFixed(1)+'% of the budget')+'</span></div>'+meter({...p,id:-1,raised:p.raised+(paused?0:v)})+
+  (requests(p).call&&level(v)<2?'<p class="notice">Changing to this level will cancel your Guardian call in PawTwin.</p>':''):'';
+  $('[data-do="confirm"]').textContent=edit?'Save plan'+(ok?' · $'+v+'/mo':''):'Confirm demo pledge'+(ok?' · $'+v+'/mo':'')
  };input.oninput()
 }
 function commit(p){
- let amount=Number($('#amount').value);if(!TwinModel.quote(p,amount))return;
+ const amount=Number($('#amount').value);if(!TwinModel.quote(p,amount))return;
  const before=plan(p);db.plans[p.id]={amount,paused:before?.paused||false,started:before?.started||Date.now()};
+ if(level(amount)<2)dropCheckIn(p);
  save();listing();
  if(before){journal(p);return}
- show('<div class="center"><div class="twin solo"><img alt="" src="'+art(p)+'"><i>'+icon('heart')+'</i></div>'+heading('You’re on team '+p.name+'!')+'<p>Your $'+amount+' monthly demo pledge is active. No money was charged.</p></div>'+meter(p)+action('journal',icon('book')+'Open '+p.name+'’s diary','primary full',p.id)+action('mine','View my pets','text flat'))
+ show('<div class="center"><div class="twin solo"><img alt="" src="'+art(p)+'"><i>'+icon('heart')+'</i></div>'+heading('You’re on team '+p.name+'!')+'<p>'+tierOf(p)+' · $'+amount+' per month. No money was charged.</p></div>'+meter(p)+
+ action('journal',icon('book')+'Open '+p.name+'’s diary','primary full',p.id)+action('report','Care reports','secondary full',p.id)+
+ (access(p)===2?action('call',icon('video')+'Schedule a video check-in','secondary full',p.id):'')+action('mine','View my pets','text flat'))
 }
-const dollars=x=>'$'+x.toFixed(2),safe=t=>String(t).replace(/[&<>"']/g,x=>'&#'+x.charCodeAt(0)+';');
-const date=t=>new Date(t).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
-function journal(p,report=false){
- const sub=plan(p);if(!sub)return profile(p);
- let news=db.posts[p.id]||[];
- const quote=TwinModel.quote(p,sub.paused?1:sub.amount),budget=TwinModel.quote({...p,raised:0},p.goal);
- let body=report?'<h3>Monthly care budget</h3>'+meter(p)+'<div class="box report"><div class="row small"><b>Category</b><b>Goal / Your share</b></div>'+
- ['food','clinic','supplies'].map((k,i)=>'<div class="row"><span>'+['Food','Vet care','Supplies'][i]+'</span><b>'+dollars(budget[k])+' / '+dollars(sub.paused?0:quote[k])+'</b></div>').join('')+
- '<div class="row"><b>Total</b><b>$'+p.goal+' / $'+(sub.paused?0:sub.amount)+'</b></div></div><p class="small">Illustrative split from '+p.shelter+'’s demo budget. These are planned allocations. No funds were collected or spent.</p>':
- news.map(n=>'<div class="story">'+(n.photo&&/^data:image\/jpeg;base64,/.test(n.photo)?'<img class="feature" data-do="zoom" alt="Volunteer photo" src="'+safe(n.photo)+'">':'')+'<span class="tag green">Local update · '+date(n.date)+'</span><p>'+safe(n.note)+'</p></div>').join('')+
- '<div class="story">'+(PHOTOS[p.id][1]?cover(p,true):'')+'<div class="small">'+p.shelter+' · Latest sample update</div><h3>'+p.title+'</h3><p>'+p.story+'</p></div><div class="story"><div class="small">Earlier in the diary</div><p>'+p.previous+'</p></div>';
- show(heading(p.name+'’s journal')+'<div class="row"><span class="tag '+(sub.paused?'':'green')+'">'+(sub.paused?'Paused':'Active')+' · $'+sub.amount+'/mo</span>'+action('manage','Manage pledge','text',p.id)+'</div><div class="filters"><button aria-pressed="'+!report+'" data-do="journal" data-id="'+p.id+'">Diary</button><button aria-pressed="'+report+'" data-do="report" data-id="'+p.id+'">Care report</button></div>'+body+requestActions(p)+impact(p)+action('mine','View my pets','secondary full')+'<div class="demo">Simulated pledge · Sample shelter updates</div>');
-}
+const planIntro=(p)=>'<div class="row planHead"><span class="tag '+(plan(p).paused?'':'green')+'">'+(plan(p).paused?'Paused · ':'')+tierOf(p)+' · $'+plan(p).amount+'/mo</span>'+action('manage','Manage pledge','text',p.id)+'</div>';
 function manage(p){
- const s=plan(p);
- show(heading('Manage pledge')+byline(p)+'<div class="box"><b>$'+s.amount+' per month · '+(s.paused?'Paused':'Active')+'</b><p>Demo started '+date(s.started)+'. No charges.</p></div>'+
- action('edit','Change amount','primary full',p.id)+action('pause',s.paused?'Resume pledge':'Pause pledge','secondary full',p.id)+action('stop','End sponsorship','text flat danger',p.id),()=>journal(p))
+ const s=plan(p);if(!s)return pledge(p);
+ show(heading('Manage pledge')+byline(p)+'<div class="box"><b>'+tierOf(p)+' · $'+s.amount+' per month · '+(s.paused?'Paused':'Active')+'</b><p>'+tiers[level(s.amount)].detail+'</p><p class="small">Demo started '+date(s.started)+'. No charges.</p></div>'+
+ (requests(p).call?'<p class="notice">Pausing, ending or switching to a lower plan removes the check-in from PawTwin. An external link already shared may still work.</p>':'')+
+ action('edit','Change plan or amount','primary full',p.id)+action('pause',s.paused?'Resume pledge':'Pause pledge','secondary full',p.id)+action('stop','End sponsorship','text flat danger',p.id),()=>journal(p))
 }
+function newsItems(p){
+ return (db.posts[p.id]||[]).map(n=>'<div class="story">'+(n.photo&&/^data:image\/jpeg;base64,/.test(n.photo)?'<img class="feature" data-do="zoom" alt="Volunteer photo" src="'+safe(n.photo)+'">':'')+'<span class="tag green">Local update · '+date(n.date)+'</span><p>'+safe(n.note)+'</p></div>').join('')
+}
+function starterDiary(p){
+ return newsItems(p)+'<div class="story">'+cover(p,!!PHOTOS[p.id][1])+'<div class="small">'+p.shelter+' · Sample diary</div><h3>'+p.title+'</h3><p>'+p.story+'</p></div><div class="story"><div class="small">Earlier in the diary</div><p>'+p.previous+'</p></div>'
+}
+function journal(p,report=false,period=0){
+ const sub=plan(p);if(!sub)return profile(p);
+ const tab=report===true?'report':report||'journal',tier=access(p);
+ const tabs=[['journal','Diary'],['report','Care report'],['videoTab','Video']];
+ const weekly=tier>=1?weeklyNotes(p):'<div class="upgradeLine"><b>Weekly notes and progress</b><p>Buddy includes a closer look at '+p.name+'’s routine and printable reports.</p>'+action(sub.paused?'manage':'buddy',sub.paused?'Manage pledge':'See Buddy · $10/mo','text',p.id)+'</div>';
+ const body=tab==='report'?renderReport(p,period,false):tab==='videoTab'?callPanel(p):starterDiary(p)+weekly;
+ show(heading(p.name+'’s journal')+planIntro(p)+
+ '<div class="journalTabs">'+tabs.map(([a,t])=>'<button aria-pressed="'+(tab===a)+'" data-do="'+a+'" data-id="'+p.id+'">'+(a==='videoTab'?icon('video'):'')+t+'</button>').join('')+'</div>'+
+ (sub.paused?'<div class="notice">Pledge paused. Your budget share is zero. Resume to use your plan extras.</div>':'')+body+
+ '<div class="freeMeet"><b>Meet '+p.name+'</b><p>Introductions and adoption requests are free for everyone.</p>'+requestActions(p)+'</div>'+impact(p)+action('mine','View my pets','secondary full')+'<div class="demo">Simulated pledge · Sample shelter updates</div>');
+}
+function mySupport(list){
+ const supported=list.filter(p=>plan(p));
+ return '<div class="mySupport"><div class="row"><div><span class="eyebrow">Monthly support · Demo</span><strong>$'+supported.reduce((s,p)=>s+raised(p)-p.raised,0)+'<small> / month</small></strong></div>'+action('plans','Compare plans','secondary')+'</div>'+
+ supported.map(p=>'<div class="supportItem"><div class="pledgeIntro"><img src="'+art(p)+'" alt=""><span><b>'+p.name+' · '+tierOf(p)+'</b><small>'+(plan(p).paused?'Paused':'$'+plan(p).amount+' per month')+' · '+p.shelter+'</small></span>'+action('manage','Manage','text',p.id)+'</div><div class="quickLinks">'+action('journal','Diary','',p.id)+action('report','Reports','',p.id)+action('videoTab',icon('video')+'Video','',p.id)+'</div></div>').join('')+activityRows()+'</div>'
+}
+
+// Three completed sample months, oldest first. Each set of four notes is a volunteer's latest diary.
+const records=[
+ ['Short walks',[18,22,24],'He took the shady route twice in one day.','He learned to wait at the gate while we clip on the lead.','He now brings his yellow ball back to the same bench.','He waited by the snack drawer after breakfast.','We tried a five-minute walk before lunch.','He carried his yellow ball to the gate.','He settled beside a new volunteer for a nap.','A soft harness'],
+ ['Play sessions',[19,26,31],'She watched the feather wand from under a chair.','She followed the wand all the way up the cat tree.','She started asking to play with a chirp at the door.','A paper bag was the toy of the day.','She chose the tallest perch.','Two soft paws caught the feather wand.','She brought her spring toy back for another round.','A feather wand'],
+ ['Puzzle sessions',[15,20,18],'Oreo found every treat in a rolled towel.','He worked through two new puzzles with a volunteer.','Rain cut two outdoor games short, so we played scent games indoors.','He tried a new biscuit puzzle.','He found the hidden toy by smell.','A wet afternoon meant towel games inside.','He fetched the blue rope three times.','A puzzle feeder'],
+ ['Social visits',[8,12,16],'Luna watched visitors from the top shelf.','She began sitting a little closer during reading time.','She chose to greet a volunteer at the door.','She peeked over the top shelf.','She accepted a treat by the window.','She nudged the brush with her cheek.','She came down to greet a familiar voice.','A window hammock'],
+ ['Group walks',[12,17,21],'Maple took a short walk with one familiar dog.','She waited for her walking buddy at the gate.','She explored a new route with two friends.','She sniffed every puddle by the gate.','She shared a bench with her walking buddy.','A new squeaky toy kept her busy indoors.','She sat still while we dried her paws.','A quick-dry towel'],
+ ['Quiet visits',[7,11,14],'Pepper let us read beside his blanket.','He started leaving his chair to say hello.','He curled up beside the volunteer before the first page.','He chose the warmest chair.','He listened to a story without hiding.','He nudged a book out of the way.','He fell asleep beside a familiar hand.','A fleece blanket'],
+ ['Garden outings',[20,18,23],'Bear chose the shaded path most mornings.','We spent more time resting on his mat during warm afternoons.','A bed closer to the door made garden trips easier.','We put a mat beside his bed.','He enjoyed a slow lap of the garden.','A cool morning meant extra time outside.','He rested his head on a volunteer’s knee.','A non-slip mat'],
+ ['Brush sessions',[10,15,17],'Pearl let us brush her shoulders by the window.','She stayed for a few more strokes each time.','She now walks over when we take out the brush.','She chose the sunny window.','She rubbed her cheek on the brush.','We moved the cushion into the afternoon sun.','She purred through a whole brushing session.','A soft brush'],
+ ['Trail walks',[22,25,27],'Pip followed the familiar trail behind the shelter.','He stopped to investigate every log along a longer route.','He started waiting at crossings without a reminder.','He chose a stick almost as long as his body.','He explored the footbridge.','He paused for a passing bicycle.','He waited at the gate for his lead.','A trail lead'],
+ ['Play sessions',[21,29,34],'Miso learned to climb through a cardboard tunnel.','He started carrying his little mouse between rooms.','He brought his toy to a visitor and waited for a throw.','He inspected a new box.','He pounced on the toy mouse.','He squeezed through the cardboard tunnel.','He chose a lap for his afternoon nap.','A toy mouse'],
+ ['Trust sessions',[9,14,19],'Scout accepted treats left by the gate.','She crossed the yard to meet a familiar volunteer.','She brought a stick to someone new for the first time.','She watched us from the gate.','We played a quiet game of fetch.','She sniffed a new visitor’s shoes.','She chose to sit beside the bench.','A training pouch'],
+ ['Social visits',[11,15,14],'Cleo watched visitors from a basket.','She joined volunteers during morning rounds.','She preferred shorter visits and a quiet corner after lunch.','She claimed the empty basket.','She greeted us before breakfast.','She spent a rainy morning by the window.','She chose a quiet corner after lunch.','A basket liner']
+];
+function reportMonth(offset,now=new Date()){
+ const kl=new Date(+now+8*3600000);
+ const m=new Date(Date.UTC(kl.getUTCFullYear(),kl.getUTCMonth()-offset,1));
+ const format=month=>m.toLocaleDateString('en-US',{month,year:month==='long'?'numeric':undefined,timeZone:'UTC'});
+ return {name:format('long'),short:format('short'),id:m.toISOString().slice(0,7)}
+}
+function sampleReport(p,offset){
+ const [metric,values,...notes]=records[p.id],index=3-offset;
+ const spent=p.goal-4-(p.id*3+index*5)%11;
+ const food=Math.round(spent*[.54,.50,.47][index]),clinic=Math.round(spent*[.21,.32,.35][index]);
+ return {month:reportMonth(offset),metric,count:values[index],note:notes[index],spent,parts:[food,clinic,spent-food-clinic],item:notes[7]}
+}
+function weeklyNotes(p){
+ return '<section class="weekly"><div class="eyebrow">Buddy · '+reportMonth(1).name+' · Sample</div><h3>Four weeks with '+p.name+'</h3>'+records[p.id].slice(5,9).map((t,i)=>'<div><b>W'+(i+1)+'</b><span>'+t+'</span></div>').join('')+'</section>'
+}
+function chart(p){
+ const [metric,values]=records[p.id],max=Math.max(...values);
+ return '<div class="history"><b>'+metric+' over three months</b>'+values.map((n,i)=>'<div><span>'+reportMonth(3-i).short+'</span><span class="historyBar"><i style="width:'+Math.round(n/max*100)+'%"></i></span><b>'+n+'</b></div>').join('')+'</div>'
+}
+function sampleDetails(p,offset){
+ const z=sampleReport(p,offset);
+ return '<section class="past"><div class="eyebrow">'+z.month.name+' · Sample report</div>'+
+ '<h3>'+z.count+' '+z.metric.toLowerCase()+'</h3><p>'+z.note+'</p>'+
+ '<div class="ledger"><div class="row"><b>Sample expenses</b><b>'+dollars(z.spent)+'</b></div>'+
+ ['Food','Vet care',z.item].map((s,i)=>'<div class="row"><span>'+s+'</span><strong>'+dollars(z.parts[i])+'</strong></div>').join('')+'</div></section>'
+}
+function budgetDetails(p,preview){
+ const sub=plan(p),amount=preview?10:sub&&!sub.paused?sub.amount:0;
+ const budget=TwinModel.quote({...p,raised:0},p.goal),quote=TwinModel.quote(p,amount);
+ return '<div class="eyebrow">'+reportMonth(0).name+' · '+(preview?'Example pledge':'Planned care')+'</div><h3>Monthly care budget</h3>'+
+ (preview?meter({...p,id:-1,raised:p.raised+amount}):meter(p))+
+ '<div class="ledger"><div class="row small"><b>Category</b><b>Goal / '+(preview?'Example':'Your share')+'</b></div>'+
+ ['food','clinic','supplies'].map((k,i)=>'<div class="row"><span>'+['Food','Vet care','Supplies'][i]+'</span><strong>'+dollars(budget[k])+' / '+dollars(quote?.[k]||0)+'</strong></div>').join('')+
+ '<div class="row"><b>Total</b><b>'+dollars(p.goal)+' / '+dollars(amount)+'</b></div></div>'+
+ '<p class="small">The plan sets aside 50% for food, 30% for vet care and 20% for supplies. No money has been collected.</p>'
+}
+function renderReport(p,offset,preview){
+ const extra=preview||access(p)>=1,act=preview?'previewMonth':'month';
+ return '<div class="monthBar" aria-label="Report period">'+[0,1,2,3].map(i=>'<button data-do="'+act+'" data-id="'+p.id+'" data-month="'+i+'" aria-pressed="'+(offset===i)+'">'+(i?reportMonth(i).short:'Plan')+'</button>').join('')+'</div>'+
+ (offset?sampleDetails(p,offset):budgetDetails(p,preview))+
+ (extra?chart(p):'<div class="upgradeLine"><b>See three months side by side</b><p>Buddy includes progress charts and printable reports.</p>'+action(plan(p).paused?'manage':'buddy',plan(p).paused?'Manage pledge':'See Buddy · $10/mo','text',p.id)+'</div>')+
+ (extra&&!preview?'<button class="secondary full" data-do="printReport" data-id="'+p.id+'" data-month="'+offset+'">Download printable report</button>':'')+
+ '<p class="small">Fictional care records. Past months illustrate the shelter’s work and never count as your payments.</p>'
+}
+let exampleReturn=null;
+function previewReport(p,offset=1){
+ show('<div class="eyebrow">Buddy preview · $10/mo</div>'+heading(p.name+'’s care report')+byline(p)+renderReport(p,offset,true)+action('back','Back to plans','primary full'),exampleReturn||(()=>sponsorHome(p)))
+}
+function downloadData(name,content,type){
+ const url=URL.createObjectURL(new Blob([content],{type})),a=document.createElement('a');
+ a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000)
+}
+function printReport(p,offset){
+ if(access(p)<1)return;
+ const m=reportMonth(offset);
+ const body=offset?sampleDetails(p,offset):budgetDetails(p,false);
+ downloadData('PawTwin-'+p.name+'-'+m.id+'.html','<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+p.name+' · '+m.name+'</title><style>body{margin:6% auto;padding:0 6%;max-width:650px;font:16px/1.5 system-ui;color:#172135}img{width:82px;height:82px;border-radius:20px;float:right;object-fit:cover}h1{letter-spacing:-.04em;line-height:1.1}h3{font-size:1.45rem;margin:10px 0}.eyebrow,header b{color:#3544c3;font-weight:700}.row,.money,.history div{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid #ddd;gap:12px}.ledger,.history{margin:18px 0;border:1px solid #ddd;border-radius:16px;padding:14px}.historyBar{flex:1}.historyBar i{display:block;border-top:7px solid #4853e0}.small,footer{font-size:.9rem;color:#475468}header{margin-bottom:28px}</style><header><img src="'+art(p)+'" alt=""><b>PawTwin · '+p.shelter+'</b><h1>'+p.name+'’s care report</h1></header>'+body+chart(p)+'<footer>Demo only · Fictional records · No payments or receipts</footer></html>','text/html;charset=utf-8')
+}
+
+// Sponsor check-ins are separate from the free adoption introduction.
+const callStart=v=>Date.parse(v.date+'T'+v.time+':00+08:00');
+const callMonth=v=>v.date.slice(0,7);
+const expiredCall=(v,now=Date.now())=>callStart(v)+600000<=now;
+function dropCheckIn(p){
+ const v=requests(p).call;
+ if(!v)return;
+ if(v.status==='Confirmed in demo'&&callStart(v)<=Date.now())db.usedCalls[p.id]=callMonth(v);
+ delete db.requests[p.id].call;
+ if(!Object.keys(db.requests[p.id]).length)delete db.requests[p.id]
+}
+function callDays(p,now=new Date()){
+ const prev=requests(p).call;
+ const used=prev?.status==='Confirmed in demo'&&callStart(prev)<=+now?callMonth(prev):db.usedCalls[p.id];
+ return daysAhead(now,40).filter(([d])=>used!==d.slice(0,7)).slice(0,7)
+}
+function localStamp(v){
+ return new Date(callStart(v)).toLocaleString('en-US',{weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'})
+}
+function newRoom(){
+ if(!globalThis.crypto?.getRandomValues)return '';
+ const id=Array.from(globalThis.crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,'0')).join('');
+ return 'https://meet.jit.si/PawTwin'+id
+}
+const validRoom=url=>typeof url==='string'&&/^https:\/\/meet\.jit\.si\/PawTwin[a-f0-9]{32}$/.test(url);
+function roomApproved(p,k,v){
+ return !!v&&validRoom(v.room)&&v.status==='Confirmed in demo'&&(k==='call'?access(p)===2:v.type===visitTypes[1])
+}
+function roomEnded(k,v){return callStart(v)+(k==='call'?10:30)*60000<=Date.now()}
+function videoLinks(p,k,v){
+ if(!roomApproved(p,k,v))return '';
+ const type=k==='call'?'Call':'Visit';
+ if(roomEnded(k,v))return '<p class="notice">This time slot has passed.</p>';
+ return '<div class="roomControls"><div class="eyebrow">Your time</div><b>'+safe(localStamp(v))+'</b>'+
+ '<p class="small">This link opens a real Jitsi room. The host signs in to start it. Share the link only with your guest. The demo shelter will not join or receive an invitation.</p>'+
+ '<a class="primary full openRoom" rel="noopener noreferrer" target="_blank" href="'+v.room+'">'+icon('video')+'Open Jitsi Meet ↗</a>'+
+ '<div class="pair">'+action('copy'+type,'Copy link','secondary',p.id)+action('calendar'+type,'Save calendar file','secondary',p.id)+'</div><div class="roomStatus small" role="status"></div></div>'
+}
+function activeRoom(p,key){
+ const v=requests(p)[key];
+ return roomApproved(p,key,v)&&!roomEnded(key,v)?v:null
+}
+async function copyRoom(p,key){
+ const v=activeRoom(p,key);if(!v)return;
+ const status=$('.roomStatus');
+ try{await navigator.clipboard.writeText(v.room);status.textContent='Link copied. You decide who receives it.'}
+ catch{status.textContent=v.room}
+}
+function calendarRoom(p,key){
+ const v=activeRoom(p,key);if(!v)return;
+ const iso=ms=>new Date(ms).toISOString().replace(/[-:]/g,'').slice(0,15)+'Z',start=callStart(v);
+ const uid=v.room.split('/').pop()+'@pawtwin.local';
+ const file=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//PawTwin//Demo//EN','BEGIN:VEVENT','UID:'+uid,'DTSTAMP:'+iso(Date.now()),'DTSTART:'+iso(start),'DTEND:'+iso(start+(key==='call'?10:30)*60000),'SUMMARY:PawTwin demo - '+p.name,'DESCRIPTION:Practice appointment. No real shelter is booked.','URL:'+v.room,'END:VEVENT','END:VCALENDAR',''].join('\r\n');
+ downloadData('PawTwin-'+p.name+'-'+v.date+'.ics',file,'text/calendar;charset=utf-8')
+}
+function callPanel(p){
+ const v=requests(p).call,unlocked=access(p)===2;
+ return '<div class="checkIn"><div class="callArt"><img src="'+art(p)+'" alt="'+p.name+'"><span>'+icon('video')+'</span></div>'+
+ '<div class="eyebrow">Guardian · $20/mo</div><h3>A video hello from '+p.name+'</h3>'+
+ '<p>Once a month, spend 10 minutes with a volunteer. Ask about '+(p.type==='Cats'?'playtime':'walks')+' and see how '+p.name+' is settling in. The pet can take a break at any time.</p>'+
+ (unlocked?(v?'<span class="tag green">'+(expiredCall(v)?'Past appointment':safe(v.status))+' · '+safe(v.date)+'</span>':'')+
+ action('call',v?'View check-in':'Schedule a video check-in','primary full',p.id):
+ action(plan(p).paused?'manage':'guardian',plan(p).paused?'Manage paused pledge':'Explore Guardian · $20/mo','primary full',p.id))+
+ '<p class="small">Demo scheduling only. You can test a real Jitsi link with your own guest after volunteer confirmation.</p></div>'+
+ '<div class="box"><b>Considering adoption?</b><p class="small">Choose a free video introduction under Plan a visit. A pledge is never required.</p></div>'
+}
+function scheduleCall(p,edit=false){
+ if(access(p)!==2)return plan(p)?journal(p,'videoTab'):profile(p);
+ const v=requests(p).call;
+ if(v&&!edit)return callStatus(p);
+ const days=callDays(p),defaultDay=days.some(([d])=>d===v?.date)?v.date:days[0][0];
+ show('<div class="eyebrow">Guardian · 10 minutes</div>'+heading('Video with '+p.name)+byline(p)+
+ '<p>Pick a time at '+p.shelter+' in Malaysia (UTC+8). One check-in per calendar month.</p>'+
+ '<label for="callDay">Shelter date</label><select id="callDay" class="input">'+days.map(([day,title])=>'<option value="'+day+'" '+(day===defaultDay?'selected':'')+'>'+title+'</option>').join('')+'</select>'+
+ '<fieldset><legend>Shelter time · UTC+8</legend><div class="pick slots" id="callTimes"></div></fieldset><div id="timeHere" class="small" aria-live="polite"></div>'+
+ '<label for="topic">What would you like to see?</label><select id="topic" class="input">'+topics.map(t=>'<option '+(v?.topic===t?'selected':'')+'>'+t+'</option>').join('')+'</select>'+
+ '<div id="callError" class="error" role="alert"></div>'+action('bookCall','Request demo check-in','primary full',p.id)+
+ '<p class="small">Saved in this browser only. A volunteer can confirm in Shelter desk. Rescheduling replaces the old request and its link.</p>',
+ ()=>v?callStatus(p):journal(p,'videoTab'));
+ const paint=()=>{
+  const d=$('#callDay').value,available=visitTimes.filter(t=>!occupied(p.id,d,t,'call'));
+  $('#callTimes').innerHTML=available.map(t=>'<label><input type="radio" name="callSlot" value="'+t+'" '+(v?.date===d&&v.time===t?'checked':'')+'><span>'+t+'</span></label>').join('')||'No times available. Choose another day.';
+  $('#callError').textContent='';
+  const zone=()=>{const time=$('input[name="callSlot"]:checked')?.value;$('#timeHere').textContent=visitTimes.includes(time)?'Your time · '+localStamp({date:d,time}):'Pick a time to see it in your time zone.'};
+  $('#callTimes').onchange=zone;zone()
+ };
+ $('#callDay').onchange=paint;paint()
+}
+const topics=['A favorite game','How meals are going','A tour of the living space','Questions about daily care'];
+function bookCall(p){
+ if(access(p)!==2)return profile(p);
+ const date=$('#callDay').value,time=$('input[name="callSlot"]:checked')?.value,topic=$('#topic').value;
+ if(!callDays(p).some(([d])=>d===date)||!visitTimes.includes(time)||!topics.includes(topic)||occupied(p.id,date,time,'call')){
+  $('#callError').textContent='Choose an available date, time and topic.';return
+ }
+ dropCheckIn(p);saveRequest(p,'call',{date,time,topic,status:'Requested'});callStatus(p)
+}
+function confirmVideo(p,key){
+ const v=requests(p)[key];
+ if(!v||v.status!=='Requested'||(key==='call'&&access(p)!==2))return;
+ if(callStart(v)<=Date.now()||occupied(p.id,v.date,v.time,key)){notify('Please choose a new time.');return}
+ const room=key==='call'||v.type===visitTypes[1]?newRoom():'';
+ if(!room&&(key==='call'||v.type===visitTypes[1])){notify('Open this demo in a current browser to create a video link.');return}
+ saveRequest(p,key,{...v,status:'Confirmed in demo',...(room?{room}:{})});
+ if(key==='call')callStatus(p,true);else statusRequest(p,'visit',true)
+}
+function callStatus(p,staff=false){
+ const v=requests(p).call;
+ if(!v||access(p)!==2)return profile(p);
+ const confirmed=v.status==='Confirmed in demo',past=expiredCall(v)||(!confirmed&&callStart(v)<=Date.now());
+ show('<div class="eyebrow">'+(staff?'Shelter desk':'Guardian')+' · Demo</div>'+heading('Video check-in')+byline(p)+
+ '<span class="tag green">'+(past?'Past appointment':safe(v.status))+'</span><div class="box"><b>'+safe(v.topic)+'</b><p>'+safe(v.date)+' · '+safe(v.time)+' (UTC+8) · 10 min</p></div>'+
+ (past?'<p>Choose a new time for the next available month.</p>':confirmed?videoLinks(p,'call',v):
+ '<p class="small">No one has been contacted. Confirm in the volunteer view to enable a real meeting link.</p>'+
+ (staff?action('approveCall','Confirm demo check-in','primary full',p.id):action('reviewCall','Try the volunteer view','primary full',p.id)))+
+ (staff?action('desk','Return to Shelter desk','secondary full')+action('call','View as sponsor','text flat',p.id):
+ action('moveCall',past?'Book another month':'Reschedule','secondary full',p.id)+action('cancelCall',past?'Remove from list':'Cancel check-in','text danger flat',p.id)),
+ ()=>staff?desk():journal(p,'videoTab'))
+}
+function cancelCheckIn(p){
+ show(heading('Remove this check-in?')+'<p>This removes the appointment and its link from PawTwin. It does not revoke a link shared outside this demo.</p>'+action('removeCall','Remove check-in','primary full',p.id)+action('call','Keep appointment','secondary full',p.id),()=>callStatus(p))
+}
+
 function desk(){
  show(heading('Shelter desk')+(queue()?'<h3>Local requests</h3>'+queue():'')+'<h3>Post a diary update</h3><p>Try the volunteer view. This note appears in the pet’s diary in this browser.</p><label for="animal">Pet</label><select class="input" id="animal">'+PETS.slice().sort((a,b)=>Number(!!plan(b))-Number(!!plan(a))).map(p=>'<option value="'+p.id+'">'+p.name+' · '+p.shelter+'</option>').join('')+'</select><label for="note">New diary entry</label><textarea id="note" class="input" rows="4" placeholder="What happened today?" maxlength="450"></textarea><label for="notePhoto">Photo (optional)</label><input type="file" id="notePhoto" accept="image/jpeg,image/png,image/webp"><p class="small">Only attach pet photos that you have permission to use. Photo updates stay on this device.</p><div class="error" role="alert" id="noteError"></div>'+action('publish','Post local update','primary full')+'<p class="small">Fictional demo. Leave out names, addresses and other private details.</p>'+studyPanel(),account);initStudy()
 }
@@ -1513,9 +1882,10 @@ root.addEventListener('click',e=>{
  case 'cancelVisit':case 'withdraw':removeRequest(p,a==='cancelVisit'?'visit':'adopt');break;
  case 'removeVisit':case 'removeApp':saveRequest(p,a==='removeVisit'?'visit':'adopt',null);profile(p);break;
  case 'reviewVisit':case 'reviewAdopt':statusRequest(p,a==='reviewVisit'?'visit':'adopt',true);break;
- case 'approveVisit':case 'invite':{
-  const type=a==='approveVisit'?'visit':'adopt';
-  saveRequest(p,type,{...requests(p)[type],status:type==='visit'?'Confirmed in demo':'Meet & greet invited'});statusRequest(p,type,true);break
+ case 'approveVisit':confirmVideo(p,'visit');break;
+ case 'invite':{
+  const type='adopt';
+  saveRequest(p,type,{...requests(p)[type],status:'Meet & greet invited'});statusRequest(p,type,true);break
  }
  case 'about':about();break;
  case 'credits':photoCredits();break;
@@ -1541,6 +1911,27 @@ root.addEventListener('click',e=>{
   let add=!db.saved.includes(id);db.saved=add?[...db.saved,id]:db.saved.filter(i=>i!==id);save();listing();
   if(dialog.open)b.outerHTML=like(p);else notify(add?p.name+' saved':p.name+' removed from saved pets');
   break}
+ case 'plans':sponsorHome();break;
+ case 'exampleReport':exampleReturn=()=>sponsorHome(p);previewReport(p);break;
+ case 'previewPledge':{
+  const amt=Number($('#amount').value);
+  exampleReturn=()=>pledge(p,!!plan(p),TwinModel.quote(p,amt)?amt:undefined);
+  previewReport(p);break
+ }
+ case 'previewMonth':previewReport(p,+b.dataset.month);break;
+ case 'month':journal(p,true,+b.dataset.month);break;
+ case 'printReport':printReport(p,+b.dataset.month);break;
+ case 'buddy':case 'guardian':pledge(p,!!plan(p),a==='buddy'?10:20);break;
+ case 'videoTab':journal(p,'videoTab');break;
+ case 'call':scheduleCall(p);break;
+ case 'moveCall':scheduleCall(p,true);break;
+ case 'bookCall':bookCall(p);break;
+ case 'reviewCall':callStatus(p,true);break;
+ case 'approveCall':confirmVideo(p,'call');break;
+ case 'cancelCall':cancelCheckIn(p);break;
+ case 'removeCall':dropCheckIn(p);save();listing();journal(p,'videoTab');break;
+ case 'copyCall':case 'copyVisit':copyRoom(p,a==='copyCall'?'call':'visit');break;
+ case 'calendarCall':case 'calendarVisit':calendarRoom(p,a==='calendarCall'?'call':'visit');break;
  case 'pledge':pledge(p);break;
  case 'amount':$('#amount').value=id;$('#amount').oninput();break;
  case 'confirm':commit(p);break;
@@ -1548,16 +1939,16 @@ root.addEventListener('click',e=>{
  case 'report':journal(p,true);break;
  case 'manage':manage(p);break;
  case 'edit':pledge(p,true);break;
- case 'pause':plan(p).paused=!plan(p).paused;save();listing();journal(p,true);break;
- case 'stop':show(heading('End sponsorship?')+'<p>'+p.name+' will leave My pets. You can sponsor this pet again anytime.</p>'+action('stopYes','End demo sponsorship','primary full',id)+action('manage','Keep my pledge','text flat',id),()=>manage(p));break;
- case 'stopYes':delete db.plans[id];save();listing();dialog.close();notify('Demo sponsorship ended');break;
+ case 'pause':plan(p).paused=!plan(p).paused;if(plan(p).paused)dropCheckIn(p);save();listing();journal(p,true);break;
+ case 'stop':show(heading('End sponsorship?')+'<p>'+p.name+'’s plan and any Guardian check-in will end. Free visits and adoption requests will stay in My pets.</p>'+action('stopYes','End demo sponsorship','primary full',id)+action('manage','Keep my pledge','text flat',id),()=>manage(p));break;
+ case 'stopYes':dropCheckIn(p);delete db.plans[id];save();listing();dialog.close();notify('Demo sponsorship ended');break;
  case 'desk':desk();break;
  case 'publish':post();break;
  case 'resetAsk':show(heading('Reset this demo?')+'<p>Remove all saved pets, test pledges, visits, applications and diary notes from this browser?</p>'+action('reset','Clear demo data','primary full')+action('account','Cancel','text flat'),account);break;
- case 'reset':db={saved:[],plans:{},posts:{},requests:{}};study=null;save();dialog.close();go('discover');notify('Demo data cleared');break
+ case 'reset':db={saved:[],plans:{},posts:{},requests:{},usedCalls:{}};study=null;save();dialog.close();go('discover');notify('Demo data cleared');break
  }
 });
-if(!inside&&(['#pets','#mine','#saved'].includes(location.hash)||location.hash.startsWith('#pet-')))route();
+if(!inside&&(/^#(plans|report)/.test(location.hash)||['#pets','#mine','#saved'].includes(location.hash)||location.hash.startsWith('#pet-')))route();
 else listing();
 if(typeof Image!=='undefined')paintDemo(0);
 

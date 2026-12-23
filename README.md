@@ -4,6 +4,29 @@
 
 PawTwin turns a playful match into a small recurring sponsorship. A guardian can follow a pet’s photo diary, see what their pledge covers and request a visit. Visits and adoption inquiries are free and independent of sponsorship.
 
+## Choose a sponsorship
+
+[Compare plans](https://victoriaportnaya.github.io/pawtwin-rescue/#plans) · [Preview a report](https://victoriaportnaya.github.io/pawtwin-rescue/#report-0) · [Manage demo pledges](https://victoriaportnaya.github.io/pawtwin-rescue/#mine)
+
+| Monthly plan | What the sponsor can try |
+| --- | --- |
+| Friend · $5 | Photo diary, this month’s planned allocation and three completed sample months |
+| Buddy · $10 | Friend features plus four weekly entries, a three-month activity chart and a printable offline HTML report |
+| Guardian · $20 | Buddy features plus one scheduled 10-minute volunteer video check-in per calendar month |
+
+Custom contributions from $1 through $9 unlock Friend. Buddy starts at $10 and Guardian at $20. The remaining pet budget caps every amount. Existing demo pledges pick up the corresponding level automatically. Pausing keeps the sample history and sets the current share to zero. Pausing, ending or leaving Guardian clears that pet’s check-in request. A sponsor never receives adoption priority.
+
+Each of 12 profiles has three fictional month-end reports with an activity count, a volunteer observation and an itemized budget. These 36 examples and 48 weekly notes roll with the shelter calendar. They illustrate the experience without claiming previous payments or live shelter reporting.
+
+## Try a video check-in
+
+1. Choose Guardian for a pet. Open **My pets → Video → Schedule a video check-in**.
+2. Choose a shelter date, time and topic. Review your local time, then choose **Request demo check-in → Try the volunteer view → Confirm demo check-in**. Alternatively, review requests under the cat avatar and **Shelter desk**.
+3. Copy the meeting link, save the calendar file or select **Open Jitsi Meet**. The host signs in on Jitsi to start a real call. Share the link manually with a consenting test guest. The fictional shelter will never join. Scheduling, queues and approvals run in this browser only.
+4. A free 30-minute video introduction is also available under **Plan a visit**. Choose **Video introduction** and confirm from **Shelter desk**. Visits and check-ins cannot share a slot in this browser.
+
+The application generates a random link locally and contacts no meeting service until a user opens that link. Jitsi requires a network connection. PawTwin never requests a camera or microphone. The advertised durations are scheduling slots. Jitsi does not enforce these limits for the demo. Rescheduling requires a new approval. Removing an appointment from this demo cannot revoke a link already shared. Keep links private. A production pilot would need authenticated roles, a shared calendar, volunteer capacity controls and revocable meeting access.
+
 ## Try a selfie in under a minute
 
 Choose **Find my twin → My lookalike → Try a sample selfie**. The home page offers three real sample portraits. Use its arrows to switch portraits and select the pair to inspect a live result. Scores are computed with the same in-browser matcher used for uploads. Select **Find my twin**, open **Why this match?** to see how the ranking reacts to a change in lighting, then select **Tune my match**. Compare up to three pairs, skip ties, and reset your picks at any time. With a real upload, close the match to release the image. No remote image API, facial identity matching or personality inference is involved.
@@ -57,7 +80,7 @@ The public notebook runs offline with fictional examples and the frozen coeffici
 
 ## Limits and next experiment
 
-The public gallery uses real photographs to illustrate fictional profiles. Names, rescue affiliations, diary stories, budgets and appointments are invented. No pictured animal is offered for adoption here. No endorsement by any photographer or person shown is implied. Demo sponsors, requests and volunteer posts live in this browser only. Image matching runs in memory. Uploads are excluded from project exports. There is no payment processing, animal reservation, external messaging or automatic placement decision.
+The public gallery uses real photographs to illustrate fictional profiles. Names, rescue affiliations, diary stories, budgets and appointments are invented. No pictured animal is offered for adoption here. No endorsement by any photographer or person shown is implied. Demo sponsors, requests and volunteer posts live in this browser only. Image matching runs in memory. Uploads are excluded from project exports. There is no payment processing, animal reservation, automatic messaging or automatic placement decision. The only external calling step is the optional Jitsi link.
 
 Before a live pilot, verify partners and invoices, reconcile signed payment events, cap funding atomically, keep a refund ledger, protect volunteer access and re-confirm consent when a pet leaves care. The notebook specifies a controlled test of net funds per visitor, first renewal and volunteer effort.
 
