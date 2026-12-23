@@ -4,6 +4,17 @@
 
 PawTwin turns a playful match into a small recurring sponsorship. A guardian can follow a pet’s photo diary, see what their pledge covers and request a visit. Visits and adoption inquiries are free and independent of sponsorship.
 
+## When a pet goes home
+
+[Read Bean’s story and try a transfer](https://victoriaportnaya.github.io/pawtwin-rescue/#homecoming). This walkthrough uses a fictional $10 Buddy pledge and leaves existing plans unchanged.
+
+1. For the full local demo, open a sponsored pet’s diary and select **Try the adoption demo**. Volunteers can also open **Shelter desk → Share a homecoming**. An invitation to meet a pet never counts as an adoption.
+2. Edit the farewell note and confirm the completed adoption. PawTwin removes the pet from search and matching, closes local applications, visits and calls, and stops the old pledge. Shared meeting links may still work. The story, diary and three prior sample reports remain in **My pets**.
+3. Choose **Move my pledge**, **Decide later** or **End pledge**. No new pledge starts until the sponsor chooses a recipient and confirms the amount. A paused pledge stays paused.
+4. The shortlist compares the two pets’ five personality traits and breaks ties by the unfunded share of the monthly goal. It excludes adopted pets and pets the sponsor already supports. If the new pet needs less, the confirmation screen shows the reduced amount and resulting tier.
+
+All adoption stories are fictional. These actions only affect the demo in this browser. Do not enter identifying details. Resetting demo data removes all local changes.
+
 ## Choose a sponsorship
 
 [Compare plans](https://victoriaportnaya.github.io/pawtwin-rescue/#plans) · [Preview a report](https://victoriaportnaya.github.io/pawtwin-rescue/#report-0) · [Manage demo pledges](https://victoriaportnaya.github.io/pawtwin-rescue/#mine)
@@ -93,6 +104,7 @@ The [Unsplash License](https://unsplash.com/license) covers the photographs used
 
 | Demo profile | Portrait | Diary |
 | --- | --- | --- |
+| Bean (adoption story only) | [Dušan Tizić](https://unsplash.com/photos/ar_Dloa9ZsU) | — |
 | Mochi | [charlesdeluvio](https://unsplash.com/photos/K4mSJ7kc0As) | [charlesdeluvio](https://unsplash.com/photos/Mv9hjnEUHR4) |
 | Sunny | [Diana Parkhouse](https://unsplash.com/photos/xoWPGpGrE7c) | [Diana Parkhouse](https://unsplash.com/photos/AVi_h_8PChc) |
 | Oreo | [Alvan Nee](https://unsplash.com/photos/lZ9ujVfP3nw) | Text only |
