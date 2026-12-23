@@ -6,7 +6,7 @@ PawTwin turns a playful match into a small recurring sponsorship. A guardian can
 
 ## Try a selfie in under a minute
 
-Choose **Find my twin → My lookalike → Try a sample selfie**. A crop from the illustrated homepage works without a camera. Select **Find my twin**, open **Why this match?** to see how the ranking reacts to a change in lighting, then select **Tune my match**. Compare up to three pairs, skip ties, and reset your picks at any time. With a real upload, close the match to release the image. No remote image API, facial identity matching or personality inference is involved.
+Choose **Find my twin → My lookalike → Try a sample selfie**. The home page offers three real sample portraits. Use its arrows to switch portraits and select the pair to inspect a live result. Scores are computed with the same in-browser matcher used for uploads. Select **Find my twin**, open **Why this match?** to see how the ranking reacts to a change in lighting, then select **Tune my match**. Compare up to three pairs, skip ties, and reset your picks at any time. With a real upload, close the match to release the image. No remote image API, facial identity matching or personality inference is involved.
 
 ## Try a complete journey
 
@@ -57,9 +57,30 @@ The public notebook runs offline with fictional examples and the frozen coeffici
 
 ## Limits and next experiment
 
-Every animal, rescue, diary image, budget and appointment here is fictional. Demo sponsors, requests and volunteer posts live in this browser only. Image matching runs in memory. Uploads are excluded from project exports. There is no payment processing, animal reservation, external messaging or automatic placement decision.
+The public gallery uses real photographs to illustrate fictional profiles. Names, rescue affiliations, diary stories, budgets and appointments are invented. No pictured animal is offered for adoption here. No endorsement by any photographer or person shown is implied. Demo sponsors, requests and volunteer posts live in this browser only. Image matching runs in memory. Uploads are excluded from project exports. There is no payment processing, animal reservation, external messaging or automatic placement decision.
 
 Before a live pilot, verify partners and invoices, reconcile signed payment events, cap funding atomically, keep a refund ledger, protect volunteer access and re-confirm consent when a pet leaves care. The notebook specifies a controlled test of net funds per visitor, first renewal and volunteer effort.
 
 The locally embedded Archivo font is distributed with the SIL Open Font License in src/assets/OFL.txt.
 
+
+## Photo credits
+
+The [Unsplash License](https://unsplash.com/license) covers the photographs used for illustration in this demo. The browser compares a manually framed crop of each portrait. Eight pets have a second photograph from the same photographer for the diary and sample search. The other four have text updates. No sample search compares a picture with itself. The archive retains the original synthetic test pairs separately to reproduce the notebook baseline. They are excluded from the live gallery.
+
+| Demo profile | Portrait | Diary |
+| --- | --- | --- |
+| Mochi | [charlesdeluvio](https://unsplash.com/photos/K4mSJ7kc0As) | [charlesdeluvio](https://unsplash.com/photos/Mv9hjnEUHR4) |
+| Sunny | [Diana Parkhouse](https://unsplash.com/photos/xoWPGpGrE7c) | [Diana Parkhouse](https://unsplash.com/photos/AVi_h_8PChc) |
+| Oreo | [Alvan Nee](https://unsplash.com/photos/lZ9ujVfP3nw) | Text only |
+| Luna | [Osman İçli](https://unsplash.com/photos/J0L4pjI7BS4) | [Osman İçli](https://unsplash.com/photos/9O7bW0ZZ8Wo) |
+| Maple | [Jacob Walker](https://unsplash.com/photos/_tbRnsDSQEo) | [Jacob Walker](https://unsplash.com/photos/QoG09AP1nGY) |
+| Pepper | [Nathan Riley](https://unsplash.com/photos/_ir1D49PRqM) | Text only |
+| Bear | [Reba Spike](https://unsplash.com/photos/FnMh0z-IeBY) | Text only |
+| Pearl | [zhang kaiyv](https://unsplash.com/photos/-sGgMOXlNks) | [zhang kaiyv](https://unsplash.com/photos/M9RgBeZPOUo) |
+| Pip | [Rob Fuller](https://unsplash.com/photos/u9GEK0AuOU8) | [Rob Fuller](https://unsplash.com/photos/WieC7XlYOTo) |
+| Miso | [Kristin Kenney](https://unsplash.com/photos/ysJzrqMrYHQ) | [Kristin Kenney](https://unsplash.com/photos/JWueda_SUEQ) |
+| Scout | [Nenad Radojčić](https://unsplash.com/photos/8G26rwxtHHU) | Text only |
+| Cleo | [Niall Smith](https://unsplash.com/photos/rKeWBCuD6EA) | [Niall Smith](https://unsplash.com/photos/K3cw8TSOXRY) |
+
+Sample portraits by [Nolan Manning](https://unsplash.com/photos/Ll9YOG20UFI), [Michael Mims](https://unsplash.com/photos/fWWiaDox0BU), [Vitaly Gariev](https://unsplash.com/photos/zkukqMAgiUM).
