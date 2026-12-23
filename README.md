@@ -4,7 +4,7 @@ PawTwin pairs a visitor with a fictional shelter pet by personality or photo. A 
 
 ## Try it
 
-Open the standalone HTML file in a modern browser. No keys, API calls or package installation are needed for the app.
+[Open the live demo](https://victoriaportnaya.github.io/pawtwin-rescue/) or open the standalone HTML file in a modern browser. No keys, API calls or package installation are needed for the app.
 
 1. Select **Find my twin**. Try the quiz or a sample photo. In photo mode, tap to move the focus area and adjust the frame size.
 2. Choose a pet, try a $5 monthly sponsorship, then open **My pets**. Change or pause a pledge and see the effect on the care budget.
