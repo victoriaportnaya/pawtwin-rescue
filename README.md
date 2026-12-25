@@ -4,9 +4,29 @@
 
 PawTwin turns a playful match into a small recurring sponsorship. A guardian can follow a pet’s photo diary, see what their pledge covers and request a visit. Visits and adoption inquiries are free and independent of sponsorship.
 
+## Replay the $10 story
+
+[English replay](https://victoriaportnaya.github.io/pawtwin-rescue/?lang=en#replay) · [Українською](https://victoriaportnaya.github.io/pawtwin-rescue/?lang=uk#replay) · [Virtual shelter](https://victoriaportnaya.github.io/pawtwin-rescue/?lang=en&study=shelter#lab) · [Allocation experiment](https://victoriaportnaya.github.io/pawtwin-rescue/?lang=en&study=optimizer#lab)
+
+Use the isolated guest replay to follow a fictional $10 pledge from a zero balance to a matched payment ($19.20 after fees and reserve), approve an $18 receipt, then record Mochi’s adoption. The shortlist suggests Pearl, Bear and Pepper. Scroll to Sunny to make a different choice. The transfer charge is $0. The replay uses a fixed demo campaign and keeps the original plans intact.
+
+## Simulated allocation and capacity
+
+The research panels below use synthetic offers only. The experiment does not send gifts, query user profiles or silently redirect pledges. In the demo the sponsor always decides. The algorithms evaluate scenarios where a sponsor has explicitly allowed any of the listed alternatives.
+
+| Panel | Protocol | Result and limitation |
+|---|---|---|
+| [Optimizer](https://victoriaportnaya.github.io/pawtwin-rescue/?lang=en&study=optimizer#lab) | 10,000 paired months with the same 50 offers, USD 475 gross, USD 638 demand and indivisible gifts. Reorder only within the allowed set. | Mean net with one, two and three choices is USD 343.55, 390.73 and 407.18. Adaptive ordering reaches USD 413.90. The USD 431.25 pooled ceiling ignores individual budgets. On the first **32** months only, offline integer optimization averages USD 431.11 vs USD 416.96 online. |
+| [Virtual Shelter](https://victoriaportnaya.github.io/pawtwin-rescue/?lang=en&study=shelter#lab) | 100 paired years, 12 beds, 50 starting offers, six new per cycle, two monthly arrival attempts, 5% churn, 8% adoption and 60% transfer consent. | Mean annual net is USD 4,583.78 without transfers, 4,999.02 with first feasible and 5,018.56 with adaptive ordering. Adaptive minus first feasible has 5th and 95th percentiles of −266.24 and +252.60. Try zero consent. The transfer curves should coincide with the baseline. |
+| [Arena](https://victoriaportnaya.github.io/pawtwin-rescue/?lang=en&study=arena#lab) | Six policies and three ablations, 100,000 synthetic draws. | In the mixed scenario the blend scores 35.68% vs 34.40% for the hybrid. A change to the assumed choice process can change the winner. |
+| [Fairness](https://victoriaportnaya.github.io/pawtwin-rescue/?lang=en&study=fairness#lab) | Rebalance first appearances among tied winners for 729 standard quiz profiles after changes to open budgets or adoption status. | After a pledge the min–max count moves from 25–110 to 56–64. After adoption it moves from 27–110 to 62–69. This measures exposure across quiz profiles, without evidence of real visitor preferences. |
+| [Stress tests](https://victoriaportnaya.github.io/pawtwin-rescue/?lang=en&study=stress#lab) | Eight local workers, SQLite, no payment provider. | Of 1,000 identical requests one was accepted, three were duplicates and 996 rate-limited. Under contention 17 of 100 offers fit, 83 hit the cap. This is a local concurrency test only. |
+
+Funding below is a separate fixed-pool experiment. The Virtual Shelter models individual budgets, arrivals, exits and new offers. These experiments have different starting populations and cost bases. Compare policies within an experiment.
+
 ## Research Lab
 
-[English](https://victoriaportnaya.github.io/pawtwin-rescue/?lang=en#lab) · [Українською](https://victoriaportnaya.github.io/pawtwin-rescue/?lang=uk#lab) · [Kaggle v6, executed](https://www.kaggle.com/code/viktoriiaportnaia/pawtwin-matching-for-monthly-shelter-care/notebook?scriptVersionId=388048229)
+[English](https://victoriaportnaya.github.io/pawtwin-rescue/?lang=en#lab) · [Українською](https://victoriaportnaya.github.io/pawtwin-rescue/?lang=uk#lab) · [Kaggle v7, executed](https://www.kaggle.com/code/viktoriiaportnaia/pawtwin-matching-for-monthly-shelter-care/notebook?scriptVersionId=388083113)
 
 **Start with Transfers.** Replay what happens after the first match goes home, then change filters. The lab uses the original 12 fictional profiles, precomputed offline audits, aggregate model results and an in-browser simulation. It never imports account activity, private rescue submissions or participant responses. No survey or payment is required.
 
@@ -14,7 +34,7 @@ PawTwin turns a playful match into a small recurring sponsorship. A guardian can
 |---|---|---|
 | Transfers | 729 quizzes, 13,851 candidate trios. Both best quiz fit and greatest unmet budget fraction were represented in 388 original trios and 729 new ones. | Both comparisons restore the species filter. Keeping both goals is a design guarantee. Mean resemblance to the previous pet falls from 65.76 to 60.79. Transfer acceptance remains unknown. |
 | Matching | 100,000 synthetic draws with replacement, seed 1731. Fit 79.27/100 vs 58.76 for random eligible choices. A one-step answer change retains the winner 49.49% of the time. | An internal consistency check. In a separate household stress test, 49,587 queries have no result. All known exclusions hold. |
-| Visibility | At 50% middle answers, a weighted integer program reduces the ratio of largest to smallest first-place share from 2.57 to 2.32, preserving the best score on every quiz. | This scenario-specific optimization is an experiment. The live quiz still uses a fixed lookup for the initial roster. |
+| Visibility | At 50% middle answers, a weighted integer program reduces the ratio of largest to smallest first-place share from 2.57 to 2.32, preserving the best score on every quiz. | This scenario-specific optimization is an experiment. The initial roster uses a lookup. The app can rebalance ties when available pets or budgets change. |
 | Adoption | 14,993 historical listings, 5,595 rescuers. Five-fold Brier loss for mean, smoothed groups, CatBoost is 0.201779, 0.193519, 0.169885. Average precision is 0.53077 with 0.27993 prevalence. | Review calibration and mean absolute held-out SHAP. The demo lookup is a smoothed group reference. It does not decide placement or model Ukrainian outcomes. |
 | Photos | 8,264 Pawpularity records marked Human = 0. RMSE 20.61506, 20.61080 and 20.63776 respectively. | CatBoost did not beat smoothed groups. The separate cover tool compares 144 px crops locally using 65% edge contrast capped at 14 and 35% usable light. A busy background can mislead it. |
 | Funding | 1,000 paired 12-month paths starting with 50 pledges at USD 10. At 5% monthly churn, 8% adoption and 60% transfer consent, simulated net is USD 3,580 vs USD 2,872 without transfers. | Vary the assumptions. All rates are illustrative. This is neither observed revenue nor a causal estimate. |
@@ -176,6 +196,7 @@ node build.mjs
 node test_impact.cjs
 node test_ui.cjs
 node test_lab.cjs
+node test_scenarios.cjs
 python3 test_data.py --fixture
 ```
 
