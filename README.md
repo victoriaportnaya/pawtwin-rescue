@@ -4,6 +4,26 @@
 
 PawTwin turns a playful match into a small recurring sponsorship. A guardian can follow a pet’s photo diary, see what their pledge covers and request a visit. Visits and adoption inquiries are free and independent of sponsorship.
 
+## Run a shelter shift
+
+[Coordinator](https://victoriaportnaya.github.io/pawtwin-rescue/#shelter) · [Care volunteer](https://victoriaportnaya.github.io/pawtwin-rescue/#shelter-care) · [Veterinarian](https://victoriaportnaya.github.io/pawtwin-rescue/#shelter-vet) · [Adoption lead](https://victoriaportnaya.github.io/pawtwin-rescue/#shelter-adoption) · [Finance](https://victoriaportnaya.github.io/pawtwin-rescue/#shelter-finance)
+
+**Local walkthrough.** Open a practice shift. A coordinator sees all six starter tasks, with urgent or overdue work first. Choose **Veterinarian**, open Bear’s exam, start it and log a check-up with a follow-up in 24 hours. The new task appears in the same role. Switch to **Care volunteer**, open Oreo, check the three daily items and save. The checklist resets on the next day in the shelter’s time zone. Mark a task as needing help to flag it for the coordinator. Complete and hand off a task to choose the next role, action, deadline and priority. Both tasks keep a link to each other. The animal’s care file shows its history. A completed adoption retires unfinished local tasks.
+
+Practice roles help guests try each part of the product. They share the same local demo data within one browser profile. They grant no additional permissions in Firebase. Only sample information belongs in this walkthrough.
+
+### Shared team board
+
+[Open the board](https://victoriaportnaya.github.io/pawtwin-rescue/#team) · [Дошка команди](https://victoriaportnaya.github.io/pawtwin-rescue/?lang=uk#team)
+
+1. Sign in with Google. From **Team board**, share only the PawTwin profile code privately with the owner. No email invitation or automatic enrollment occurs.
+2. The owner opens the board, selects **Give access**, checks the exact code with the recipient and chooses a role. Only the owner can grant and revoke roles or create and remove assignments.
+3. Select the teammate, task, sample pet, priority and deadline. All roles have two specific task types. The shared board accepts only the 12 original sample pets. Private requests, images, notes, contact details, receipts and local practice cards cannot be attached.
+4. The teammate opens their board, refreshes and starts a task. Mark it done or ask for help, then resume when ready. Refresh to see changes. Filters and counters apply to the current page. Deadlines use the viewer’s local time.
+5. Select a team member to revoke access. Membership changes issue a fresh grant, so an old assignment cannot be retrieved by a returning teammate. An already viewed copy cannot be recalled. The owner can remove old tasks and inactive records. An owner’s own role is separate from owner permissions.
+
+The team board uses the existing private Firebase project. It stores the assigned Firebase account ID, role and grant identifier, fixed task and pet IDs, priority, deadline, status and timestamps. Firestore checks the assignee, active grant, allowed state transitions and field list on the server. `team` and `teamJobs` are separate from `intakes`. Selecting a practice role cannot reveal a private submission. Shared task statuses are independent of the local walkthrough and never change the public gallery. No veterinary care, payment, messaging or placement happens through the board.
+
 ## English and Ukrainian
 
 [Українською](https://victoriaportnaya.github.io/pawtwin-rescue/?lang=uk) · [Евакуйовані собаки](https://victoriaportnaya.github.io/pawtwin-rescue/?lang=uk#ukraine) · [Guardian](https://victoriaportnaya.github.io/pawtwin-rescue/#mine) · [Shelter](https://victoriaportnaya.github.io/pawtwin-rescue/#shelter) · [Replay the video example](https://victoriaportnaya.github.io/pawtwin-rescue/#replay)

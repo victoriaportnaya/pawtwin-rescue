@@ -736,6 +736,85 @@ dialog::backdrop{background:#10183063;backdrop-filter:blur(8px)}
 @media(max-width:760px){#PawTwinSite .roleIntro{margin:0 auto 12px;font-size:.8rem}#PawTwinSite .nav nav>*{font-size:clamp(.76rem,2.2vw,.87rem)}.fieldHero{display:block;position:relative;padding:22px;border-radius:23px}.fieldHero .bKicker{max-width:68%;line-height:1.35}.fieldHero h1,.fieldHero p{width:69%}.fieldHero p{font-size:1rem}.fieldArt{position:absolute;top:55px;right:4%;width:25%;padding:5px;border-radius:20px}.fieldArt img{border-radius:15px}.fieldArt b{font-size:.69rem;left:-11px;padding:6px 7px;line-height:1.1;bottom:-9px;max-width:110%}.fieldArt:before{display:none}.roleRow button{font-size:.89rem;padding:8px 10px}.fieldButtons button{flex:auto}}
 @media(max-width:600px){#PawTwinSite .nav nav .planNav{display:none}#PawTwinSite .nav nav>*{font-size:clamp(.72rem,3.14vw,.85rem);padding-inline:0}#PawTwinSite .nav nav .roleTrigger{gap:1px}.roleRow{display:grid;grid-template-columns:auto 1fr auto;width:100%;gap:2px;padding:4px}.roleRow button{line-height:1.22;font-size:.8rem;padding:7px 6px;gap:4px;flex-direction:column}.roleRow button svg{width:17px;height:17px}.dogUpload,.dogSummary{grid-template-columns:75px minmax(0,1fr);padding:10px;gap:11px}.fieldHero .bKicker{font-size:.68rem;letter-spacing:.04em}#PawTwinSite .fieldHero h1{font-size:clamp(1.8rem,7.5vw,2.7rem)}.fieldButtons{margin-top:18px}.fieldHero .fieldButtons button{min-height:44px;padding-inline:13px}.fieldHero p{font-size:.9rem}.intakeIntro{font-size:.88rem}.dogLine em{flex:0 1 auto;max-width:37%}.dogFields{gap:10px}.dogFields .input{padding:9px}.fieldArt{top:64px}.fieldHero{padding:20px 16px}.boardHead h1{overflow-wrap:anywhere}.inboxRow.dogLine{gap:8px}.dogLine img{width:38px;height:38px}}
 @media(max-width:380px){#PawTwinSite .nav nav>*{font-size:.69rem}.fieldArt b svg{display:none}.fieldHero .fieldButtons button{font-size:.83rem}.dogFields{grid-template-columns:1fr}.roleRow button{font-size:.76rem}}
+.shiftDesk>.boardHead{margin:18px 0 21px;gap:14px}
+.shiftDesk .boardHead h1{line-height:1.08}
+.teamTop,.teamControl,.tPager,.jobFilter,.teamCode>div,.teamHub .bKicker,.jobMeter{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.teamTop .onTeam,.teamTop .onTeam:hover{background:#3544e8;color:white;border-color:#3544e8}
+.teamTop .bSwitch{min-height:44px;padding-inline:17px}
+.jobRoles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.jobRole,.shiftStats button{display:flex;align-items:center;justify-content:flex-start;gap:9px;background:white;border:1px solid #e2e7ef;border-radius:18px;padding:14px;font-size:.94rem;text-align:left;line-height:1.22;min-width:0}
+.jobRole>span{overflow-wrap:normal}
+.jobRole i,.jItem i{display:grid;place-items:center;border-radius:12px;background:#e4e8ff;color:#3746ce;flex:none;width:36px;height:36px}
+.jobRole.r1 i{background:#ffe8cd;color:#994622}
+.jobRole.r2 i{background:#d3f4df;color:#086449}
+.jobRole.r3 i{background:#ffdfeb;color:#a33269}
+.jobRole.r4 i{background:#eee4ff;color:#703bab}
+.jobRole[aria-pressed=true]{background:#212b55;color:white;border-color:#212b55}
+.jobRole[aria-pressed=false]:hover,.shiftStats button:hover,.jItem:hover{background:#f0f3ff;border-color:#b5bfff}
+.jobRole b{font-size:.8rem;min-width:24px;min-height:24px;margin-left:auto;display:grid;place-items:center;border-radius:20px;background:#eeeff6;color:#465371;flex:none}
+.jobRole[aria-pressed=true] b{background:#def48e;color:#142b36}
+.shiftDesk p.jobSub{font-size:.94rem;line-height:1.45;margin:14px 0 10px;color:#46536a}
+.shiftDesk .boardNav{margin-bottom:20px}
+.shiftStats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 18px}
+.shiftStats button{display:flex;align-items:flex-start;flex-direction:column;min-height:103px;padding:15px 13px;background:#e0e6ff;border-color:transparent;color:#183e66}
+.shiftStats button:nth-child(2){background:#d7f4e7;color:#145542}
+.shiftStats button:nth-child(3){background:#fff0cf;color:#794316}
+.shiftStats button:nth-child(4){background:#e9e3ff;color:#553982}
+.shiftStats strong{font-size:clamp(1.42rem,2vw,2.1rem);font-weight:740;letter-spacing:-.05em}
+.shiftStats small{font-size:.82rem;line-height:1.2}
+.shiftStats button:hover{border-color:#7287ca}
+.shiftDesk .quiet,.teamHub .quiet,.sheet p.quiet{font-size:.91rem;line-height:1.46;margin:9px 0;color:#50617b}
+.jobFilter{gap:5px;margin:6px 0 8px}
+.jobFilter button,.jBadge{padding:8px 11px;background:#eff2f7;font-size:.82rem;border-radius:25px;color:#3c4d68;font-weight:625;line-height:1.22}
+.jobFilter button[aria-pressed=true]{color:#293cb0;background:#e5e9ff}
+.jItem{display:flex;justify-content:flex-start;align-items:center;gap:13px;width:100%;min-width:0;padding:14px 4px;border-bottom:1px solid #e7eaf2;text-align:left;font-size:1rem}
+.jItem:last-child{border-bottom:0}
+.jItem img{border-radius:14px;width:53px;height:53px;object-fit:cover;flex:none}
+.jDescr{display:flex;flex-direction:column;flex:1;min-width:0;overflow-wrap:anywhere;gap:5px;line-height:1.3}
+.jDescr b{font-weight:670;letter-spacing:-.02em}
+.jDescr small,.jRight small{font-size:.82rem;color:#54617a;font-weight:500}
+.jBadge{display:inline-flex;align-self:center;justify-content:center;max-width:38%;padding:6px 10px;font-size:.78rem;text-align:center}
+.j-open{background:#f1f3fa;color:#44536a}
+.j-doing{background:#e2eaff;color:#2444ad}
+.j-blocked{background:#ffeadb;color:#94380d}
+.j-done{background:#e1f7e7;color:#145a3b}
+.jRight{display:flex;flex-direction:column;gap:4px;align-items:flex-end;max-width:31%}
+.jRight .jBadge{align-self:flex-end;max-width:none}
+.jRight small{color:#a34114;font-size:.74rem;font-weight:650}
+.jobMeter b{min-width:75px;font-size:1.3rem}.jobMeter progress{flex:1;min-width:80px;accent-color:#3749de;height:12px}
+.shiftSpot{display:flex;align-items:stretch;gap:17px;background:linear-gradient(126deg,#e7eaff,#dfeffb);border-radius:23px;margin-bottom:20px;padding:15px}
+.shiftSpot img{width:36%;object-fit:cover;border-radius:16px;min-height:120px;max-height:190px}
+.shiftSpot>div{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:4px;overflow-wrap:anywhere;min-width:0}
+.shiftSpot strong{font-size:1.53rem;line-height:1.08}
+.shiftSpot p,.shiftSpot small{font-size:.82rem;color:#405273;line-height:1.25}.shiftSpot .bSmall{margin-top:6px}
+.teamHub .bKicker{gap:6px}
+.teamControl{margin:20px 0 0}
+.teamHub #teamStatus{min-height:10px;margin:4px 0 8px;color:#864012}
+.teamHub .teamCode{margin-top:8px}
+.teamCode>div{flex-wrap:nowrap}
+.teamCode input.input{font-family:ui-monospace,monospace;font-size:.8rem;padding:9px;min-width:0}
+.teamId{font-family:ui-monospace,monospace;word-break:break-all;border-radius:12px;padding:12px;background:#f1f4fa}
+.tPager{margin-top:16px;justify-content:space-between}
+#PawTwinSite .shiftDesk .bHeading{flex-wrap:wrap;gap:9px}
+#PawTwinSite .sheet .jItem{margin:0;padding-block:11px}
+#PawTwinSite .sheet .jItem span{white-space:normal}
+#PawTwinSite .sheet .jItem small{margin:0}
+#PawTwinSite .sheet .primary.full,#PawTwinSite .sheet .secondary.full{white-space:normal;min-height:48px;height:auto;padding-block:12px}
+#PawTwinSite .teamHub .primary{min-height:45px}
+@media(min-width:1036px){
+ .jobRoles{grid-template-columns:1.07fr .93fr 1fr 1.18fr .91fr}
+ .jobRole{padding-inline:clamp(7px,1vw,14px);gap:clamp(5px,.58vw,9px);letter-spacing:-.024em}
+ .jobRole i{width:32px;height:32px}
+}
+@media(min-width:1036px) and (max-width:1160px){.jobRoles{grid-template-columns:1.07fr .96fr 1.02fr 1.2fr .88fr}.shiftDesk .jobRole{font-size:.83rem;padding:12px 7px;gap:5px}}
+@media(max-width:1190px){.jobRole{font-size:.88rem;padding:12px 9px;gap:6px}.jobRole i{width:29px;height:31px;border-radius:10px}.jobRole b{min-width:20px;min-height:20px}.jobRoles{gap:6px}}
+@media(max-width:1035px){.jobRole{display:grid;grid-template-columns:auto 1fr;padding:12px}.jobRole span{grid-area:2/1/3/3}.jobRole.r3{font-size:.81rem}.jobRole b{grid-area:1/2}.shiftDesk .boardHead{flex-wrap:wrap}.shiftStats{grid-template-columns:repeat(2,1fr)}.shiftStats button{min-height:76px;gap:3px}.shiftDesk .bColumns{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}}
+@media(max-width:840px){.shiftDesk .bColumns{grid-template-columns:minmax(0,1fr)}.jobRoles{grid-template-columns:repeat(6,minmax(0,1fr))}.jobRole{display:flex;grid-column:span 2;font-size:.85rem}.jobRole:nth-child(n+4){grid-column:span 3}.shiftStats{grid-template-columns:repeat(4,minmax(0,1fr))}.shiftDesk .boardHead .bKicker{display:block}.shiftDesk .teamTop{gap:8px}}
+@media(max-width:620px){.teamTop{width:100%;display:grid;grid-template-columns:auto 1fr}.teamTop button.bSwitch{font-size:.84rem;padding:8px;gap:5px}.shiftDesk .boardHead{margin:14px 0;gap:14px;align-items:flex-start}.jobRole{display:grid;gap:5px;font-size:.79rem;padding:9px;border-radius:14px}.jobRole>span{letter-spacing:-.03em}.jobRole i{width:26px;height:26px;border-radius:9px}.shiftDesk p.jobSub{font-size:.85rem}.shiftStats{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-bottom:12px}.shiftStats button{padding:10px 12px;border-radius:15px;min-height:70px}.jItem{gap:9px;font-size:.93rem;padding:12px 0}.jItem img{width:41px;height:44px;border-radius:11px}.jDescr small{font-size:.74rem}.jBadge{font-size:.7rem;padding:6px 7px}.jobFilter button{padding:8px 9px;font-size:.78rem}.jobFilter{gap:4px}.teamControl .jBadge{max-width:100%}.shiftDesk .boardNav{margin-bottom:15px}.shiftDesk .bHeading h3{font-size:1.2rem}}
+@media(max-width:385px){.jobRole{font-size:.73rem;padding:8px}.jobRole.r3{font-size:.65rem}.jobFilter button{padding-inline:7px}.teamTop .bSwitch{font-size:.75rem}.shiftDesk .boardNav{flex-wrap:wrap}}
+
+@media(max-width:620px){.jobRoles{grid-template-columns:repeat(2,minmax(0,1fr))}.jobRole:nth-child(n){grid-column:span 1;display:flex;font-size:.8rem;min-height:49px;gap:5px}.jobRole.r0{grid-column:span 2}.jobRole.r3{font-size:.75rem}.jobRole.r3 i{display:none}.jobRole b{font-size:.72rem}.jobRole i{width:24px;height:24px}.shiftDesk .jobRoles .jobRole.r3{letter-spacing:-.045em}}
+@media(max-width:355px){.shiftDesk .jobRole i{display:none}.shiftDesk .jobRoles .jobRole.r3{font-size:.7rem}}
 </style><a class="skip" href="#content">Skip to content</a>
 <header>
  <div class="wrap nav">
@@ -2548,7 +2627,7 @@ function listing(){
  let mine=page==='mine',saved=page==='saved',list=PETS.filter(p=>mine?involved(p):saved?db.saved.includes(p.id):true);
  $('#listTitle').textContent=mine?'My pets':saved?'Saved pets':'Meet the pets';
  $('#filters').innerHTML=mine||saved?'':filters(filter,'filter');
- if(['shelter','intakes','field'].includes(page)){$('#catalogTools').innerHTML='';$('#grid').innerHTML='';$('#homeNews').innerHTML='';$('#summary').innerHTML='';return}
+ if(['shelter','intakes','field','team'].includes(page)){$('#catalogTools').innerHTML='';$('#grid').innerHTML='';$('#homeNews').innerHTML='';$('#summary').innerHTML='';return}
  if(!mine&&!saved)list=list.filter(p=>matchFilter(p,filter));
  list=catalogue(list,mine,saved);
  $('#homeNews').innerHTML=mine?shortcuts()+homePanel():saved?'':homeAlert();
@@ -2566,6 +2645,7 @@ function listing(){
  if(!list.length)$('#summary').innerHTML='<div class="empty"><div class="bigIcon">'+icon(mine?'book':'heart')+'</div><h3>'+(mine?'Your first chapter awaits':'A home for your favorites')+'</h3><p>'+(mine?'Sponsor a pet, plan a visit or try an adoption application to see it here.':'Tap the heart on a pet to save them here.')+'</p>'+action('browse','Explore pets','primary')+(mine?action('plans','See monthly plans','text flat'):'')+'</div>';
 }
 function route(){
+ if(page==='team'&&(typeof arguments[0]==='string'?arguments[0]:location.hash.slice(1))!=='team')clearTeam();
  const links={evidence:photoAudit,impact:myImpact,dashboard,partner,exposure,calculator,pilot,receipts:careDesk,groups};
  const section=location.hash.slice(1);
  if(typeof arguments[0]!=='string'&&!inside&&Object.hasOwn(links,section)){
@@ -2581,7 +2661,10 @@ function route(){
  }
  const petId=location.hash.match(/^#pet-([0-9]+)$/);
  if(petId&&PETS[+petId[1]]&&!inside&&typeof arguments[0]!=='string'){page='discover';listing();profile(PETS[+petId[1]]);return}
- const hash=typeof arguments[0]==='string'?arguments[0]:location.hash.slice(1);page=hash==='ukraine'?'pets':['pets','mine','saved','shelter','field','intakes'].includes(hash)?hash:'discover';filter=hash==='ukraine'?'Ukraine':'All pets';searchTerm='';if(dialog.open)dialog.close();listing();
+ let hash=typeof arguments[0]==='string'?arguments[0]:location.hash.slice(1);
+ if(staffRoutes.includes(hash)){shiftRole=staffRoutes.indexOf(hash);shiftFilter=0;boardTab=0;staffFilter=0;hash='shelter'}
+
+ page=hash==='ukraine'?'pets':['pets','mine','saved','shelter','field','intakes','team'].includes(hash)?hash:'discover';filter=hash==='ukraine'?'Ukraine':'All pets';searchTerm='';if(dialog.open)dialog.close();listing();
  if(page==='pets')root.classList.contains('inframe')?root.scrollTo(0,root.scrollTop+$('#listing').getBoundingClientRect().top-root.getBoundingClientRect().top):$('#listing').scrollIntoView();else {root.scrollTop=0;if(!inside)window.scrollTo(0,0)}
 }
 function go(where){
@@ -2692,7 +2775,7 @@ function about(){
 }
 
 function account(){
- show(heading(T('Your profile','Ваш профіль'))+roleTabs(page==='mine'?'mine':page==='field'?'field':['shelter','intakes'].includes(page)?'staff':'')+authBlock()+'<p>'+(persist?'Your activity is saved on this browser.':'Browser storage is unavailable. Changes last until you reload.')+'</p><div class="options">'+option('book','Shelter dashboard','Explore funding gaps, costs, receipts and reach.','staff')+option('heart','My impact','Simulate a payment and follow your pledge history.','impact')+option('spark','Blind comparison','Help test the visual ranking with one optional choice.','pilot')+option('heart','Saved pets',db.saved.length+' favorites','saved')+option('book','My pets',Object.keys(db.plans).length+' demo sponsorships','mine')+option('camera','Shelter desk','Review requests, post updates and share an adoption.','desk')+option('book','Project files','Standalone HTML and Kaggle notebook.','files')+'</div>'+action('about','About the demo','text')+action('resetAsk','Reset demo data','text danger flat'))
+ show(heading(T('Your profile','Ваш профіль'))+roleTabs(page==='mine'?'mine':page==='field'?'field':['shelter','intakes','team'].includes(page)?'staff':'')+authBlock()+'<p>'+(persist?'Your activity is saved on this browser.':'Browser storage is unavailable. Changes last until you reload.')+'</p><div class="options">'+option('book','Shelter dashboard','Explore funding gaps, costs, receipts and reach.','staff')+option('heart','My impact','Simulate a payment and follow your pledge history.','impact')+option('spark','Blind comparison','Help test the visual ranking with one optional choice.','pilot')+option('heart','Saved pets',db.saved.length+' favorites','saved')+option('book','My pets',Object.keys(db.plans).length+' demo sponsorships','mine')+option('camera','Shelter desk','Review requests, post updates and share an adoption.','desk')+option('book','Project files','Standalone HTML and Kaggle notebook.','files')+'</div>'+action('about','About the demo','text')+action('resetAsk','Reset demo data','text danger flat'))
 }
 const requests=p=>db.requests[p.id]||{};
 const involved=p=>plan(p)||requests(p).visit||requests(p).adopt;
@@ -3459,6 +3542,7 @@ function confirmVideo(p,key){
  if(callStart(v)<=Date.now()||occupied(p.id,v.date,v.time,key)){notify('Please choose a new time.');return}
  const room=key==='call'||v.type===visitTypes[1]?newRoom():'';
  if(!room&&(key==='call'||v.type===visitTypes[1])){notify('Open this demo in a current browser to create a video link.');return}
+ if(key==='visit')finishRelated(p,6);
  saveRequest(p,key,{...v,status:'Confirmed in demo',...(room?{room}:{})});
  if(key==='call')callStatus(p,true);else statusRequest(p,'visit',true)
 }
@@ -3542,7 +3626,7 @@ function markHome(p,note,at=Date.now()){
  if(!available(p)||!PETS.includes(p))return false;
  const sub=plan(p);
  db.homes[p.id]={at,note:note.trim().slice(0,500)||goodbye(p),old:sub?{origin:sub.origin??p.id,amount:sub.amount,paused:sub.paused,started:sub.started}:null,state:sub?'pending':'none'};
- delete db.plans[p.id];delete db.requests[p.id];delete db.usedCalls[p.id];
+ retireLocalJobs(p);delete db.plans[p.id];delete db.requests[p.id];delete db.usedCalls[p.id];
  save();results=null;selectedMatch=null;omitted=[];pairing=null;draftHome=null;
  if(!PETS.some(q=>matchFilter(q,filter)))filter='All pets';
  refreshHome();return true
@@ -3869,11 +3953,11 @@ function saveBill(){
  const p=PETS[+$('#billPet').value],ref=$('#billRef').value.trim(),v=$('#billPrice').value,cents=Math.round(+v*100),category=+$('#billCat').value;
  const err=/^\d+(?:\.\d{1,2})?$/.test(v)?checkBill(p,ref,cents,category):'Use a positive dollar amount with up to two decimals.';
  if(err){$('#billError').textContent=err;return}
- (db.bills??=[]).push({id:p.id,key:billKey(ref),cents,category,month:period(),status:'pending'});save();careDesk()
+ (db.bills??=[]).push({id:p.id,key:billKey(ref),cents,category,month:period(),status:'pending'});startLocalJob(p,8,24,false,false);save();careDesk()
 }
 function decideBill(i,approve){
  const b=bills()[i];if(b?.status!=='pending'||(approve&&!available(PETS[b.id])))return;
- b.status=approve?'approved':'rejected';save();careDesk()
+ b.status=approve?'approved':'rejected';if(!bills().some(row=>row.id===b.id&&row.status==='pending'))finishRelated(PETS[b.id],8);save();careDesk()
 }
 function receipts(p,month){
  const accepted=bills().filter(x=>x.id===p.id&&x.status==='approved'&&(!month||x.month===month));
@@ -4060,7 +4144,7 @@ function requestRows(staff){
  return rows.sort((a,b)=>a.rank-b.rank||a.time-b.time).map(r=>r.html).join('')
 }
 function progressRow(p,staff){
- const buttons=staff?[...(p.type==='Dogs'&&!p.localDog?[['rescueEdit',T('Status','Статус')]]:[]),['writeFor',T('Update','Запис')],['shelterHome',T('Adopted','Удома')]]:[['journal','Diary'],['report',T('Report','Звіт')],['manage','Manage']];
+ const buttons=staff?[...(p.type==='Dogs'&&!p.localDog?[['rescueEdit',T('Status','Статус')]]:[]),['careFile',T('Care','Догляд')],['writeFor',T('Update','Запис')],['shelterHome',T('Adopted','Удома')]]:[['journal','Diary'],['report',T('Report','Звіт')],['manage','Manage']];
  return '<div class="goalRow">'+action('pet','<img alt="" src="'+art(p)+'" style="'+photoStyle(p)+'"><span><b>'+p.name+(evacuated(p)?uaFlag:'')+'</b><small>'+p.city+' · '+p.shelter+(staff?'':plan(p).paused?' · Paused':' · $'+plan(p).amount+'/mo')+'</small></span>','rosterPet',p.id)+'<div>'+meter(p)+'</div><div class="rowActions">'+buttons.map(([a,t])=>action(a,t,'bSmall',p.id)).join('')+'</div></div>'
 }
 function boardActions(list){
@@ -4072,6 +4156,9 @@ function renderWorkspace(){
  if(page!==previousBoard){boardTab=0;previousBoard=page}
  $('#listing').hidden=staff||(mine&&boardTab!==0);area.hidden=!staff&&!mine;
  const strip=$('#replayStrip');if(strip){strip.hidden=!replayMode;strip.innerHTML=replayMode?T('Video replay · Nothing is saved','Показ із відео · Зміни не зберігаються')+action('leaveReplay',T('Exit replay','Вийти з показу'),'text'):''}
+ if(page==='team'){
+  $('#listing').hidden=true;area.hidden=false;area.innerHTML=teamBoard();return
+ }
  if(page==='field'||page==='intakes'){
   $('#listing').hidden=true;area.hidden=false;area.innerHTML=page==='field'?fieldBoard():queueBoard();return
  }
@@ -4091,7 +4178,8 @@ function renderWorkspace(){
  const money=block(T('Finance tools','Фінансові інструменти'),boardActions([['partner','heart',T('Matching fund','Партнерський фонд')],['calc','spark',T('Cost calculator','Калькулятор витрат')],['impact','book',T('Payment simulator','Моделювання платежів')]]));
  const intro=block(T('My profile','Мій профіль'),authBlock()+(!replayMode?action('replay',T('Replay the $10 video example','Повторити приклад із відео за $10'),'text flat'):''));
  const columns=(left,right)=>'<div class="bColumns"><div>'+left+'</div><div>'+right+'</div></div>';
- const content=boardTab===0?columns((staff?intakeDesk()+chart:plans())+inbox,tools+intro):boardTab===1?(staff?animals():plans()+homePanel()):boardTab===2?columns(inbox,tools):columns((staff?chart:'')+history(),money);
+ if(staff){area.innerHTML=shiftDesk({tabs,metrics,roster,history,chart,money,columns,animals,inbox});return}
+ const content=boardTab===0?columns(plans()+inbox,tools+intro):boardTab===1?plans()+homePanel():boardTab===2?columns(inbox,tools):columns(history(),money);
  area.innerHTML='<div class="wrap">'+roleTabs(staff?'staff':'mine')+'<div class="boardHead"><div><div class="bKicker">PawTwin · '+T('Local demo','Локальне демо')+'</div><h1>'+(staff?T('Shelter dashboard','Кабінет притулку'):T('My dashboard','Кабінет опікуна'))+'</h1></div>'+action(staff?'inboxDogs':'field',staff?T('Intake queue →','Черга заявок →'):T('Add a dog →','Додати собаку →'),'bSwitch')+'</div><div class="boardMetrics">'+metrics.map(([n,t])=>'<div class="boardStat"><span>'+t+'</span><b>'+n+'</b></div>').join('')+'</div><div class="boardNav">'+tabs.map((t,i)=>'<button data-do="panelTab" data-id="'+i+'" aria-pressed="'+(i===boardTab)+'">'+t+'</button>').join('')+'</div>'+content+'<p class="boardFoot">'+T('Demo roles share the same local activity. No real shelter is contacted.','Демонстраційні ролі використовують спільні локальні дані. Заявки не надсилаються до притулку.')+'</p></div>'
 }
 
@@ -4187,7 +4275,7 @@ const validDog=(d,example=false)=>d&&cleanDogName(d.name)&&[d.stage,d.size,d.nee
 const displayDog=d=>d.photo==='example'?intakePhoto:d.photo;
 const demoRows=()=>visibleDemo().filter(d=>validDog(d,true)&&Object.hasOwn(statusName,d.status));
 function resetIntakes(){
- authGeneration++;myDogs=[];waitingDogs=[];canModerate=ownLoaded=busyIntake=queueNext=false;formSession=queueCursor=rosterStamp=reviewedCard=null
+ clearTeam();shiftFilter=0;authGeneration++;myDogs=[];waitingDogs=[];canModerate=ownLoaded=busyIntake=queueNext=false;formSession=queueCursor=rosterStamp=reviewedCard=null
 }
 function syncPractice(){
  const entries=demoRows().filter(d=>d.status==='approved').sort((a,b)=>a.petId-b.petId);
@@ -4212,9 +4300,9 @@ function roleChoice(){
  const items=[
  ['heart',T('I want to help','Хочу допомогти'),T('Meet a dog or cat, sponsor care, plan a visit or adopt.','Підтримуйте тварин, плануйте візити або знайдіть друга.'),'mine'],
  ['dog',T('Military & volunteers','Військові й волонтери'),T('Add a rescued dog and follow the review. No service details needed.','Додайте врятованого собаку й відстежуйте заявку. Без даних про службу.'),'field'],
- ['book',T('I work at a shelter','Я з притулку'),T('Review demo intakes, manage care and share updates. The private queue is restricted.','Перевіряйте демозаявки й розповідайте про тварин. Приватна черга має обмежений доступ.'),'staff']
+ ['book',T('I work at a shelter','Я з притулку'),T('Try five shelter roles or open your assigned team tasks.','Спробуйте п’ять ролей притулку або відкрийте спільну дошку завдань.'),'staff']
  ];
- show('<div class="eyebrow">PawTwin</div>'+heading(T('How can we help?','Як можемо допомогти?'))+'<div class="options roleList" translate="no">'+items.map(a=>option(...a)).join('')+'</div>'+action('browse',T('Continue to the gallery','До каталогу'),'text flat'))
+ show('<div class="eyebrow">PawTwin</div>'+heading(T('How can we help?','Як можемо допомогти?'))+'<div class="options roleList" translate="no">'+items.map(a=>option(...a)).join('')+'</div>'+action('teamHub',icon('lock')+T('Team board','Дошка команди'),'secondary full')+action('browse',T('Continue to the gallery','До каталогу'),'text flat'))
 }
 function roleTabs(selected){
  return '<div class="roleRow" translate="no" role="group" aria-label="'+T('Switch workspace','Змінити кабінет')+'">'+[['mine','heart',T('Guardian','Опікун')],['field','dog',T('Military & volunteers','Військові й волонтери')],['staff','book',T('Shelter','Притулок')]].map(([a,i,t])=>'<button data-do="'+a+'" aria-pressed="'+(a===selected)+'">'+icon(i)+t+'</button>').join('')+'</div>'
@@ -4374,7 +4462,8 @@ function decidePractice(i,status){
  list[i]={...d,...changes};if(!persistPractice(list))return;
  if(status!=='approved'){dialog.close();return notify(statusName[status])}
  const p=PETS[changes.petId];
- show('<div class="eyebrow">'+localTag+'</div>'+heading(T('Ready to meet guardians','Анкета вже в каталозі'))+dogSummary(d)+'<p>'+T('This dog now appears in your local gallery and matches. Follow the first $10 from pledge to care.','Собака вже в локальному каталозі та підборі. Простежте шлях перших $10 від внеску до догляду.')+'</p>'+meter(p)+action('pet',T('Open profile','Відкрити анкету'),'primary full',p.id)+action('firstTen',T('Try a $10 pledge','Спробувати внесок $10'),'secondary full',p.id)+action('browse',T('Show gallery','До каталогу'),'text flat'))
+ const firstJob=startLocalJob(p,d.need===1?4:2,24,true);
+ show('<div class="eyebrow">'+localTag+'</div>'+heading(T('Ready to meet guardians','Анкета вже в каталозі'))+dogSummary(d)+'<p>'+T('This dog now appears in your local gallery and matches. Follow the first $10 from pledge to care.','Собака вже в локальному каталозі та підборі. Простежте шлях перших $10 від внеску до догляду.')+'</p>'+meter(p)+(firstJob?action('shiftOpen',T('Open first care task →','До першого завдання →'),'primary full',firstJob.id):'')+action('pet',T('Open profile','Відкрити анкету'),'secondary full',p.id)+action('firstTen',T('Try a $10 pledge','Спробувати внесок $10'),'secondary full',p.id)+action('browse',T('Show gallery','До каталогу'),'text flat'))
 }
 function removeIntake(local,i,yes){
  const d=local?demoRows()[i]:myDogs[i];if(!d||(local&&d.status==='approved'))return;
@@ -4492,9 +4581,403 @@ function intakeAction(a,i){
  handlers[a]();return true
 }
 
-function desk(){
+// Local, fictional shifts. The separate team board never exports this state.
+const staffRoutes=['shelter','shelter-care','shelter-vet','shelter-adoption','shelter-finance'];
+const duties=[
+ [T('Coordinator','Координатор'),T('Review intake, assign work and track every handoff.','Перевіряйте анкети, розподіляйте роботу та стежте за передачею завдань.'),'teamIcon'],
+ [T('Care volunteer','Волонтер'),T('Track daily care and write updates for guardians.','Відмічайте щоденний догляд і пишіть новини для опікунів.'),'heart'],
+ [T('Veterinarian','Ветеринар'),T('Organize examinations and follow-up checks.','Плануйте огляди та повторні перевірки.'),'clinic'],
+ [T('Adoption lead','Прилаштування'),T('Review visits, calls and adoption requests.','Переглядайте запити на візити, дзвінки й прилаштування.'),'house'],
+ [T('Finance','Фінанси'),T('Reconcile receipts and track funding needs.','Перевіряйте чеки та стежте за фінансуванням.'),'wallet']
+];
+const jobTypes=[T('Review care plan','Перевірити план догляду'),T('Prepare a handoff','Підготувати передачу зміни'),T('Check daily care','Перевірити щоденний догляд'),T('Update the diary','Оновити щоденник'),T('Arrange an exam','Організувати огляд'),T('Schedule a follow-up','Запланувати повторний огляд'),T('Arrange a visit','Домовитися про візит'),T('Review the adoption plan','Переглянути план прилаштування'),T('Check a receipt','Перевірити чек'),T('Review the monthly budget','Перевірити місячний бюджет')];
+const states={open:T('To do','До виконання'),doing:T('In progress','У роботі'),done:T('Done','Виконано'),blocked:T('Needs help','Потрібна допомога'),closed:T('Went home','Удома')};
+Object.assign(icons,{
+ teamIcon:'<circle cx="9" cy="7" r="4"/><path d="M2 21v-2a7 6 0 0 1 14 0v2m0-18a4 4 0 0 1 0 8m2 3q4 1 4 6"/>',
+ clinic:'<rect x="2" y="3" width="20" height="18" rx="5"/><path d="M12 8v8m-4-4h8"/>',
+ house:'<path d="M3 10 12 3l9 7v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM9 21v-7h6v7"/>',
+ wallet:'<rect x="2" y="6" width="20" height="15" rx="3"/><path d="M3 7Q2 5 5 4L17 2v4m5 5h-6v5h6"/>'});
+let shiftRole=0,shiftFilter=0;
+const byRole=k=>Math.floor(k/2),hourMs=3600000,jobIntervals=[4,24,48,168],jobLabels=[T('In 4 hours','За 4 години'),T('In 24 hours','За 24 години'),T('In 2 days','За 2 дні'),T('In a week','За тиждень')];
+const isActive=t=>['open','doing','blocked'].includes(t.status);
+const rush=t=>isActive(t)&&(t.urgent||t.status==='blocked'||+t.due<Date.now());
+const compareJobs=(a,b)=>Number(isActive(b))-Number(isActive(a))||Number(rush(b))-Number(rush(a))||(isActive(a)?a.due-b.due:b.updated-a.updated);
+const jobWhen=ms=>new Date(ms).toLocaleString(uiLocale,{month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'});
+const petName=p=>safe(p.localDog?p.name:translateText(p.name));
+function validShift(t){return t&&PETS[t.pet]&&Number.isInteger(t.kind)&&jobTypes[t.kind]&&Number.isFinite(t.due)&&Number.isFinite(t.updated)&&Object.hasOwn(states,t.status)}
+const allJobs=()=>Array.isArray(db.shifts)?db.shifts.filter(validShift):[];
+function shiftInit(){
+ if(Array.isArray(db.shifts))return;
+ db.shifts=[];
+ // A few fictional tasks to try, attached only to the original gallery.
+ for(const [pet,kind,hrs,urgent] of [[6,4,4,true],[2,2,4,false],[0,3,24,false],[10,6,24,false],[1,9,48,false],[8,0,24,false]]){
+  if(available(PETS[pet]))startLocalJob(PETS[pet],kind,hrs,urgent,false)
+ }
+ if(!replayMode&&persist)try{localStorage.setItem(key,JSON.stringify(db))}catch{persist=false}
+}
+function addEventJob(t,status){
+ t.status=status;t.updated=Date.now();t.log=[...(t.log||[]),[t.updated,status]].slice(-8)
+}
+function startLocalJob(p,kind,hrs,urgent,write=true){
+ if(!available(p)||!Number.isInteger(kind)||!jobTypes[kind]||!jobIntervals.includes(hrs))return;
+ if(!Array.isArray(db.shifts))shiftInit();
+ if(allJobs().some(t=>t.pet===p.id&&t.kind===kind&&isActive(t)))return;
+ const id=(Number.isSafeInteger(db.lastShift)?db.lastShift:0)+1;db.lastShift=id;
+ const t={id,pet:p.id,kind,due:Date.now()+hrs*hourMs,urgent:!!urgent};
+ addEventJob(t,'open');db.shifts.unshift(t);
+ if(write)save();return t
+}
+function finishRelated(p,kind){for(const t of allJobs())if(t.pet===p.id&&t.kind===kind&&isActive(t))addEventJob(t,'done')}
+function retireLocalJobs(p){for(const t of allJobs())if(t.pet===p.id&&isActive(t))addEventJob(t,'closed')}
+function selectList(id,label,rows,value){
+ return '<label for="'+id+'">'+label+'</label><select class="input" id="'+id+'">'+rows.map(([k,s])=>'<option value="'+safe(k)+'" '+(String(k)===String(value)?'selected':'')+'>'+safe(s)+'</option>').join('')+'</select>'
+}
+const jobChoices=role=>jobTypes.map((t,i)=>[i,t]).filter(([i])=>role===byRole(i));
+const roleOptions=()=>duties.map((d,i)=>[i,d[0]]);
+const animalOptions=roster=>roster.map(p=>[p.id,(p.localDog?p.name:translateText(p.name))+' · '+translateText(p.breed)]);
+function whenFields(errors=true){
+ return selectList('whenJob',T('Due','Строк'),jobIntervals.map((h,i)=>[h,jobLabels[i]]),24)+dogCheck('urgentJob',T('Prioritize this task','Високий пріоритет'))+(errors?'<div id="jobError" role="alert" class="error"></div>':'')
+}
+function jobBadge(t){
+ return '<span class="jBadge j-'+t.status+'">'+states[t.status]+'</span>'
+}
+function jobItem(t,cmd='shiftOpen',i=t.id){
+ const p=PETS[t.pet],late=isActive(t)&&t.due<Date.now();
+ return action(cmd,'<img alt="" src="'+art(p)+'"><span class="jDescr"><b>'+petName(p)+' · '+jobTypes[t.kind]+'</b><small>'+duties[byRole(t.kind)][0]+' · '+jobWhen(isActive(t)?t.due:t.updated)+'</small></span><span class="jRight">'+jobBadge(t)+(late||rush(t)?'<small>'+(late?T('Overdue','Прострочено'):t.urgent?T('Priority','Пріоритет'):'')+'</small>':'')+'</span>','jItem',i)
+}
+function shiftPicker(){
+ return '<div class="jobRoles" translate="no" role="group" aria-label="'+T('Try a shelter role','Роль у притулку')+'">'+duties.map(([name,copy,ic],r)=>{
+ const count=allJobs().filter(t=>isActive(t)&&(!r||byRole(t.kind)===r)).length;
+ return '<button class="jobRole r'+r+'" data-do="shiftRole" data-id="'+r+'" aria-pressed="'+(r===shiftRole)+'"><i>'+icon(ic)+'</i><span>'+name+'</span><b>'+count+'</b></button>'
+ }).join('')+'</div>'
+}
+function myShiftList(roster){
+ const all=allJobs().filter(t=>!shiftRole||byRole(t.kind)===shiftRole).sort(compareJobs);
+ const groups=[all.filter(isActive),all.filter(rush),all.filter(t=>!isActive(t))];
+ const nav=[T('Open','Активні'),T('Priority','Важливі'),T('History','Історія')].map((t,i)=>'<button data-do="shiftFilter" data-id="'+i+'" aria-pressed="'+(i===shiftFilter)+'">'+t+' · '+groups[i].length+'</button>').join('');
+ return block(!shiftRole?T('Team tasks','Завдання команди'):T('My tasks','Мої завдання'),'<div class="jobFilter" translate="no">'+nav+'</div><div translate="no">'+(groups[shiftFilter].map(t=>jobItem(t)).join('')||'<p class="quiet">'+[T('You’re all caught up.','Усі завдання виконано.'),T('Nothing urgent right now.','Зараз немає термінових завдань.'),T('Completed tasks will appear here.','Тут з’являться виконані завдання.')][shiftFilter]+'</p>')+'</div>',roster.length?action('newShift',T('+ New task','+ Завдання'),'bSmall'):'')
+}
+
+function shiftDesk({tabs,metrics,roster,history,chart,money,columns,animals,inbox}){
+ shiftInit();
+ const r=shiftRole,pendingBills=bills().filter(b=>b.status==='pending');
+ const head='<div class="wrap shiftDesk">'+roleTabs('staff')+'<div class="boardHead"><div><div class="bKicker">'+T('Practice shift · This browser','Навчальна зміна · Цей браузер')+'</div><h1>'+T('Shelter dashboard','Кабінет притулку')+'</h1></div><div class="teamTop">'+action('inboxDogs',T('Intake queue','Нові анкети'),'bSwitch')+action('teamHub',icon('teamIcon')+T('Team board','Дошка команди'),'bSwitch onTeam')+'</div></div>'+shiftPicker()+'<p class="jobSub" translate="no">'+duties[r][1]+' '+T('Role previews never grant access.','Деморолі не надають прав доступу.')+'</p>';
+ const toolbar='<div class="boardNav">'+tabs.map((t,i)=>'<button data-do="panelTab" data-id="'+i+'" aria-pressed="'+(i===boardTab)+'">'+(i?t:T('Shift','Зміна'))+'</button>').join('')+'</div>';
+ const list=myShiftList(roster),nums='<div class="shiftStats">'+metrics.map(([v,l],i)=>action('metricTab','<strong>'+v+'</strong><small>'+l+'</small>','',i)).join('')+'</div>';
+ const actions=[
+  [['inboxDogs','dog',T('Review new dogs','Розглянути анкети')],['dash','spark',T('Funding & exposure','Фінансування й покази')],['shelterHome','house',T('Record an adoption','Записати прилаштування')]],
+  [['careSelect','sun',T('Today’s checklist','Догляд сьогодні')],['shiftDiary','camera',T('Write a diary update','Запис у щоденник')],['shiftVet','clinic',T('Request a vet check','Запит на огляд')]],
+  [['shiftExam','clinic',T('Log a check-up','Зареєструвати огляд')],['shiftFollow','book',T('Schedule follow-up','Запланувати повторний огляд')],['shiftReceipt','wallet',T('Send a receipt to finance','Передати чек фінансисту')]],
+  [['shiftVisit','house',T('Plan a visit','Запланувати візит')],['groups','video',T('Group tour','Групова зустріч')],['shelterHome','heart',T('Record a homecoming','Записати прилаштування')]],
+  [['careDesk','check',T('Review receipts','Перевірити чеки')+' · '+pendingBills.length],['ledger','wallet',T('Payment ledger','Журнал внесків')],['calc','spark',T('Cost calculator','Калькулятор витрат')]]
+ ];
+ const quick=block(duties[r][0],boardActions(actions[r]));
+ const count=r===1?roster.filter(p=>dayCare(p).every(Boolean)).length:r===2?roster.filter(p=>db.checkups?.[p.id]?.length).length:0;
+ const feature=roster.slice().sort((p,q)=>Number(!!q.localDog)-Number(!!p.localDog)||q.goal-raised(q)-p.goal+raised(p))[0];
+ const spotlight=feature?'<div class="shiftSpot" translate="no"><img alt="" src="'+art(feature)+'"><div><small>'+T('Care spotlight','У центрі уваги')+'</small><strong>'+petName(feature)+'</strong><p>'+safe(translateText(feature.tag))+' · '+safe(translateText(feature.shelter))+'</p>'+action('careFile',T('Care file →','Картка догляду →'),'bSmall',feature.id)+'</div></div>':'';
+ const daily=r===1||r===2?block(r===1?T('Daily care','Щоденний догляд'):T('Check-ups recorded','Зафіксовано огляд'),'<div class="jobMeter"><b>'+count+' / '+roster.length+'</b><progress max="'+(roster.length||1)+'" value="'+count+'"></progress></div><p class="quiet">'+(r===1?T('Pets with a complete checklist today, by shelter time.','Тварини, для яких сьогодні заповнили всі пункти за часом притулку.'):T('Pets with a recorded practice check-up.','Тварини, для яких є запис про навчальний огляд.'))+'</p>'):'';
+ const side=[intakeDesk()+quick+spotlight,quick+daily+spotlight,quick+daily+spotlight,quick+spotlight,quick+chart][r];
+ const content=boardTab===0?columns((r===0?nums:r===3?inbox:'')+list,side):boardTab===1?animals():boardTab===2?columns(inbox,block(T('Placement','Прилаштування'),boardActions(actions[3]))+intakeDesk()):columns(chart+history(),block(duties[4][0],boardActions(actions[4]))+money);
+ return head+toolbar+content+'<p class="boardFoot">'+T('Demo shifts are local. Open the team board for signed-in assignments.','Навчальні зміни зберігаються у браузері. Спільні завдання доступні на дошці команди після входу.')+'</p></div>'
+}
+const localDay=p=>new Intl.DateTimeFormat('sv-SE',{timeZone:petZone(p),year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+function dayCare(p){const rec=db.daily?.[p.id];return rec?.day===localDay(p)?rec.items:[false,false,false]}
+const careLabels=[T('Food and water checked','Їжу й воду перевірено'),T('Activity and rest noted','Активність і відпочинок відмічено'),T('Sleeping area checked','Місце для сну перевірено')];
+function careFile(p){
+ if(!available(p))return;
+ const current=dayCare(p),checks=db.checkups?.[p.id]||[],records=allJobs().filter(t=>t.pet===p.id).sort(compareJobs);
+ show('<div class="eyebrow">'+localTag+'</div>'+heading(T('Care file','Картка догляду'))+byline(p)+care(p)+'<h3>'+T('Today','Сьогодні')+' · '+localDay(p)+'</h3>'+careLabels.map((label,i)=>dogCheck('daily'+i,label,current[i])).join('')+action('dailySave',T('Save care checklist','Зберегти догляд'),'primary full',p.id)+action('writeFor',T('Write a diary update','Запис у щоденник'),'secondary full',p.id)+'<h3>'+T('Check-ups','Огляди')+'</h3>'+
+ (checks.map(v=>'<p class="small">'+jobWhen(v.date)+' · '+(v.follow?T('Follow-up requested','Потрібен повторний огляд'):T('Exam logged','Огляд записано'))+'</p>').join('')||'<p class="small">'+T('No check-ups recorded.','Записів про огляди ще немає.')+'</p>')+action('examLog',T('Log a check-up','Зареєструвати огляд'),'secondary full',p.id)+receipts(p)+'<h3>'+T('Shift history','Історія завдань')+'</h3><div translate="no">'+records.map(t=>jobItem(t)).join('')+'</div>'+action('addFor',T('+ Assign task','+ Доручити завдання'),'secondary full',p.id))
+}
+function localPicker(cmd){
+ const list=PETS.filter(available);
+ show(heading(T('Choose a pet','Оберіть тварину'))+(list.map(p=>action(cmd,'<img alt="" src="'+art(p)+'"><span class="jDescr"><b>'+petName(p)+'</b><small>'+safe(p.shelter)+'</small></span>›','jItem',p.id)).join('')||'<p>'+T('All pets have found homes.','Усі тварини знайшли дім.')+'</p>'))
+}
+function dailySave(p){
+ if(!available(p))return;
+ shiftInit();const items=careLabels.map((_,i)=>!!$('#daily'+i).checked);
+ (db.daily??={})[p.id]={items,day:localDay(p)};
+ if(items.every(Boolean))finishRelated(p,2);
+ save();careFile(p);notify(T('Daily care saved','Догляд збережено'))
+}
+function examLog(p){
+ if(!available(p))return;
+ show('<div class="eyebrow">'+localTag+'</div>'+heading(T('Log a check-up','Зареєструвати огляд'))+byline(p)+'<p>'+T('This practice entry records an exam and a next step. No health advice or real patient data.','Навчальний запис лише про огляд і наступний крок. Не вводьте реальні медичні дані.')+'</p>'+selectList('nextExam',T('Next step','Далі'),[[0,T('No new task','Без нового завдання')],[24,T('Recheck in 24 hours','Повторити за добу')],[48,T('Recheck in two days','Повторити за два дні')],[168,T('Recheck in a week','Повторити за тиждень')]],0)+dogCheck('didExam',T('Confirm the practice exam took place','Підтверджую проведення навчального огляду'))+'<div id="jobError" class="error" role="alert"></div>'+action('examSave',T('Save check-up','Зберегти огляд'),'primary full',p.id))
+}
+function examSave(p){
+ const follow=Number($('#nextExam').value);
+ if(!available(p)||![0,24,48,168].includes(follow)||!$('#didExam').checked)return jobError(T('Confirm the check-up first.','Спочатку підтвердьте огляд.'));
+ shiftInit();const records=db.checkups??={};records[p.id]=[{date:Date.now(),follow},...(records[p.id]||[])].slice(0,15);
+ finishRelated(p,4);finishRelated(p,5);
+ if(follow)startLocalJob(p,5,follow,false,false);
+ save();careFile(p);notify(follow?T('Follow-up assigned','Повторний огляд заплановано'):T('Check-up saved','Огляд збережено'))
+}
+function jobError(s){const n=$('#jobError');if(n)n.textContent=s;else notify(s)}
+function editShift(p,kind,parent){
+ const list=PETS.filter(available);if(!list.length)return localPicker('careFile');
+ const role=kind!=null?byRole(kind):shiftRole;
+ show('<div class="eyebrow">'+localTag+'</div>'+heading(parent?T('Hand off a task','Передати завдання'):T('New task','Нове завдання'))+'<div translate="no">'+(p?byline(p):selectList('jobPet',T('Pet','Тварина'),animalOptions(list),list[0].id))+selectList('jobRole',T('Assign to','Виконавець'),roleOptions(),role)+'<div id="jobKindWrap">'+selectList('jobKind',T('Task','Завдання'),jobChoices(role),kind??role*2)+'</div>'+whenFields()+action('saveShift',parent?T('Complete and hand off','Завершити й передати'):T('Assign task','Доручити завдання'),'primary full',p?.id??-1)+'</div>');
+ $('#jobRole').onchange=()=>{const r=+$('#jobRole').value;$('#jobKindWrap').innerHTML=selectList('jobKind',T('Task','Завдання'),jobChoices(r),2*r)};
+ $('[data-do="saveShift"]').dataset.parent=parent?.id||''
+}
+function saveShift(id,parent){
+ const p=PETS[id<0?+$('#jobPet').value:id],role=+$('#jobRole').value,kind=+$('#jobKind').value,hrs=+$('#whenJob').value;
+ shiftInit();
+ const from=parent?allJobs().find(t=>t.id===+parent):null;
+ if(!available(p)||!duties[role]||byRole(kind)!==role||!jobIntervals.includes(hrs)||parent&&(!from||from.pet!==p.id||!isActive(from)))return jobError(T('Reopen this task.','Відкрийте завдання ще раз.'));
+ const t=startLocalJob(p,kind,hrs,$('#urgentJob').checked,false);if(!t)return jobError(T('An active task of this type already exists for this pet.','Таке завдання для цієї тварини вже є.'));
+ if(from){addEventJob(from,'done');from.next=t.id;t.previous=from.id}
+ save();shiftDetail(t.id)
+}
+const stepButtons=(t,a,id)=>[...(t.status==='open'?[[1,T('Start task','Почати')]]:t.status==='doing'?[[2,T('Mark done','Завершити')],[3,T('Ask for help','Потрібна допомога')]]:t.status==='blocked'?[[1,T('Resume','Продовжити')]]:[])].map(([to,title],i)=>'<button class="'+(i?'secondary':'primary')+' full" data-do="'+a+'" data-id="'+id+'" data-step="'+to+'">'+title+'</button>').join('');
+const nextState=(s,num)=>({open:{1:'doing'},doing:{2:'done',3:'blocked'},blocked:{1:'doing'}}[s]||{})[num];
+function shiftDetail(id){
+ const t=allJobs().find(t=>t.id===id);if(!t)return;
+ const p=PETS[t.pet],view=['careFile','careFile','careFile','writeFor','examLog','examLog','visit','reviewAdopt','shiftBill','pet'][t.kind];
+ const names=[T('Care file','Картка догляду'),T('Care file','Картка догляду'),T('Daily checklist','Щоденний догляд'),T('Write update','Написати новини'),T('Log exam','Записати огляд'),T('Log exam','Записати огляд'),T('Open visit','Переглянути візит'),T('Review adoption','Переглянути заявку'),T('Open receipts','Відкрити чеки'),T('View budget','Переглянути бюджет')];
+ const link=t.kind===7&&!requests(p).adopt?'adopt':t.kind===6&&requests(p).visit?'reviewVisit':view;
+ show('<div class="eyebrow">'+localTag+'</div>'+heading(jobTypes[t.kind])+byline(p)+jobBadge(t)+'<p>'+duties[byRole(t.kind)][0]+' · '+T('Due','Строк')+' '+jobWhen(t.due)+'</p>'+
+ (isActive(t)&&available(p)?action(link,link==='adopt'?T('Try an application','Спробувати подати заявку'):names[t.kind],'secondary full',p.id)+stepButtons(t,'shiftStep',id)+action('handoff',T('Complete and hand off →','Завершити й передати →'),'text flat',id):'')+
+ (t.previous?action('shiftOpen',T('← Previous task','← Попереднє завдання'),'text flat',t.previous):'')+(t.next?action('shiftOpen',T('Next task →','Наступне завдання →'),'text flat',t.next):'')+
+ '<h3>'+T('Activity','Хід роботи')+'</h3>'+t.log.slice().reverse().map(([d,state])=>'<p class="small">'+states[state]+' · '+jobWhen(d)+'</p>').join('')+action('shiftRole',T('Open this role','Відкрити цю роль'),'secondary full',byRole(t.kind)))
+}
+function shiftAction(a,i,b){
+ const p=PETS[i],t=(a==='shiftStep'||a==='handoff')?allJobs().find(x=>x.id===i):null;
+ switch(a){
+ case 'shiftRole':if(staffRoutes[i])go(staffRoutes[i]);break;
+ case 'metricTab':boardTab=[1,1,3,2][i];staffFilter=i===1?1:0;renderWorkspace();break;
+ case 'shiftFilter':shiftFilter=i;renderWorkspace();break;
+ case 'shiftOpen':shiftDetail(i);break;
+ case 'newShift':editShift();break;
+ case 'addFor':editShift(p);break;
+ case 'saveShift':saveShift(i,b.dataset.parent);break;
+ case 'shiftStep':{const next=t&&nextState(t.status,+b.dataset.step);if(next){addEventJob(t,next);save();shiftDetail(i)}break}
+ case 'handoff':if(t&&isActive(t))editShift(PETS[t.pet],(t.kind+2)%10,t);break;
+ case 'careFile':careFile(p);break;
+ case 'careSelect':localPicker('careFile');break;
+ case 'dailySave':dailySave(p);break;
+ case 'shiftDiary':localPicker('writeFor');break;
+ case 'shiftVet':editShift(null,4);break;
+ case 'shiftExam':localPicker('examLog');break;
+ case 'examLog':examLog(p);break;
+ case 'examSave':examSave(p);break;
+ case 'shiftFollow':editShift(null,5);break;
+ case 'shiftReceipt':localPicker('shiftBill');break;
+ case 'shiftBill':careDesk();if(available(p))$('#billPet').value=String(i);break;
+ case 'shiftVisit':localPicker('visit');break;
+ default:return false
+ }
+ return true
+}
+
+// Real team board. No private intake, local profile, note or photo ever enters teamJobs.
+const blankTeam=()=>({owner:false,ready:false,staffView:false,people:[],tasks:[],me:null,jobAfter:[],peopleAfter:[],filter:0});
+let team=blankTeam(),teamGeneration=0,teamSaving=false;
+function clearTeam(){teamGeneration++;grantDraft=taskDraft=null;team=blankTeam();teamSaving=false}
+const profileOk=id=>typeof id==='string'&&/^[a-zA-Z0-9_-]{20,64}$/.test(id);
+const shortId=id=>profileOk(id)?id.slice(0,5)+'…'+id.slice(-5):'—';
+const onlineBoard=()=>page==='team'&&member&&!replayMode;
+const managing=()=>team.owner&&!team.staffView;
+const taskMine=t=>!!team.me?.active&&t.assignee===member?.uid&&t.grant===team.me.grant&&t.role===team.me.role;
+const teamPath=({fs,store},coll,id)=>fs.doc(store,coll,id);
+const teamData=d=>({...d.data(),key:d.id});
+const jobRecord=d=>{const v=teamData(d);return {...v,due:v.due.toMillis(),updated:v.updated.toMillis(),revision:v.updated}};
+function assignedQuery(m,id){return [['assignee',id],['role',m.role],['grant',m.grant]]}
+function teamCode(){
+ return '<div class="teamCode" translate="no"><label for="myTeamCode">'+T('My PawTwin profile code','Мій код профілю PawTwin')+'</label><div><input id="myTeamCode" readonly class="input" autocomplete="off" value="'+safe(member.uid)+'">'+action('teamCopy',T('Copy','Копіювати'),'bSmall')+'</div><p class="quiet">'+T('Share this code privately with the shelter owner to request access. Keep passwords and login codes private.','Передайте цей код власниці притулку приватно, щоб отримати доступ. Не передавайте пароль або коди входу.')+'</p></div>'
+}
+async function copyTeamCode(){
+ if(!onlineBoard())return;
+ try{await navigator.clipboard.writeText(member.uid);notify(T('Profile code copied','Код профілю скопійовано'))}
+ catch{$('#myTeamCode')?.select();notify(T('Select and copy your code','Виділіть і скопіюйте код'))}
+}
+function pager(which,cursors,more){
+ return cursors.length||more?'<div class="tPager">'+(cursors.length?action(which+'Prev',T('← Back','← Назад'),'bSmall'):'')+(more?action(which+'More',T('Next →','Далі →'),'bSmall'):'')+'</div>':''
+}
+function teamMemberList(){
+ const rows=team.people.map((m,i)=>action('teamMember','<i>'+icon(duties[m.role][2])+'</i><span class="jDescr"><b>'+safe(shortId(m.key))+(m.key===member.uid?T(' · Me',' · Я'):'')+'</b><small>'+duties[m.role][0]+'</small></span><span class="jBadge '+(m.active?'j-done':'j-closed')+'">'+(m.active?T('Active','Є доступ'):T('Revoked','Доступ закрито'))+'</span>','jItem',i)).join('');
+ return block(T('Team access','Доступ команди'),'<div translate="no">'+(rows||'<p class="quiet">'+T('Enter a teammate’s PawTwin code to give them a role. No invitations are sent.','Введіть код PawTwin колеги, щоб надати роль. Запрошення не надсилаються.')+'</p>')+pager('members',team.peopleAfter,team.peopleMore)+'</div>',action('grantForm',T('+ Give access','+ Надати доступ'),'bSmall'))
+}
+function teamBoard(){
+ const own=managing(),has=!!team.me?.active,ready=onlineBoard()&&team.ready;
+ const head='<div class="wrap shiftDesk teamHub">'+roleTabs('staff')+'<div class="boardHead"><div><div class="bKicker">'+icon('lock')+' PawTwin · '+T('Google account','Google-акаунт')+'</div><h1>'+T('Team board','Дошка команди')+'</h1></div>'+action('staff',T('← Practice shift','← Навчальна зміна'),'bSwitch')+'</div><p class="jobSub" translate="no">'+T('Shared assignments for the 12 sample pets. No rescue submissions, private photos or payment records. Refresh to see changes.','Спільні завдання для 12 демонстраційних тварин. Тут немає заявок на порятунок, приватних фото чи даних про платежі. Оновіть дошку, щоб побачити зміни.')+'</p>';
+ let main='';
+ if(ready&&(own||has)){
+  const lists=[team.tasks.filter(isActive),team.tasks.filter(rush),team.tasks.filter(t=>!isActive(t))],selected=lists[team.filter];
+  const tabs=[T('Open','Активні'),T('Priority','Важливі'),T('Done','Виконано')].map((n,i)=>'<button data-do="teamFilter" data-id="'+i+'" aria-pressed="'+(team.filter===i)+'">'+n+' · '+lists[i].length+'</button>').join('');
+  const note=own?T('All roles · You manage assignments.','Усі ролі · Ви керуєте завданнями.'):duties[team.me.role][0]+' · '+T('Only tasks assigned to this account','Лише завдання цього акаунта');
+  main=block(own?T('Assignments','Завдання команди'):T('My assignments','Мої завдання'),'<div translate="no"><p class="quiet">'+note+'</p><div class="jobFilter">'+tabs+'</div>'+(selected.map(t=>jobItem(t,'teamTask',team.tasks.indexOf(t))).join('')||'<p class="quiet">'+T('No tasks in this view.','За цим фільтром завдань немає.')+'</p>')+pager('tasks',team.jobAfter,team.jobMore)+'</div>',own?action('teamAssign',T('+ Assign','+ Доручити'),'bSmall'):'');
+ }else{
+  main=block(ready?T('Access pending','Очікується доступ'):T('Your team','Ваша команда'),'<p class="quiet">'+(ready?T('Ask the owner to assign you a role using your profile code. Access does not include private intakes.','Попросіть власницю надати роль за кодом профілю. Доступ до приватних анкет не входить до ролі.'):T('Sign in and open your assignments. Only the owner can add people and assign tasks.','Увійдіть і відкрийте свої завдання. Лише власниця може додавати працівників і розподіляти завдання.'))+'</p>'+(!onlineBoard()?authBlock():''))
+ }
+ const controls=onlineBoard()?'<div class="teamControl">'+(ready?'<span class="jBadge j-done">'+(own?T('Owner','Власниця'):has?duties[team.me.role][0]:T('No role','Без ролі'))+'</span>':'')+
+ (ready&&team.owner&&(has||team.staffView)?action('teamView',own?T('My staff view','Мої завдання як працівника'):T('Owner view','Керування командою'),'bSmall'):'')+action('teamLoad',ready?T('Refresh','Оновити'):T('Open my board','Відкрити дошку'),ready?'bSmall':'primary')+'</div>':'';
+ return head+controls+'<p id="teamStatus" role="status" class="quiet"></p><div class="bColumns"><div>'+main+'</div><div>'+(ready&&own?teamMemberList():'')+(onlineBoard()?block(T('My profile','Мій профіль'),teamCode(),action('signOut',T('Sign out','Вийти'),'text')):block(T('Explore without a login','Спробуйте без входу'),'<p class="quiet">'+T('Try a five-person shelter shift with a local demo.','Спробуйте навчальну зміну з п’ятьма ролями.')+'</p>'+action('staff',T('Try a shift →','Спробувати →'),'bSmall')))+'</div></div></div>'
+}
+function teamError(msg){
+ const node=dialog.open?$('#jobError'):$('#teamStatus');if(node)node.textContent=msg;else notify(msg)
+}
+async function teamRun(task){
+ if(teamSaving||!onlineBoard())return;
+ const version=teamGeneration,uid=member.uid;
+ const active=()=>teamGeneration===version&&onlineBoard()&&member.uid===uid;
+ teamSaving=true;teamError(T('Connecting…','З’єднання…'));
+ try{
+  const api=await cloudAccess();if(!active())return;
+  await task(api,active);
+  if(active()){teamSaving=false;renderWorkspace()}
+ }catch(e){
+  if(!active())return;
+  const denied=e.code==='permission-denied',changed=e.message==='changed';
+  if(denied||changed){if(dialog.open)dialog.close();clearTeam();renderWorkspace()}
+  teamError(denied?T('Access denied. Reopen the board to check your current role.','Доступ закрито. Відкрийте дошку знову для перевірки ролі.'):changed?T('This record has changed. Reopen the board.','Запис змінено. Відкрийте дошку ще раз.'):T('Unable to confirm. Check the connection and refresh before retrying.','Немає підтвердження. Перевірте з’єднання та оновіть дошку перед повтором.'))
+ }finally{if(active())teamSaving=false}
+}
+async function teamSync(api,active,next=0,which='',mine=team.staffView){
+ const {fs,store,uid}=api;
+ const grant=await fs.getDoc(teamPath(api,'team',uid));
+ if(!active())return;
+ const me=grant.exists()?teamData(grant):null;
+ let owner=false;
+ try{await fs.getDoc(teamPath(api,'access','moderation'));owner=true}catch(e){if(e.code!=='permission-denied')throw e}
+ if(!active())return;
+ const admin=owner&&!mine;
+ const fresh={...blankTeam(),owner,staffView:owner&&mine,me,ready:true,filter:which?team.filter:0};
+ async function loadPage(name,limit,filters,cursors,last){
+  const marks=which?cursors.slice():[];
+  if(which===name&&next===1&&last)marks.push(last);
+  if(which===name&&next===-1)marks.pop();
+  const args=filters.map(([k,v])=>fs.where(k,'==',v));
+  if(marks.length)args.push(fs.startAfter(marks.at(-1)));
+  const res=await fs.getDocs(fs.query(fs.collection(store,name),...args,fs.limit(limit)));
+  return {rows:res.docs,marks,last:res.docs.at(-1),more:res.size===limit}
+ }
+ if(admin){
+  const a=await loadPage('team',40,[],team.peopleAfter,team.peopleLast);
+  if(!active())return;
+  Object.assign(fresh,{people:a.rows.map(teamData),peopleAfter:a.marks,peopleLast:a.last,peopleMore:a.more})
+ }
+ if(admin||me?.active){
+  const a=await loadPage('teamJobs',50,admin?[]:assignedQuery(me,uid),team.jobAfter,team.jobLast);
+  if(!active())return;
+  Object.assign(fresh,{tasks:a.rows.map(jobRecord).sort(compareJobs),jobAfter:a.marks,jobLast:a.last,jobMore:a.more})
+ }
+ if(active())team=fresh
+}
+function teamLoad(next,which,view=team.staffView){
+ return teamRun((api,active)=>teamSync(api,active,next,which,view))
+}
+function teamModal(title,body){
+ show('<div class="eyebrow">'+T('Live team board','Спільна дошка команди')+'</div>'+heading(title)+'<div translate="no">'+body+'<div class="error" id="jobError" role="alert"></div></div>')
+}
+function grantForm(){
+ if(!managing())return;
+ teamModal(T('Give team access','Надати доступ'),'<label for="grantId">'+T('Teammate’s PawTwin code','Код PawTwin учасника команди')+'</label><input class="input" id="grantId" maxlength="64" autocomplete="off" spellcheck="false" autocapitalize="off">'+selectList('grantRole',T('Role','Роль'),roleOptions(),1)+'<p class="quiet">'+T('All five roles can only see and update their own assigned tasks. The coordinator cannot grant access. No role can read the private queue.','Кожна з п’яти ролей бачить і змінює лише власні завдання. Координатор не може надавати доступ. Жодна з ролей не має доступу до приватної черги.')+'</p>'+action('grantCheck',T('Review access','Перевірити доступ'),'primary full'))
+}
+let grantDraft=null;
+function grantCheck(){
+ if(!managing())return;
+ const id=$('#grantId').value.trim(),role=+$('#grantRole').value;
+ if(!profileOk(id)||!duties[role])return jobError(T('Enter the PawTwin code copied from the team board.','Введіть код PawTwin із дошки команди.'));
+ if(team.people.some(m=>m.key===id&&m.active))return jobError(T('Already active. Revoke before changing the role.','Доступ уже надано. Щоб змінити роль, спершу відкличте його.'));
+ grantDraft={key:id,role};
+ teamModal(T('Confirm team access','Підтвердьте доступ'),'<b>'+duties[role][0]+'</b><p class="teamId">'+safe(id)+'</p><p>'+T('Check every character with the recipient. Access begins immediately. No invitation is sent.','Звірте всі символи з отримувачем. Доступ почнеться одразу. Запрошення не надсилається.')+'</p>'+action('grantYes',T('Give access','Надати доступ'),'primary full')+action('grantForm',T('Back','Назад'),'text flat'))
+}
+function teamMember(i){
+ const m=team.people[i];if(!m||!managing())return;
+ teamModal(duties[m.role][0],'<p class="teamId">'+safe(m.key)+'</p><p>'+jobWhen(m.updated.toMillis())+'</p>'+(m.active?action('teamFor',T('Assign a task','Доручити завдання'),'primary full',i)+'<p>'+T('Revoking blocks future access to this role and its tasks. Old tasks stay visible to the owner. Rejoining creates a fresh assignment history.','Після відкликання доступу учасник втратить цю роль і доступ до її завдань. Старі завдання залишаться у власниці. Після повторного додавання історія почнеться заново.')+'</p>'+action('teamRevoke',T('Revoke role','Відкликати роль'),'secondary full danger',i):'<p>'+T('Access revoked. Removing this record does not delete assignments.','Доступ відкликано. Видалення цього запису не видалить завдання.')+'</p>'+action('teamForget',T('Remove inactive record','Видалити неактивний запис'),'secondary full danger',i)))
+}
+function teamWrite(write,success){
+ const stamp=epoch;
+ return teamRun(async(api,active)=>{
+  if(!active()||stamp!==epoch)return;
+  await api.fs.runTransaction(api.store,async tx=>{
+   const ensure=()=>{if(!active()||stamp!==epoch)throw Error('changed')};
+   ensure();await write(api,tx,ensure)
+  });
+  if(!active())return;
+  if(stamp===epoch)dialog.close();
+  grantDraft=taskDraft=null;notify(success);
+  try{await teamSync(api,active,0,'',team.staffView)}catch{
+   if(active()){clearTeam();renderWorkspace();teamError(T('Saved. Reopen the board to refresh.','Збережено. Відкрийте дошку ще раз для оновлення.'))}
+  }
+ })
+}
+function writeMember(kind,i){
+ if(!managing())return;
+ const m=kind==='grant'?grantDraft:team.people[i];if(!m)return;
+ return teamWrite(async(api,tx,ensure)=>{
+  const ref=teamPath(api,'team',m.key),old=await tx.get(ref);ensure();
+  if(kind==='grant'?old.data()?.active:(!old.exists()||old.data().grant!==m.grant||old.data().active!==(kind==='revoke')))throw Error('changed');
+  if(kind==='remove'){tx.delete(ref);return}
+  const grant=api.fs.doc(api.fs.collection(api.store,'team')).id;
+  tx.set(ref,{role:m.role,active:kind==='grant',grant,updated:api.fs.serverTimestamp()})
+ },kind==='grant'?T('Access granted','Доступ надано'):kind==='remove'?T('Inactive record removed','Неактивний запис видалено'):T('Role removed','Роль відкликано'))
+}
+
+function assignForm(m){
+ if(!managing())return;
+ const choices=team.people.filter(v=>v.active);
+ if(!choices.length)return teamModal(T('Assign a task','Доручити завдання'),'<p>'+T('Choose a page with an active member or give access first.','Оберіть сторінку з активним учасником або спершу надайте доступ.')+'</p>'+action('grantForm',T('Give access','Надати доступ'),'primary full'));
+ const person=m||choices[0];
+ teamModal(T('Assign a task','Доручити завдання'),selectList('toStaff',T('Assigned to','Виконавець'),choices.map(v=>[v.key,duties[v.role][0]+' · '+shortId(v.key)]),person.key)+
+ '<div id="teamK"></div>'+selectList('jobPet',T('Sample pet','Тварина з демокаталогу'),animalOptions(PETS.slice(0,12)),0)+whenFields(false)+action('assignCheck',T('Review task','Перевірити завдання'),'primary full'));
+ const el=$('#toStaff');el.onchange=()=>{const v=choices.find(c=>c.key===el.value);if(v)$('#teamK').innerHTML=selectList('jobKind',T('Task','Завдання'),jobChoices(v.role),v.role*2)};el.onchange()
+}
+let taskDraft=null;
+function assignCheck(){
+ if(!managing())return;
+ const m=team.people.find(v=>v.active&&v.key===$('#toStaff').value),pet=+$('#jobPet').value,kind=+$('#jobKind').value,h=+$('#whenJob').value,urgent=!!$('#urgentJob').checked;
+ if(!m||!Number.isInteger(pet)||pet<0||pet>11||!jobTypes[kind]||byRole(kind)!==m.role||!jobIntervals.includes(h))return jobError(T('Check the assignment.','Перевірте дані.'));
+ taskDraft={assignee:m.key,grant:m.grant,role:m.role,pet,kind,urgent,due:Date.now()+h*hourMs};
+ teamModal(jobTypes[kind],'<p class="teamId">'+duties[m.role][0]+' · '+safe(m.key)+'</p><p>'+petName(PETS[pet])+' · '+jobWhen(taskDraft.due)+(urgent?' · '+T('Priority','Пріоритет'):'')+'</p><p class="quiet">'+T('This shared task will appear on the assigned account’s board.','Спільне завдання з’явиться на дошці виконавця.')+'</p>'+action('assignYes',T('Create assignment','Створити завдання'),'primary full')+action('close',T('Cancel','Скасувати'),'text flat'))
+}
+function writeAssignment(){
+ if(!managing()||!taskDraft)return;
+ const t=taskDraft;
+ return teamWrite(async({fs,store},tx,ensure)=>{
+  const person=await tx.get(fs.doc(store,'team',t.assignee));ensure();
+  if(!person.data()?.active||person.data().grant!==t.grant)throw Error('changed');
+  tx.set(fs.doc(fs.collection(store,'teamJobs')),{...t,due:fs.Timestamp.fromMillis(t.due),status:'open',created:fs.serverTimestamp(),updated:fs.serverTimestamp()})
+ },T('Task assigned','Завдання створено'))
+}
+function teamDetail(i){
+ const t=team.tasks[i];if(!t)return;
+ const p=PETS[t.pet];
+ teamModal(jobTypes[t.kind],'<div class="jItem"><img alt="" src="'+art(p)+'"><span class="jDescr"><b>'+petName(p)+'</b><small>'+duties[t.role][0]+' · '+shortId(t.assignee)+'</small></span>'+jobBadge(t)+'</div><p>'+T('Due','Строк')+' · '+jobWhen(t.due)+'</p><p class="quiet">'+T('Last updated','Оновлено')+' · '+jobWhen(t.updated)+'</p>'+(taskMine(t)?stepButtons(t,'teamStep',i):'')+(managing()?action('removeTeamAsk',T('Remove assignment','Видалити завдання'),'text flat danger',i):''))
+}
+function removeAsk(i,record){
+ if(!managing())return;
+ const t=(record?team.people:team.tasks)[i];if(!t)return;
+ teamModal(T('Remove permanently?','Видалити назавжди?'),'<p class="teamId">'+(record?safe(t.key):jobTypes[t.kind]+' · '+petName(PETS[t.pet])+' · '+shortId(t.assignee))+'</p><p>'+T('This cannot be undone.','Цю дію неможливо скасувати.')+'</p>'+action(record?'forgetYes':'removeTeamYes',T('Delete permanently','Видалити назавжди'),'secondary full danger',i)+action('close',T('Cancel','Скасувати'),'text flat'))
+}
+function changeAssignment(i,step){
+ const t=team.tasks[i],erase=step===null;
+ if(!t|| (erase?!managing():!taskMine(t)))return;
+ const status=erase?null:nextState(t.status,step);if(!erase&&!status)return;
+ return teamWrite(async(api,tx,ensure)=>{
+  const ref=teamPath(api,'teamJobs',t.key),before=await tx.get(ref);ensure();
+  if(!before.exists()||before.data().status!==t.status||!before.data().updated.isEqual(t.revision))throw Error('changed');
+  if(erase)tx.delete(ref);else tx.update(ref,{status,updated:api.fs.serverTimestamp()})
+ },erase?T('Assignment removed','Завдання видалено'):states[status])
+}
+function teamAction(a,id,b){
+ if(a==='teamHub'){go('team');return true}
+ if(!onlineBoard())return false;
+ const actions={
+  teamCopy:copyTeamCode,teamLoad:()=>teamLoad(),teamView:()=>teamLoad(0,'',!team.staffView),
+  tasksPrev:()=>teamLoad(-1,'teamJobs'),tasksMore:()=>teamLoad(1,'teamJobs'),membersMore:()=>teamLoad(1,'team'),membersPrev:()=>teamLoad(-1,'team'),
+  teamFilter:()=>{team.filter=id;renderWorkspace()},teamTask:()=>teamDetail(id),teamStep:()=>changeAssignment(id,+b.dataset.step),
+  teamMember:()=>teamMember(id),grantForm,grantCheck,grantYes:()=>writeMember('grant'),teamRevoke:()=>writeMember('revoke',id),teamForget:()=>removeAsk(id,true),forgetYes:()=>writeMember('remove',id),
+  teamFor:()=>assignForm(team.people[id]),teamAssign:()=>assignForm(),assignCheck,assignYes:writeAssignment,removeTeamAsk:()=>removeAsk(id,false),removeTeamYes:()=>changeAssignment(id,null)
+ };
+ if(!Object.hasOwn(actions,a))return false;
+ if(!teamSaving)actions[a]();return true
+}
+
+function desk(subject){
  if(!PETS.some(available))return show(heading('Everyone found a home!')+action('dash','Shelter dashboard','secondary full')+action('mine','Read adoption stories','primary full'),account);
- show(heading('Shelter desk')+action('dash','Shelter dashboard','primary full')+action('careDesk','Review receipts','secondary full')+action('shelterHome',icon('heart')+'Share a homecoming','secondary full')+(queue()?'<h3>Local requests</h3>'+queue():'')+'<h3>Post a diary update</h3><p>Try the volunteer view. This note appears in the pet’s diary in this browser.</p><label for="animal">Pet</label><select class="input" id="animal">'+PETS.filter(available).sort((a,b)=>Number(!!plan(b))-Number(!!plan(a))).map(p=>'<option value="'+p.id+'">'+p.name+' · '+p.shelter+'</option>').join('')+'</select><label for="note">New diary entry</label><textarea id="note" class="input" rows="4" placeholder="What happened today?" maxlength="450"></textarea><label for="notePhoto">Photo (optional)</label><input type="file" id="notePhoto" accept="image/jpeg,image/png,image/webp"><p class="small">Only attach pet photos that you have permission to use. Photo updates stay on this device.</p><div class="error" role="alert" id="noteError"></div>'+action('publish','Post local update','primary full')+'<p class="small">Fictional demo. Leave out names, addresses and other private details.</p>'+studyPanel(),account);initStudy()
+ show((subject?heading(T('Diary update','Запис у щоденник'))+byline(subject):heading('Shelter desk')+action('dash','Shelter dashboard','primary full')+action('careDesk','Review receipts','secondary full')+action('shelterHome',icon('heart')+'Share a homecoming','secondary full')+(queue()?'<h3>Local requests</h3>'+queue():'')+'<h3>Post a diary update</h3>')+'<p>Try the volunteer view. This note appears in the pet’s diary in this browser.</p><label for="animal">Pet</label><select class="input" id="animal">'+(subject?[subject]:PETS.filter(available)).sort((a,b)=>Number(!!plan(b))-Number(!!plan(a))).map(p=>'<option value="'+p.id+'">'+p.name+' · '+p.shelter+'</option>').join('')+'</select><label for="note">New diary entry</label><textarea id="note" class="input" rows="4" placeholder="What happened today?" maxlength="450"></textarea><label for="notePhoto">Photo (optional)</label><input type="file" id="notePhoto" accept="image/jpeg,image/png,image/webp"><p class="small">Only attach pet photos that you have permission to use. Photo updates stay on this device.</p><div class="error" role="alert" id="noteError"></div>'+action('publish','Post local update','primary full')+'<p class="small">Fictional demo. Leave out names, addresses and other private details.</p>'+(subject?'':studyPanel()),subject?null:account);if(!subject)initStudy()
 }
 async function post(){
  const p=PETS[+$('#animal').value],note=$('#note').value.trim();
@@ -4519,7 +5002,7 @@ async function post(){
  let previous=db.posts[p.id]||[];
  db.posts[p.id]=[{note,photo,date:Date.now()},...previous].slice(0,20);
  if(JSON.stringify(db.posts).length>1800000){db.posts[p.id]=previous;$('#noteError').textContent='Demo photo storage is full. Try posting a note without a photo.';return}
- save();
+ finishRelated(p,3);save();
  show(heading('Update posted')+'<p>Your note was added to '+p.name+'’s local diary. '+(plan(p)?'':'Start a demo pledge to view it as a guardian.')+'</p>'+action(plan(p)?'journal':'pet',plan(p)?'Open diary':'Meet '+p.name,'primary full',p.id)+action('desk','Add another note','text flat'))
 }
 
@@ -4527,7 +5010,7 @@ root.addEventListener('click',e=>{
  const anchor=e.target.closest('a[href^="#"]');if(anchor&&['#discover','#mine','#saved','#pets','#shelter','#ukraine','#field','#intakes'].includes(anchor.getAttribute('href'))){e.preventDefault();go(anchor.getAttribute('href').slice(1));return}
  const b=e.target.closest('[data-do]');if(!b)return;
  const a=b.dataset.do,id=+b.dataset.id,p=PETS[id],f=['All pets','Dogs','Cats','Ukraine'][id];
- if(intakeAction(a,id))return;
+ if(shiftAction(a,id,b)||teamAction(a,id,b)||intakeAction(a,id))return;
  const source=sourcePet(id);
  if(p&&!available(p)&&['visit','adopt','book','submitApp','confirm','pledge','manage','pause','approveCall','approveVisit','bookCall','invite','edit','call','report','exampleReport','reviewApp'].includes(a))return homeStory(p);
  switch(a){
@@ -4575,7 +5058,7 @@ root.addEventListener('click',e=>{
  case 'rescue':go('ukraine');break;
  case 'rescueEdit':editRescue(p);break;
  case 'rescueSave':saveRescue(p);break;
- case 'writeFor':desk();if($('#animal'))$('#animal').value=String(id);$('#note')?.focus();break;
+ case 'writeFor':if(available(p))desk(p);break;
  case 'panelTab':boardTab=id;renderWorkspace();break;
  case 'staffFilter':staffFilter=id;renderWorkspace();break;
  case 'savedTab':go('saved');break;
@@ -4612,7 +5095,7 @@ root.addEventListener('click',e=>{
  case 'approveVisit':confirmVideo(p,'visit');break;
  case 'invite':{
   const type='adopt';
-  saveRequest(p,type,{...requests(p)[type],status:'Meet & greet invited'});statusRequest(p,type,true);break
+  finishRelated(p,7);saveRequest(p,type,{...requests(p)[type],status:'Meet & greet invited'});statusRequest(p,type,true);break
  }
  case 'about':about();break;
  case 'credits':photoCredits();break;
@@ -4671,12 +5154,12 @@ root.addEventListener('click',e=>{
  case 'stopYes':dropCheckIn(p);delete db.plans[id];save();listing();dialog.close();notify('Demo sponsorship ended');break;
  case 'desk':desk();break;
  case 'publish':post();break;
- case 'resetAsk':show(heading('Reset this demo?')+'<p>Remove all saved pets, test pledges, visits, applications, adoption stories, payment records, receipts and diary notes from this browser?</p>'+'<p>'+T('Practice dog cards will be cleared too. Private submissions stay in Firebase.','Навчальні анкети собак теж буде видалено. Приватні заявки залишаться у Firebase.')+'</p>'+action('reset','Clear demo data','primary full')+action('account','Cancel','text flat'),account);break;
- case 'reset':db={saved:[],plans:{},posts:{},requests:{},usedCalls:{},homes:{}};study=null;save();dialog.close();refreshHome();go('discover');notify('Demo data cleared');break
+ case 'resetAsk':show(heading('Reset this demo?')+'<p>Remove all saved pets, test pledges, visits, applications, adoption stories, payment records, receipts and diary notes from this browser?</p>'+'<p>'+T('This also clears practice dogs and local shifts. Private requests and team assignments in Firebase are preserved.','Навчальні анкети та локальні завдання теж буде видалено. Приватні заявки й завдання команди у Firebase залишаться.')+'</p>'+action('reset','Clear demo data','primary full')+action('account','Cancel','text flat'),account);break;
+ case 'reset':clearTeam();db={saved:[],plans:{},posts:{},requests:{},usedCalls:{},homes:{}};study=null;save();dialog.close();refreshHome();go('discover');notify('Demo data cleared');break
  }
 });
 syncPractice();
-if(!inside&&(/^#(plans|report)/.test(location.hash)||['#ukraine','#shelter','#field','#intakes','#pets','#mine','#saved','#homecoming','#dashboard','#impact','#evidence','#partner','#exposure','#calculator','#pilot','#receipts','#groups'].includes(location.hash)||location.hash.startsWith('#pet-')))route();
+if(!inside&&(/^#(plans|report)/.test(location.hash)||['#ukraine','#team',...staffRoutes.map(x=>'#'+x),'#field','#intakes','#pets','#mine','#saved','#homecoming','#dashboard','#impact','#evidence','#partner','#exposure','#calculator','#pilot','#receipts','#groups'].includes(location.hash)||location.hash.startsWith('#pet-')))route();
 else listing();
 if(typeof Image!=='undefined')paintDemo(0);
 initLocale();initAuth();if(replayMode)replay();
