@@ -4,6 +4,25 @@
 
 PawTwin turns a playful match into a small recurring sponsorship. A guardian can follow a pet’s photo diary, see what their pledge covers and request a visit. Visits and adoption inquiries are free and independent of sponsorship.
 
+## Research Lab
+
+[English](https://victoriaportnaya.github.io/pawtwin-rescue/?lang=en#lab) · [Українською](https://victoriaportnaya.github.io/pawtwin-rescue/?lang=uk#lab) · [Kaggle v6, executed](https://www.kaggle.com/code/viktoriiaportnaia/pawtwin-matching-for-monthly-shelter-care/notebook?scriptVersionId=388048229)
+
+**Start with Transfers.** Replay what happens after the first match goes home, then change filters. The lab uses the original 12 fictional profiles, precomputed offline audits, aggregate model results and an in-browser simulation. It never imports account activity, private rescue submissions or participant responses. No survey or payment is required.
+
+| Panel | Evidence | How to interpret it |
+|---|---|---|
+| Transfers | 729 quizzes, 13,851 candidate trios. Both best quiz fit and greatest unmet budget fraction were represented in 388 original trios and 729 new ones. | Both comparisons restore the species filter. Keeping both goals is a design guarantee. Mean resemblance to the previous pet falls from 65.76 to 60.79. Transfer acceptance remains unknown. |
+| Matching | 100,000 synthetic draws with replacement, seed 1731. Fit 79.27/100 vs 58.76 for random eligible choices. A one-step answer change retains the winner 49.49% of the time. | An internal consistency check. In a separate household stress test, 49,587 queries have no result. All known exclusions hold. |
+| Visibility | At 50% middle answers, a weighted integer program reduces the ratio of largest to smallest first-place share from 2.57 to 2.32, preserving the best score on every quiz. | This scenario-specific optimization is an experiment. The live quiz still uses a fixed lookup for the initial roster. |
+| Adoption | 14,993 historical listings, 5,595 rescuers. Five-fold Brier loss for mean, smoothed groups, CatBoost is 0.201779, 0.193519, 0.169885. Average precision is 0.53077 with 0.27993 prevalence. | Review calibration and mean absolute held-out SHAP. The demo lookup is a smoothed group reference. It does not decide placement or model Ukrainian outcomes. |
+| Photos | 8,264 Pawpularity records marked Human = 0. RMSE 20.61506, 20.61080 and 20.63776 respectively. | CatBoost did not beat smoothed groups. The separate cover tool compares 144 px crops locally using 65% edge contrast capped at 14 and 35% usable light. A busy background can mislead it. |
+| Funding | 1,000 paired 12-month paths starting with 50 pledges at USD 10. At 5% monthly churn, 8% adoption and 60% transfer consent, simulated net is USD 3,580 vs USD 2,872 without transfers. | Vary the assumptions. All rates are illustrative. This is neither observed revenue nor a causal estimate. |
+
+The browser and Python share the financing seed and draw order. Each path uses a constant USD 638 monthly pool, a 3% fee plus USD 0.30 per charge, 2% reserve and USD 5 monthly hosting. No new sponsors enter. Each renewal is independent. Costs omit staff and refunds. The displayed interval spans the 5th to 95th percentiles of simulated annual net amounts.
+
+To refresh the site, build offline with evaluate.py, then compare the two aggregate branches in Kaggle’s pawtwin-lab.json with src/lab-kaggle.json and update the version field. Retain only aggregate metrics and group summaries. The Lab uses no raw contest files. Model comparisons use the same GroupKFold partitions for all three estimators within each task. The older seeded grouping audit in section 4 uses different splits. Individual CatBoost predictions and SHAP values stay in memory.
+
 ## Run a shelter shift
 
 [Coordinator](https://victoriaportnaya.github.io/pawtwin-rescue/#shelter) · [Care volunteer](https://victoriaportnaya.github.io/pawtwin-rescue/#shelter-care) · [Veterinarian](https://victoriaportnaya.github.io/pawtwin-rescue/#shelter-vet) · [Adoption lead](https://victoriaportnaya.github.io/pawtwin-rescue/#shelter-adoption) · [Finance](https://victoriaportnaya.github.io/pawtwin-rescue/#shelter-finance)
@@ -61,10 +80,6 @@ For a separate deployment, use your own Firebase web configuration and allowed h
 
 Across all 729 equally weighted quiz and species combinations, 238 have a tie at the highest score. The notebook solves an integer assignment problem. It maximizes the mean fraction still needed by each winner while keeping first appearances per animal between 50 and 75. Previously the range was 25 to 110. The mean best score remains 78.01/100. Average unmet share among winners moves from 61.50% to 60.50%. Actual traffic can differ. The lookup only applies to the original roster and initial funding levels.
 
-## Test human preference
-
-Choose **Preview with a sample portrait** for a walkthrough without a research response. The optional adult study hides which photo won the visual ranking. Participants see it beside a randomly selected alternative in random order. They can choose neither. The optional JSON download includes a random response ID, sample or personal photo indicator, two choices, gift range and transfer intention. There are no names, photos or automatic submissions. The notebook analyzes voluntary exports under a private pawtwin-pilot folder, deduplicates IDs and reports uncertainty. These intentions do not measure real donations. No responses are bundled here.
-
 ## When a pet goes home
 
 [Read Bean’s story and try a transfer](https://victoriaportnaya.github.io/pawtwin-rescue/#homecoming). This walkthrough uses a fictional $10 Buddy pledge and leaves existing plans unchanged.
@@ -72,7 +87,7 @@ Choose **Preview with a sample portrait** for a walkthrough without a research r
 1. For the full local demo, open a sponsored pet’s diary and select **Try the adoption demo**. Volunteers can also open **Shelter desk → Share a homecoming**. An invitation to meet a pet never counts as an adoption.
 2. Edit the farewell note and confirm the completed adoption. PawTwin removes the pet from search and matching, closes local applications, visits and calls, and stops the old pledge. Shared meeting links may still work. The story, diary and three prior sample reports remain in **My pets**.
 3. Choose **Move my pledge**, **Decide later** or **End pledge**. No new pledge starts until the sponsor chooses a recipient and confirms the amount. A paused pledge stays paused.
-4. The shortlist compares the two pets’ five personality traits and breaks ties by the unfunded share of the monthly goal. It excludes adopted pets and pets the sponsor already supports. If the new pet needs less, the confirmation screen shows the reduced amount and resulting tier.
+4. The pledge keeps its species or evacuation filter and, when present, five quiz answers in local storage. Transfers retain the closest companion first. The top three also include a best quiz match and a pet with the greatest unfunded share. A pet can cover multiple roles. Without an attached quiz, the menu uses shared habits and need. You can change the filter before confirming. It excludes adopted pets and pets the sponsor already supports. If the new pet needs less, the confirmation screen shows the reduced amount and resulting tier.
 
 All adoption stories are fictional. These actions only affect the demo in this browser. Do not enter identifying details. Resetting demo data clears the current profile only.
 
@@ -132,7 +147,7 @@ We used PetFinder.my Adoption Prediction training images supplied through AI Fur
 
 The first-choice difference is +6.67 percentage points. The paired 95% bootstrap interval is +3.33 to +10.17 points, resampling whole galleries. Similar scenery can make retrieval easier. Photos from different rescuer IDs may share backgrounds. The app also uses a funding tie-breaker which is excluded from this benchmark.
 
-A second stress test used 480 Pawpularity images and a fixed gallery of 12 real pets. Across 320 human-flagged scenes, the first choice stayed the same under reflection and a brightness change for 174/320 before and 224/320 after. On the 44 automatically located possible face crops it stayed the same for 27 and 29 respectively. A human tag refers to the scene, and the detector can mistake pets for people. The remaining 160 images produced 93 and 116 unchanged first choices. This measures stability only. Personal preferences have no ground-truth labels here. The notebook proposes a blinded prospective study.
+The camera stress test uses 480 Pawpularity images marked Human = 0. With a fixed gallery of 12 animals, mirroring and adjusting brightness retained 269 first results with the old metric and 328 with the new one. Mean top-three overlap rose from 72.78% to 80.14%. Photo tags may be imperfect. No people were recruited, no face detection was run and no visitor data was used.
 
 ## Compare offline methods
 
@@ -147,7 +162,7 @@ A second stress test used 480 Pawpularity images and a fixed gallery of 12 real 
 | MobileNetV3 Small | 376/600 | 496/600 | 0.7484 |
 | CLIP ViT-B/32 vision token | 360/600 | 463/600 | 0.7119 |
 
-MobileNet beat the browser model by 10.67 percentage points on top-one retrieval, with a paired 95% interval of +6.50 to +15.00 points. Its checkpoint is 10.3 MB. The CLIP preset is 605.9 MB and includes the text encoder. The browser model uses 16 learned weights and 16 scales. We retained this small, local, explainable score for the demo. We would compare choices from the neural methods in a consent-based study before changing the human–pet recommendation rule.
+MobileNet beat the browser model by 10.67 percentage points on top-one retrieval, with a paired 95% interval of +6.50 to +15.00 points. Its checkpoint is 10.3 MB. The CLIP preset is 605.9 MB and includes the text encoder. The browser model uses 16 learned weights and 16 scales. We retained this small, local, explainable score for the demo.
 
 ## Reproduce the results
 
@@ -160,6 +175,7 @@ python3 evaluate.py
 node build.mjs
 node test_impact.cjs
 node test_ui.cjs
+node test_lab.cjs
 python3 test_data.py --fixture
 ```
 
@@ -167,13 +183,13 @@ The last command exercises both historical ingestion paths on invented fixtures,
 
 The optional neural comparison on Kaggle reads the mounted timm tf-mobilenetv3-small-100 checkpoint and Keras clip_vit_base_patch32 preset with internet off. The two neural feature extractors are offline benchmarks only. They receive the same 64 px crops as the other methods. Skipped models have no reported score.
 
-The public notebook runs offline with fictional examples and the frozen coefficients. For the real photo audit, attach AI Fur Good in Kaggle with the original training JPEG directories. OpenCV is needed only for the optional human-crop diagnostic. The code writes aggregate model, retrieval and stability results to pawtwin-visual.json. To use both optional historical studies, attach AI Fur Good data on Kaggle and run the notebook. It discovers training CSVs under /kaggle/input, including ZIP members. For private local runs set PAWTWIN_INPUT and PAWTWIN_OUTPUT. The historical branch evaluates adoption class 4 by rescuer group and photo score by image ID. It exports pawtwin-study.json for private use with **Shelter desk → Listing lab**. Historical studies are separate from matching. The public demo includes the small learned model and aggregate evaluation. It contains no competition images, CSV rows or live PetFinder.my profiles. Build public releases without mounting restricted data.
+The public notebook runs offline with fictional examples and the frozen coefficients. For the real photo audit, attach AI Fur Good in Kaggle with the original training JPEG directories. The optional full historical evaluation uses pandas, scikit-learn, CatBoost and matplotlib. The code writes aggregate model, retrieval and stability results to pawtwin-visual.json. To use both optional historical studies, attach AI Fur Good data on Kaggle and run the notebook. It discovers training CSVs under /kaggle/input, including ZIP members. For private local runs set PAWTWIN_INPUT and PAWTWIN_OUTPUT. The historical branch evaluates adoption class 4 by rescuer group and photo score by image ID. It exports pawtwin-study.json for private use with **Shelter desk → Listing lab**. Historical studies are separate from matching. The public demo includes the small learned model and aggregate evaluation. It contains no competition images, CSV rows or live PetFinder.my profiles. Build public releases without mounting restricted data.
 
 ## Limits and next experiment
 
 The public gallery uses real photographs to illustrate fictional profiles. Names, rescue affiliations, diary stories, budgets and appointments are invented. No pictured animal is offered for adoption here. No endorsement by any photographer or person shown is implied. Demo sponsors, requests and volunteer posts live in this browser only. Image matching runs in memory. Uploads are excluded from project exports. There is no payment processing, animal reservation, automatic messaging or automatic placement decision. The only external calling step is the optional Jitsi link.
 
-Before a live pilot, verify partners and invoices, reconcile signed payment events, cap funding atomically, keep a refund ledger, protect volunteer access and re-confirm consent when a pet leaves care. The notebook specifies a controlled test of net funds per visitor, first renewal and volunteer effort.
+Before a live pilot, verify partners and invoices, reconcile signed payment events, cap funding atomically, keep a refund ledger, protect volunteer access and re-confirm consent when a pet leaves care. The scenario notebook measures simulated pledges only.
 
 The locally embedded Archivo font is distributed with the SIL Open Font License in src/assets/OFL.txt.
 
