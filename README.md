@@ -4,12 +4,36 @@
 
 PawTwin turns a playful match into a small recurring sponsorship. A guardian can follow a pet’s photo diary, see what their pledge covers and request a visit. Visits and adoption inquiries are free and independent of sponsorship.
 
+## English and Ukrainian
+
+[Українською](https://victoriaportnaya.github.io/pawtwin-rescue/?lang=uk) · [Евакуйовані собаки](https://victoriaportnaya.github.io/pawtwin-rescue/?lang=uk#ukraine) · [Guardian](https://victoriaportnaya.github.io/pawtwin-rescue/#mine) · [Shelter](https://victoriaportnaya.github.io/pawtwin-rescue/#shelter) · [Replay the video example](https://victoriaportnaya.github.io/pawtwin-rescue/#replay)
+
+Use the header to switch language. The Ukraine filter includes dogs with a fictional evacuation history. The profile photos illustrate sample stories. [Suspilne reports on evacuated dogs in Ukraine](https://suspilne.media/odesa/1330328-kinceva-meta-znajti-rodinu-v-odesi-pracue-centr-adopcii-sobak-vratovanih-z-vijni/). No affiliation or real rescue claim is implied. We show the current demo shelter city only. A volunteer can change the status under Shelter → Animals → Status before activity has been recorded. This changes the demo shelter and meeting time zone. No visual model infers displacement. The original quiz schedule still applies to the original three species filters. Ukraine-only queries use the filtered pool without a schedule.
+
+Visitors in both languages can search by name, breed or city. Individual appointments use Kyiv or Malaysian time. Group tours and monthly accounting use the common Malaysia schedule. The guardian dashboard shows plan details, upcoming meetings and an exportable demo ledger. The shelter dashboard combines funding, requests, reports and placement controls. The video replay starts from a fresh example and leaves the stored demo untouched. Exit it to return to your account.
+
+### Google sign-in
+
+Visitors can use the demo as guests. The published site uses the Firebase web SDK for optional Google sign-in and tab-scoped authentication. Firebase handles the account identifier and Google profile for sign-in. Guest activity and each signed-in profile use separate browser storage. Practice profiles, matching photos, diary entries, pledge amounts, mock adoption applications and visit requests stay in that browser profile. Anyone using that browser profile may be able to see them. The offline download works as a guest.
+
+## Field rescue and private review
+
+[Military & volunteers](https://victoriaportnaya.github.io/pawtwin-rescue/?lang=en#field) · [Військові й волонтери](https://victoriaportnaya.github.io/pawtwin-rescue/?lang=uk#field) · [Dog intake](https://victoriaportnaya.github.io/pawtwin-rescue/#intakes)
+
+**Guest walkthrough.** Choose **Try a sample**. Check Runa’s example, confirm photo permission and submit to the practice queue. Switch to shelter review, open Runa, compare three similar gallery dogs and check the photo. Set the five traits, walking time, time alone and budget. Confirm your review and add her to the demo gallery. Try a $10 pledge and open her care report. Only local demo profiles enter this matching pool. Historical metrics refer to the original gallery. The 16-feature comparison suggests possible duplicates for human inspection. It cannot establish a dog’s identity.
+
+**Private pilot.** Sign in with Google, choose **Add a dog**, inspect the preview and explicitly consent before sending. Only show the dog. Leave out people, unit markings, landmarks, location, personal information and routes. The app sends a square JPEG re-encoded in the browser, a nickname, selected answers, consent, review status and server time. The Firestore document is associated with the Firebase account ID. The client discards original photo metadata but cannot detect identifying details visible in the picture. Submitted cards are stored in Warsaw until withdrawn. In **My private requests**, refresh to see a decision, make requested changes or withdraw and delete the card. The pilot does not dispatch help or arrange a placement.
+
+**Moderator.** The role switch opens the interface. Firestore enforces permissions separately. Verified Google users may submit up to three concurrent cards, read or withdraw their own and resubmit after a revision request. The designated moderator can list requests in pages of twelve, inspect submitted photos and approve, request changes or decline. Decisions are checked against the current submission in a transaction. Approval keeps the record private. No public directory, ledger, adoption or checkout uses these records.
+
+For a separate deployment, use your own Firebase web configuration and allowed host in `src/auth.js`. Enable Google Auth and create Firestore in production mode. Set the moderator email privately in a copy of `src/firestore.rules` and deploy it before use. The template in this archive omits the live address. Client-side image processing is not a server validation service. Before expanding the pilot, add abuse prevention, server image validation, retention limits and a consent workflow for any public listing.
+
 ## Follow a gift in two minutes
 
 [My impact](https://victoriaportnaya.github.io/pawtwin-rescue/#impact) · [Shelter dashboard](https://victoriaportnaya.github.io/pawtwin-rescue/#dashboard) · [Cost calculator](https://victoriaportnaya.github.io/pawtwin-rescue/#calculator) · [Ranking audit](https://victoriaportnaya.github.io/pawtwin-rescue/#exposure) · [Blind comparison](https://victoriaportnaya.github.io/pawtwin-rescue/#pilot)
 
 1. Meet Mochi and confirm a $10 Buddy pledge. The simulated ledger starts at zero. Select **Simulate this month’s payment**. While the fictional $5,000 Meadow Fund campaign is open, a first $10 payment with enough room in the pet’s budget gets a $10 match. Processing takes $0.60 and the reserve takes $0.20, leaving $19.20 for care. The sandbox has no card form, automatic charges or bank transfers.
-2. In **Shelter dashboard → Care receipts**, select Mochi and use the sample receipt. Review the extracted fields, submit it and approve it. Open his diary and care report. The $18 expense stays separate from planned spending. Paste fictional text or load a small text receipt. A human must review it. The app checks duplicate references and budget limits but cannot verify authenticity.
+2. In **Shelter → Review receipts**, select Mochi and use the sample receipt. Review the extracted fields, submit it and approve it. Open his diary and care report. The $18 expense stays separate from planned spending. Paste fictional text or load a small text receipt. A human must review it. The app checks duplicate references and budget limits but cannot verify authenticity.
 3. Mark Mochi adopted in **Shelter desk → Share a homecoming**. Move his pledge to Sunny or end it. Open **My impact** to see the history. A transfer cannot trigger another payment in the same calendar month or a second partner match for that chain. A simulated reversal stays visible and releases the partner amount.
 4. The dashboard shows open goals after personal commitments, net demo receipts, expected renewals, transfers, volunteer time and first quiz results in the current browser. The calculator starts with 1,000 visitors and 5% sponsorship. At 25 Friends, 15 Buddies and 10 Guardians, the estimated monthly net is $431.25 before staffing and compliance. Six individual slots cover one hour. The demo offers a [Saturday group visit](https://victoriaportnaya.github.io/pawtwin-rescue/#groups) as well.
 
@@ -30,7 +54,7 @@ Choose **Preview with a sample portrait** for a walkthrough without a research r
 3. Choose **Move my pledge**, **Decide later** or **End pledge**. No new pledge starts until the sponsor chooses a recipient and confirms the amount. A paused pledge stays paused.
 4. The shortlist compares the two pets’ five personality traits and breaks ties by the unfunded share of the monthly goal. It excludes adopted pets and pets the sponsor already supports. If the new pet needs less, the confirmation screen shows the reduced amount and resulting tier.
 
-All adoption stories are fictional. These actions only affect the demo in this browser. Do not enter identifying details. Resetting demo data removes all local changes.
+All adoption stories are fictional. These actions only affect the demo in this browser. Do not enter identifying details. Resetting demo data clears the current profile only.
 
 ## Choose a sponsorship
 
@@ -115,6 +139,7 @@ python3 assemble.py
 python3 evaluate.py
 node build.mjs
 node test_impact.cjs
+node test_ui.cjs
 python3 test_data.py --fixture
 ```
 
